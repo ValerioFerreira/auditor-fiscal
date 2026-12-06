@@ -73,8 +73,6 @@
 
 ## 🟡 Organização / fluxo de trabalho
 
-- **Tecnologia da Informação — lista de aulas (06/12/2026):** a matéria foi criada para os bizus do Guruja (parte 01 e 02), mas não consta da lista de aulas do Estratégia. Quando você mandar a lista, entra em `aulas-estrategia.md` e as partes são atribuídas.
-
 - **Neon, chave nova (v025):** o progresso do jogo Classificação de contas sincroniza na chave `classif`. Rode uma vez, no SQL Editor do Neon, o bloco de migração da v025 no fim de `sistema/neon.sql`; sem isso, o jogo funciona e guarda no navegador, só não sincroniza.
 - **Classificação de contas — amostra de 10% (v025):** o banco saiu de 504 das 5.081 questões. Para ampliá-lo, é só pedir outra amostra (as dúvidas de cada bloco ficaram anotadas na sessão).
 

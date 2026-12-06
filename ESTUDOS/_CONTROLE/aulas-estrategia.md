@@ -483,3 +483,118 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 ### 14 - Casamento. Relações de parentesco. Regime de bens entre os cônjuges. Usufruto e administração dos bens dos filhos menores. Alimentos. Bem de família. União estável. Tutela. Curatela. Tomada de decisão apoiada.
 
 ### 15 - Sucessão em geral. Sucessão legítima. Sucessão testamentária. Inventário e partilha.
+
+## Tecnologia da Informação
+
+- Disciplina no site: Tecnologia da Informação
+
+### 00 - Pirâmide DIKW. Dados Abertos. Metadados de Arquivos.
+
+### 01 - Governança de Dados.
+
+### 02 - Conceitos Básicos de Bancos de Dados.
+
+- Sintético: Tecnologia da Informação, parte 01
+- Sintético: Tecnologia da Informação, parte 02
+
+### 03 - Modelagem Conceitual.
+
+### 04 - Modelagem Lógica.
+
+### 05 - Normalização.
+
+### 06 - Noções de SQL.
+
+### 07 - Data Warehouse (DW) e Business Intelligence (BI).
+
+### 08 - Modelagem Multidimensional.
+
+### 09 - Mineração de Dados (Data Mining).
+
+### 10 - Mineração de Dados (Algoritmos).
+
+### 11 - Noções de Big Data.
+
+### 12 - Soluções de Big Data.
+
+### 13 - NoSQL.
+
+### 14 - Ferramentas de Análise (Power BI, QlikView, Oracle BIEE, ODV).
+
+### 15 - Inteligência Artificial Generativa.
+
+### 16 - Machine Learning.
+
+### 17 - Machine Learning (Algoritmos).
+
+### 18 - Processamento de Linguagem Natural (PLN).
+
+### 19 - Análise Exploratória de Dados.
+
+### 20 - Visualização de Dados.
+
+### 21 - Programação – Python.
+
+### 22 - Bibliotecas de Python.
+
+### 23 - Programação – R.
+
+### 24 - Modelo de Processo de Negócio (BPM).
+
+### 25 - Notação de BPMN.
+
+### 26 - PMBOK 7.
+
+### 27 - COBIT 2019.
+
+### 28 - ITIL 4.
+
+### 29 - CMMI 3.0.
+
+### 30 - MPS.BR 2023.
+
+### 31 - PETI, SWOT, PDCA e BSC.
+
+### 32 - OWASP.
+
+### 33 - Lei Geral de Proteção de Dados (LGPD).
+
+### 34 - ISO/IEC 27001.
+
+### 35 - ISO/IEC 27002.
+
+### 36 - Computação em Nuvem.
+
+### 37 - NFE/EFD – Teoria – Parte 1.
+
+### 38 - NFE/EFD – Teoria – Parte 2.
+
+### 39 - Metodologias de Desenvolvimento.
+
+### 40 - Metodologias Ágeis.
+
+### 41 - Scrum.
+
+### 42 - XP.
+
+### 43 - Engenharia de Requisitos.
+
+### 44 - UML.
+
+### 45 - Testes de Software.
+
+### 46 - Formatos de Intercâmbio (CSV, XML e JSON).
+
+### 47 - Arquitetura Web e Hexagonal.
+
+### 48 - Web Services.
+
+### 49 - Padrões de Projeto.
+
+### 50 - Análise de Pontos de Função (APF).
+
+### 51 - Portais Corporativos.
+
+### 52 - Gestão Eletrônica de Documentos (GED).
+
+### 53 - Qualidade de Dados.
