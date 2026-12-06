@@ -125,8 +125,9 @@ MATERIAS = {
     "Direito Constitucional": ("CONST", "m3"),
     "Direito Administrativo": ("ADM", "m4"),
     "Língua Portuguesa": ("PORT", "m5"),
+    "Tecnologia da Informação": ("TI", "m6"),
 }
-CORES_LIVRES = ["m6", "m7", "m8"]
+CORES_LIVRES = ["m7", "m8"]
 PALAVRAS_POR_MINUTO = 180
 
 
@@ -2727,6 +2728,8 @@ class Base:
             if d["id"] not in cobertos and d["materia"] in saida:
                 self.aviso(doc_a, f"tema sem aula: {d['caminho']}")
         for d in self.sinteticos:
+            if d["materia"] not in saida:  # matéria ainda sem lista de aulas
+                continue
             ja = cobertos.get(d["id"], set())
             soltos = [k for k, p in enumerate(d["partes"]) if k not in ja
                       and texto_de_html(p).strip()]

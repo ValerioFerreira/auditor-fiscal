@@ -59,8 +59,6 @@
 
 - **Contabilidade — jogo de DFC, juros capitalizados pagos (27/11/2026):** o CPC 03, item 32, só manda divulgar o total de juros pagos, inclusive os capitalizados, sem fixar a atividade destes. Ficaram fora do jogo. Se o seu material fixar uma atividade, me diga.
 
-- **Guruja — Tecnologia da Informação (06/12/2026):** a meta 13 tem duas atividades de Teoria de TI ("[TI I] Conceitos Básicos de Banco de Dados"). TI não é matéria do site nem consta da lista de aulas. Importo como matéria nova (qual nome?) ou deixo de fora?
-
 ## 🟠 Acompanhar (jurisprudência/legislação em aberto)
 
 - **CPC 51 / IFRS 18 e a DFC (vigência em 01/01/2027, Resolução CVM 237):** nas entidades não financeiras, juros e dividendos pagos passam a financiamento e os recebidos a investimento, sem opção, e o método indireto parte do lucro operacional. Em 2027, revisar o jogo `classificacao-dfc` (hoje cobra o CPC 03 e avisa a mudança) e o tema de Demonstrações Contábeis.
@@ -74,6 +72,8 @@
 - ⚠️ **IBS e CBS na DRE:** a Orientação Técnica CFC nº 1/2026 (não vinculante) entende que não compõem a receita bruta. A prática ainda não é uniforme; acompanhar.
 
 ## 🟡 Organização / fluxo de trabalho
+
+- **Tecnologia da Informação — lista de aulas (06/12/2026):** a matéria foi criada para os bizus do Guruja (parte 01 e 02), mas não consta da lista de aulas do Estratégia. Quando você mandar a lista, entra em `aulas-estrategia.md` e as partes são atribuídas.
 
 - **Neon, chave nova (v025):** o progresso do jogo Classificação de contas sincroniza na chave `classif`. Rode uma vez, no SQL Editor do Neon, o bloco de migração da v025 no fim de `sistema/neon.sql`; sem isso, o jogo funciona e guarda no navegador, só não sincroniza.
 - **Classificação de contas — amostra de 10% (v025):** o banco saiu de 504 das 5.081 questões. Para ampliá-lo, é só pedir outra amostra (as dúvidas de cada bloco ficaram anotadas na sessão).

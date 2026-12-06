@@ -12,3 +12,5 @@ Resumos sintéticos trazidos do Guruja (python sistema/gerar.py --importar-html)
 | 2026-12-06 | Direito Administrativo | 05 - 2026-12-06.md | Meta 13 · Teoria · Serviços Sociais Autônomos. Organizações Sociais (parte 1). (atividade 26917573) · Bizu |
 | 2026-12-06 | Direito Tributário | 11 - 2026-12-06.md | Meta 13 · Teoria · Solidariedade. Domicílio Tributário. (atividade 26917577) · Bizu |
 | 2026-12-06 | Contabilidade Geral e Avançada | 07 - 2026-12-06.md | Meta 13 · Teoria · Demonstração do Valor Adicionado (DVA) (atividade 26917567) · Bizu |
+| 2026-12-06 | Tecnologia da Informação | 01 - 2026-12-06.md | Meta 13 · Teoria · [TI I] Conceitos Básicos de Banco de Dados (atividade 26917574) · Bizu |
+| 2026-12-06 | Tecnologia da Informação | 02 - 2026-12-06.md | Meta 13 · Teoria · [TI I] Conceitos Básicos de Banco de Dados (atividade 26917575) · Bizu |
