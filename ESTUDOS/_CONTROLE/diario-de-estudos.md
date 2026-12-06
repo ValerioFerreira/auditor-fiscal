@@ -1,6 +1,6 @@
 # Diário de Estudos
 
-> Versão atual da base: **v030** (27/11/2026)
+> Versão atual da base: **v031** (06/12/2026)
 
 ## 26/09/2026 — Carga inicial (v001)
 
@@ -370,3 +370,10 @@
 
 - **Sessão de material de fixação** (sem resumo de estudo).
 - As cartas que não contavam o ajuste no método indireto foram reescritas com o fato que o decide (período, saldo no fim do ano, ganho ou perda, política de juros e dividendos). São 115 fatos e 259 cartas, todas com as três respostas.
+
+## 06/12/2026 — Editor Escrever e importação do Guruja (v031)
+
+- **Sessão de sistema** (sem resumo próprio de estudo).
+- **Escrever:** página nova do site (link do topo, só como administrador e com `--servir`) para escrever os resumos próprios num editor parecido com o Docs; cada resumo vira um `.html` em `ENTRADA/`, lido no "processe a entrada".
+- **Guruja:** comando `--importar-html` no gerador, que salva o bizu como a próxima parte do resumo sintético (com a formatação, sem perder palavra) e registra a origem em `guruja.md`. Importados os bizus de Teoria das metas 12 e 13: Constitucional parte 06 (remédios constitucionais); Português parte 04 (artigo, numeral, interjeição, palavras especiais); Tributário partes 08 a 11 (obrigação tributária, fato gerador, sujeitos, solidariedade e domicílio); Administrativo parte 05 (terceiro setor, Sistema S e OS); Contabilidade parte 07 (DVA).
+- Cada parte nova foi atribuída à sua aula em `aulas-estrategia.md`.

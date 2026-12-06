@@ -59,6 +59,8 @@
 
 - **Contabilidade — jogo de DFC, juros capitalizados pagos (27/11/2026):** o CPC 03, item 32, só manda divulgar o total de juros pagos, inclusive os capitalizados, sem fixar a atividade destes. Ficaram fora do jogo. Se o seu material fixar uma atividade, me diga.
 
+- **Guruja — Tecnologia da Informação (06/12/2026):** a meta 13 tem duas atividades de Teoria de TI ("[TI I] Conceitos Básicos de Banco de Dados"). TI não é matéria do site nem consta da lista de aulas. Importo como matéria nova (qual nome?) ou deixo de fora?
+
 ## 🟠 Acompanhar (jurisprudência/legislação em aberto)
 
 - **CPC 51 / IFRS 18 e a DFC (vigência em 01/01/2027, Resolução CVM 237):** nas entidades não financeiras, juros e dividendos pagos passam a financiamento e os recebidos a investimento, sem opção, e o método indireto parte do lucro operacional. Em 2027, revisar o jogo `classificacao-dfc` (hoje cobra o CPC 03 e avisa a mudança) e o tema de Demonstrações Contábeis.

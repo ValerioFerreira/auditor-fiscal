@@ -78,6 +78,8 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 
 ### 13 - Demonstração do Valor Adicionado (CPC 09).
 
+- Sintético: Contabilidade Geral e Avançada, parte 07
+
 ### 14 - Estoques. Tipos de inventários. Critérios e métodos de avaliação (PEPS, UEPS e custo médio). Avaliação de estoques.
 
 ### 15 - Estrutura Conceitual (CPC 00 – R2).
@@ -178,6 +180,7 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 - Tema: `Direito Constitucional/03 - Direitos e Garantias Fundamentais/extradicao-asilo-e-refugio.md`
 - Tema: `Direito Constitucional/03 - Direitos e Garantias Fundamentais/devido-processo-legal-e-garantias-processuais.md`
 - Sintético: Direito Constitucional, parte 05
+- Sintético: Direito Constitucional, parte 06
 
 ### 05 - Direitos sociais.
 
@@ -249,6 +252,8 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 - Sintético: Direito Administrativo, parte 04
 
 ### 04 - Entidades paraestatais e terceiro setor.
+
+- Sintético: Direito Administrativo, parte 05
 
 ### 05 - Poderes e deveres do administrador público.
 
@@ -327,6 +332,11 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 
 ### 05 - Obrigação Tributária.
 
+- Sintético: Direito Tributário, parte 08
+- Sintético: Direito Tributário, parte 09
+- Sintético: Direito Tributário, parte 10
+- Sintético: Direito Tributário, parte 11
+
 ### 06 - Responsabilidade Tributária.
 
 ### 07 - Crédito Tributário: Constituição e Lançamento.
@@ -380,6 +390,7 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 
 - Tema: `Língua Portuguesa/04 - Morfologia/substantivos.md`
 - Sintético: Língua Portuguesa, parte 03
+- Sintético: Língua Portuguesa, parte 04
 
 ### 02 - Classes de palavras II: preposição e conjunção.
 

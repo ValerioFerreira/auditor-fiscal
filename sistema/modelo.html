@@ -1239,6 +1239,62 @@ body.com-achados .dock { bottom: calc(76px + env(safe-area-inset-bottom, 0px)); 
 .cta-perfil strong { font: 600 16px/24px var(--font-ui); }
 .cta-perfil span { font: 500 12px/16px var(--font-ui); color: var(--ink-3); overflow-wrap: anywhere; }
 .cta-st { margin: 0; padding: 8px 12px; border-radius: 8px; background: var(--paper); font: 500 12px/16px var(--font-ui); color: var(--ink-2); }
+/* Escrever: editor de resumos próprios (só administrador, com --servir) */
+.bt-escrever { display: none; }
+body.adm .bt-escrever { display: inline-flex; }
+.bt-escrever[aria-current] { background: var(--hover); color: var(--ink); }
+.esc { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 24px; align-items: start; }
+.esc-lat { position: sticky; top: calc(var(--top-h) + 16px); display: grid; gap: 12px; }
+.esc-novo { justify-content: center; }
+.esc-lat .nav-rot { display: flex; align-items: center; gap: 4px; margin: 8px 0 0; }
+.esc-lista { display: grid; gap: 2px; margin: 0; padding: 0; list-style: none; }
+.esc-lista button { display: grid; gap: 2px; width: 100%; padding: 8px 12px; border: 0; border-radius: 8px; background: none; color: var(--ink); font: 600 14px/20px var(--font-ui); text-align: left; cursor: pointer; }
+.esc-lista button span { font: 500 12px/16px var(--font-ui); color: var(--ink-3); }
+.esc-lista button:hover { background: var(--hover); }
+.esc-lista button[aria-current] { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.esc-nada { padding: 8px 12px; font: 500 12px/16px var(--font-ui); color: var(--ink-3); }
+.esc-doc { min-width: 0; }
+.esc-cab { display: grid; gap: 8px; margin-bottom: 12px; }
+.esc-tit { width: 100%; padding: 4px 0; border: 0; border-bottom: 1px solid transparent; background: none; color: var(--ink); font: 700 24px/32px var(--font-display); }
+.esc-tit:focus { outline: none; border-bottom-color: var(--rule-2); }
+.esc-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.esc-meta .ed-sel { max-width: 260px; }
+.esc-meta .ed-sel:disabled { opacity: .7; cursor: default; }
+.esc-data { font-variant-numeric: tabular-nums; }
+.esc-st { margin-left: auto; font: 500 12px/16px var(--font-ui); color: var(--ink-3); }
+.esc-st.erro { color: var(--err); font-weight: 600; }
+.esc-conta { font: 500 12px/16px var(--font-ui); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.esc-barra { top: calc(var(--top-h) + 8px + env(safe-area-inset-top, 0px)); margin-bottom: 0; }
+.esc-aa { font: 700 13px/1 var(--font-ui); }
+.esc-letra { position: relative; display: inline-grid; place-items: center; width: 20px; height: 22px; font: 700 15px/1 var(--font-ui); }
+.esc-letra svg { width: 16px; height: 16px; }
+.esc-letra i { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; border-radius: 2px; background: var(--ink-2); }
+.esc-letra-r i { background: rgba(253, 253, 2, .8); }
+.esc-ancora { position: relative; display: inline-flex; }
+.esc-pal { position: absolute; top: calc(100% + 6px); left: 0; z-index: 45; display: grid; grid-template-columns: repeat(4, 28px); gap: 6px; padding: 10px; border: 1px solid var(--rule-2); border-radius: 12px; background: var(--raised); box-shadow: var(--shadow); }
+.esc-pal[hidden] { display: none; }
+.esc-cor { width: 28px; height: 28px; border: 1px solid var(--rule-2); border-radius: 50%; cursor: pointer; transition: transform .15s cubic-bezier(0.32, 0.72, 0, 1); }
+.esc-cor:hover { transform: scale(1.1); }
+.esc-cor-nada { background: linear-gradient(135deg, transparent 45%, var(--err) 45%, var(--err) 55%, transparent 55%), var(--paper); }
+.esc-mesa { margin-top: 12px; padding: 32px 16px; border-radius: 12px; background: color-mix(in srgb, var(--ink) 6%, var(--paper)); }
+.esc-folha { box-sizing: border-box; width: 100%; max-width: 21cm; min-height: 29.7cm; margin: 0 auto; padding: 2.5cm 2cm; border-radius: 4px; background: var(--raised); color: var(--ink); box-shadow: 0 1px 3px rgba(0, 0, 0, .12), 0 8px 24px rgba(0, 0, 0, .08); font: 400 12pt/1.15 var(--font-ui); text-align: left; white-space: pre-wrap; overflow-wrap: break-word; tab-size: 4; outline: none; cursor: text; }
+.esc-folha > :first-child { margin-top: 0; }
+.esc-folha p { margin: 0 0 6pt; }
+.esc-folha h1 { margin: 18pt 0 8pt; font: 700 20pt/1.2 var(--font-ui); }
+.esc-folha h2 { margin: 16pt 0 6pt; font: 700 16pt/1.25 var(--font-ui); }
+.esc-folha h3 { margin: 14pt 0 4pt; font: 700 13pt/1.3 var(--font-ui); }
+.esc-folha ul, .esc-folha ol { margin: 0 0 6pt; padding-left: 2em; }
+.esc-folha blockquote { margin: 0 0 6pt; padding: 4pt 12pt; border-left: 3px solid var(--rule-2); color: var(--ink-2); }
+.esc-folha table { width: 100%; margin: 6pt 0; border-collapse: collapse; white-space: normal; }
+.esc-folha td, .esc-folha th { min-width: 3em; padding: 4pt 6pt; border: 1px solid var(--rule-2); vertical-align: top; }
+.esc-folha img { max-width: 100%; height: auto; border-radius: 2px; cursor: pointer; }
+.esc-folha img.esc-img-sel { outline: 2px solid var(--accent); outline-offset: 2px; }
+.esc-folha a { color: var(--accent); text-decoration: underline; }
+.esc-folha hr { margin: 12pt 0; border: 0; border-top: 1px solid var(--rule-2); }
+.esc-vazio { display: grid; gap: 16px; justify-items: start; max-width: 60ch; }
+.esc-h1 { display: flex; align-items: center; gap: 8px; margin: 0; font: 700 24px/32px var(--font-display); }
+.esc-h1 svg { width: 24px; height: 24px; }
+@media (max-width: 960px) { .esc { grid-template-columns: minmax(0, 1fr); } .esc-lat { position: static; } .esc-folha { padding: 1.5cm 1cm; min-height: 60vh; } }
 .so-adm { display: none !important; }
 body.adm:not(.editando) .so-adm { display: inline-flex !important; }
 .dlg-rot { display: grid; gap: 8px; font: 600 12px/16px var(--font-ui); color: var(--ink-2); }
@@ -1703,6 +1759,7 @@ html:not([data-ebook]) .ebook-veu { display: none; }
   </form>
   <div class="acoes-topo">
     <a class="bt-topo bt-peg" id="ui-peg" href="#questoes" title="Questões"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.310c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.520,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-11.55,39.29c-4.79,5-9.75,10.17-12.38,16.52-2.52,6.1-2.63,13.07-2.73,19.82-.1,7-.21,14.33-3.32,17.43s-10.39,3.22-17.43,3.32c-6.75.1-13.72.21-19.82,2.73-6.35,2.63-11.52,7.59-16.52,12.38S132,224,128,224s-9.15-4.92-14.11-9.690-10.17-9.75-16.52-12.38c-6.1-2.52-13.07-2.63-19.82-2.73-7-.1-14.33-.21-17.43-3.32s-3.22-10.39-3.32-17.43c-.1-6.75-.21-13.72-2.73-19.82-2.63-6.35-7.59-11.52-12.38-16.52S32,132,32,128s4.92-9.15,9.69-14.11,9.75-10.17,12.38-16.52c2.52-6.1,2.63-13.07,2.73-19.82.1-7,.21-14.33,3.32-17.43S70.51,56.9,77.55,56.8c6.75-.1,13.72-.21,19.82-2.73,6.35-2.63,11.52-7.59,16.52-12.38S124,32,128,32s9.15,4.92,14.11,9.69,10.17,9.75,16.52,12.38c6.1,2.52,13.07,2.63,19.82,2.73,7,.1,14.33.21,17.43,3.32s3.22,10.39,3.32,17.43c.1,6.75.21,13.72,2.73,19.82,2.63,6.35,7.59,11.52,12.38,16.52S224,124,224,128,219.08,137.15,214.31,142.11ZM140,180a12,12,0,1,1-12-12A12,12,0,0,1,140,180Zm28-72c0,17.38-13.76,31.93-32,35.28V144a8,8,0,0,1-16,0v-8a8,8,0,0,1,8-8c13.23,0,24-9,24-20s-10.77-20-24-20-24,9-24,20v4a8,8,0,0,1-16,0v-4c0-19.85,17.94-36,40-36S168,88.15,168,108Z"/></svg><span>Questões</span></a>
+    <a class="bt-topo bt-escrever" id="ui-escrever" href="#escrever" title="Escrever um resumo"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M227.31,73.37,182.63,28.68a16,16,0,0,0-22.63,0L36.69,152A15.86,15.86,0,0,0,32,163.31V208a16,16,0,0,0,16,16H92.69A15.86,15.86,0,0,0,104,219.31L227.31,96a16,16,0,0,0,0-22.63ZM92.69,208H48V163.31l88-88L180.69,120ZM192,108.68,147.31,64l24-24L216,84.68Z"/></svg><span>Escrever</span></a>
     <button class="bt-topo bt-aa" id="ui-bt-ajustes" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="ui-ajustes" title="Aparência"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M40,88H73a32,32,0,0,0,62,0h81a8,8,0,0,0,0-16H135a32,32,0,0,0-62,0H40a8,8,0,0,0,0,16Zm64-24A16,16,0,1,1,88,80,16,16,0,0,1,104,64ZM216,168H199a32,32,0,0,0-62,0H40a8,8,0,0,0,0,16h97a32,32,0,0,0,62,0h17a8,8,0,0,0,0-16Zm-48,24a16,16,0,1,1,16-16A16,16,0,0,1,168,192Z"/></svg><span class="bt-rot">Aparência</span></button>
     <button class="bt-topo bt-adm" id="ui-adm" type="button" aria-haspopup="dialog" title="Entrar"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"/></svg><img class="adm-foto" id="ui-foto" alt="" hidden referrerpolicy="no-referrer"><span class="adm-rot">Entrar</span></button>
   </div>
@@ -2158,6 +2215,7 @@ html:not([data-ebook]) .ebook-veu { display: none; }
     btPeg.removeAttribute('aria-current');
     if (!rota) return;
     if (rota.v === 'pegadinhas' || rota.v === 'questoes') btPeg.setAttribute('aria-current', 'page');
+    $('#ui-escrever').toggleAttribute('aria-current', rota.v === 'escrever');
     if (rota.v === 'doc') {
       const a = $(`[data-doc="${rota.doc}"]`, lateral);
       if (a) { a.setAttribute('aria-current', 'page'); rolarLateral(a); }
@@ -3345,7 +3403,7 @@ html:not([data-ebook]) .ebook-veu { display: none; }
   }
 
   // ---------- Rotas ----------
-  // #inicio · #busca · #perfil · #questoes · #pegadinhas · #<disciplina>[_aba][~p12] · #<tema>[_mapa][~seção]
+  // #inicio · #busca · #perfil · #escrever · #questoes · #pegadinhas · #<disciplina>[_aba][~p12] · #<tema>[_mapa][~seção]
   const ABAS = ['visao', 'geral', 'topicos', 'aula', 'mapa', 'mapas', 'sintetico', 'questoes', 'marcas', 'fixacao'];
   function lerRota(hash) {
     let t = (hash || '').replace(/^#/, '');
@@ -3355,6 +3413,7 @@ html:not([data-ebook]) .ebook-veu { display: none; }
     if (t === 'pegadinhas') return { v: 'pegadinhas' };
     if (t === 'questoes') return { v: 'questoes' };
     if (t === 'perfil') return { v: 'perfil' };
+    if (t === 'escrever') return { v: 'escrever' };
     const [cabeca, extra] = t.split('~');
     let base = cabeca, aba = null;
     const u = cabeca.lastIndexOf('_');
@@ -3394,6 +3453,7 @@ html:not([data-ebook]) .ebook-veu { display: none; }
   window.addEventListener('popstate', aoMudarEndereco);
   window.addEventListener('hashchange', aoMudarEndereco);
   function renderizar(r, op) {
+    if (escrita && r.v !== 'escrever') { if (escrita.sujo || escrita.salvando) salvarRascunhoAgora(); escrita = null; escImg = null; }
     fecharMenu();
     fecharAjustes(false);
     esconderPaleta();
@@ -3413,6 +3473,7 @@ html:not([data-ebook]) .ebook-veu { display: none; }
     else if (r.v === 'pegadinhas') renderPegadinhas();
     else if (r.v === 'questoes') renderQuestoesHub();
     else if (r.v === 'perfil') renderPerfil();
+    else if (r.v === 'escrever') renderEscrever();
     else renderInicio();
     marcarAtivo();
   }
@@ -7396,11 +7457,610 @@ html:not([data-ebook]) .ebook-veu { display: none; }
     }
   });
 
+  // ---------- Escrever: resumos próprios (só com --servir e logado como administrador) ----------
+  // Cada resumo é um rascunho .html em ENTRADA/ (gerar.py, "rascunhos"). O texto se salva sozinho:
+  // neste navegador a cada mudança e, um instante depois, no servidor. No "processe a entrada" o
+  // Claude incorpora os rascunhos à base e os move para ENTRADA/processados/; a página volta em branco.
+  const RASC = { lista: '/__estudos/rascunhos', um: '/__estudos/rascunho', novo: '/__estudos/rascunho-novo', descartar: '/__estudos/rascunho-descartar' };
+  const ESC_TAMANHOS = [8, 9, 10, 11, 12, 14, 16, 18, 20, 24, 28, 36];
+  const ESC_PADRAO_PT = 12;
+  const ESC_CORES = [['', 'Automática'], ['#C00000', 'Vermelho'], ['#E36C09', 'Laranja'], ['#00A040', 'Verde'], ['#0070C0', 'Azul'], ['#7030A0', 'Roxo'], ['#6635A5', 'Muito importante'], ['#808080', 'Cinza']];
+  const ESC_REALCES = [['', 'Sem realce'], ['rgba(102,53,165,.35)', 'Muito importante'], ['rgba(0,242,46,.35)', 'Importante'], ['rgba(255,106,1,.35)', 'Atenção'], ['rgba(253,253,2,.55)', 'Pegadinha']];
+  const ESC_ESPACOS = [['1', 'Simples'], ['1.15', '1,15'], ['1.5', '1,5'], ['2', 'Duplo']];
+  const ESC_ESTILOS = [['p', 'Texto normal'], ['h1', 'Título 1'], ['h2', 'Título 2'], ['h3', 'Título 3'], ['blockquote', 'Citação']];
+  const EI = {
+    tachado: svg('M224,128a8,8,0,0,1-8,8H175.93c9.19,7.11,16.07,17.2,16.07,32,0,13.34-7,25.7-19.75,34.79C160.33,211.31,144.61,216,128,216s-32.33-4.69-44.25-13.21C71,193.7,64,181.34,64,168a8,8,0,0,1,16,0c0,17.35,22,32,48,32s48-14.65,48-32c0-14.85-10.54-23.58-38.77-32H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM76.33,104a8,8,0,0,0,7.61-10.49A17.3,17.3,0,0,1,83.11,88c0-18.24,19.3-32,44.89-32,18.84,0,34.16,7.42,41,19.85a8,8,0,0,0,14-7.7C173.33,50.52,152.77,40,128,40,93.29,40,67.11,60.63,67.11,88a33.73,33.73,0,0,0,1.62,10.49A8,8,0,0,0,76.33,104Z'),
+    justificar: svg('M32,64a8,8,0,0,1,8-8H216a8,8,0,0,1,0,16H40A8,8,0,0,1,32,64Zm184,32H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Zm0,40H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Zm0,40H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z'),
+    link: svg('M165.66,90.34a8,8,0,0,1,0,11.32l-64,64a8,8,0,0,1-11.32-11.32l64-64A8,8,0,0,1,165.66,90.34ZM215.6,40.4a56,56,0,0,0-79.2,0L106.34,70.45a8,8,0,0,0,11.32,11.32l30.06-30a40,40,0,0,1,56.57,56.56l-30.07,30.06a8,8,0,0,0,11.31,11.32L215.6,119.6a56,56,0,0,0,0-79.2ZM138.34,174.22l-30.06,30.06a40,40,0,1,1-56.56-56.57l30.05-30.05a8,8,0,0,0-11.32-11.32L40.4,136.4a56,56,0,0,0,79.2,79.2l30.06-30.07a8,8,0,0,0-11.32-11.31Z')
+  };
+  let escrita = null; // { arq, versao, materia, data, titulo, sujo, salvando, t, folha, tam, salvoEm }
+  const escFolha = () => (escrita && escrita.folha && document.body.contains(escrita.folha) ? escrita.folha : null);
+  const escLocal = arq => 'esc.' + (arq || 'novo');
+
+  function barraEscrever() {
+    const b = (acao, rot, conteudo, extra = '') => `<button class="ed-bt" type="button" data-esc-cmd="${acao}" title="${rot}" aria-label="${rot}"${extra}>${conteudo}</button>`;
+    const sel = (nome, rot, opcoes) => `<select class="ed-sel" data-esc-sel="${nome}" title="${rot}" aria-label="${rot}">${opcoes}</select>`;
+    const paleta = (nome, lista) => `<div class="esc-pal" data-esc-paleta="${nome}" hidden>${lista.map(([c, r]) => `<button type="button" class="esc-cor${c ? '' : ' esc-cor-nada'}" data-esc-cor="${c}" title="${r}" aria-label="${r}" style="${c ? `background:${c}` : ''}"></button>`).join('')}</div>`;
+    return `<div class="ed-barra esc-barra" role="toolbar" aria-label="Formatação">
+      <div class="ed-grupo">${b('undo', 'Desfazer (Ctrl+Z)', ED.desfazer)}${b('redo', 'Refazer (Ctrl+Y)', ED.refazer)}</div>
+      <div class="ed-grupo">${sel('estilo', 'Estilo do parágrafo (Ctrl+Alt+0 a 3)', ESC_ESTILOS.map(([v, r]) => `<option value="${v}">${r}</option>`).join(''))}</div>
+      <div class="ed-grupo">${b('menor', 'Diminuir a fonte (Ctrl+Shift+,)', '<span class="esc-aa">A−</span>')}${sel('tamanho', 'Tamanho da fonte', ESC_TAMANHOS.map(n => `<option value="${n}">${n}</option>`).join(''))}${b('maior', 'Aumentar a fonte (Ctrl+Shift+.)', '<span class="esc-aa">A+</span>')}</div>
+      <div class="ed-grupo">${b('bold', 'Negrito (Ctrl+B)', ED.negrito, ' aria-pressed="false"')}${b('italic', 'Itálico (Ctrl+I)', ED.italico, ' aria-pressed="false"')}${b('underline', 'Sublinhado (Ctrl+U)', ED.sublinhado, ' aria-pressed="false"')}${b('strikeThrough', 'Tachado (Alt+Shift+5)', EI.tachado, ' aria-pressed="false"')}
+        <span class="esc-ancora">${b('cor', 'Cor do texto', '<span class="esc-letra">A<i data-esc-amostra="cor"></i></span>')}${paleta('cor', ESC_CORES)}</span>
+        <span class="esc-ancora">${b('realce', 'Cor de realce', `<span class="esc-letra esc-letra-r">${ICO.marcador}<i data-esc-amostra="realce"></i></span>`)}${paleta('realce', ESC_REALCES)}</span></div>
+      <div class="ed-grupo">${b('justifyLeft', 'Alinhar à esquerda (Ctrl+Shift+L)', ED.alinEsq, ' aria-pressed="false"')}${b('justifyCenter', 'Centralizar (Ctrl+Shift+E)', ED.alinCentro, ' aria-pressed="false"')}${b('justifyRight', 'Alinhar à direita (Ctrl+Shift+R)', ED.alinDir, ' aria-pressed="false"')}${b('justifyFull', 'Justificar (Ctrl+Shift+J)', EI.justificar, ' aria-pressed="false"')}${sel('espaco', 'Espaçamento entre linhas', ESC_ESPACOS.map(([v, r]) => `<option value="${v}">${r}</option>`).join(''))}</div>
+      <div class="ed-grupo">${b('insertUnorderedList', 'Lista com marcadores (Ctrl+Shift+8)', ICO.lista, ' aria-pressed="false"')}${b('insertOrderedList', 'Lista numerada (Ctrl+Shift+7)', ED.ol, ' aria-pressed="false"')}${b('outdent', 'Diminuir recuo (Shift+Tab)', ED.recuoMenos)}${b('indent', 'Aumentar recuo (Tab)', ED.recuoMais)}</div>
+      <div class="ed-grupo">${b('link', 'Inserir link (Ctrl+K)', EI.link)}${b('imagem', 'Inserir imagem', ED.imagem)}${b('tabela', 'Inserir tabela', ED.tabela)}${b('insertHorizontalRule', 'Inserir linha horizontal', ED.menos)}${b('limpar', 'Limpar formatação (Ctrl+\\)', ED.limpar)}</div>
+      <div class="ed-ctx" data-esc-ctx="tabela" hidden><span class="ed-ctx-rot">Tabela</span>${b('lin-abaixo', 'Inserir linha abaixo', 'Linha abaixo')}${b('col-dir', 'Inserir coluna à direita', 'Coluna à direita')}${b('lin-del', 'Excluir a linha', 'Excluir linha')}${b('col-del', 'Excluir a coluna', 'Excluir coluna')}${b('tab-del', 'Excluir a tabela', 'Excluir tabela')}</div>
+      <div class="ed-ctx" data-esc-ctx="imagem" hidden><span class="ed-ctx-rot">Imagem</span><label class="ed-faixa">Largura<input type="range" min="10" max="100" step="1" value="100" data-esc-larg aria-label="Largura da imagem, em % da página"><output data-esc-larg-v>100%</output></label>${b('img-del', 'Remover a imagem', 'Remover imagem')}</div>
+    </div>`;
+  }
+
+  async function pedirRasc(url, corpo) {
+    const op = corpo ? { method: 'POST', headers: cabecalhos({ 'Content-Type': 'application/json' }), body: JSON.stringify(corpo) } : { cache: 'no-store', headers: cabecalhos() };
+    const r = await fetch(url, op);
+    const j = await r.json().catch(() => ({}));
+    if (r.status === 401) esquecerSessao();
+    return { status: r.status, j };
+  }
+
+  async function renderEscrever() {
+    document.title = 'Escrever · Missão Fiscal';
+    if (servidorLocal === null) { vista.innerHTML = '<div class="esc-vazio"><p>Verificando o servidor local…</p></div>'; await servidorVerificado; await admVerificado; if (rota && rota.v === 'escrever') renderEscrever(); return; }
+    if (!servidorLocal || !adm) {
+      vista.innerHTML = `<div class="esc-vazio"><h1 class="esc-h1">${ICO.caneta}Escrever ${dica('Disponível no computador, com o site aberto por python sistema/gerar.py --servir e entrando como administrador. Os resumos ficam na pasta ENTRADA até o “processe a entrada”.')}</h1>
+        ${servidorLocal ? '<button class="bt bt-p" type="button" data-escrita="entrar">Entrar como administrador</button>' : ''}</div>`;
+      return;
+    }
+    const { status, j } = await pedirRasc(RASC.lista).catch(() => ({ status: 0, j: {} }));
+    if (!rota || rota.v !== 'escrever') return;
+    if (status === 404) { vista.innerHTML = '<div class="esc-vazio"><p>O servidor aberto no terminal é de antes desta página: feche-o (Ctrl+C) e abra de novo com <code>python sistema/gerar.py --servir</code>.</p></div>'; return; }
+    if (!j.ok) { vista.innerHTML = `<div class="esc-vazio"><p>${esc(j.erro || 'Não consegui falar com o servidor local.')}</p></div>`; return; }
+    const lista = j.rascunhos.sort((a, b) => b.alterado.localeCompare(a.alterado));
+    const novoLocal = guarda.ler(escLocal(''), null);
+    vista.innerHTML = `<div class="esc">
+      <aside class="esc-lat" aria-label="Resumos a processar">
+        <button class="bt bt-p esc-novo" type="button" data-escrita="novo">${ICO.mais}Novo resumo</button>
+        <p class="nav-rot">Para processar ${dica('Ficam em ENTRADA/. Ao fim do dia, peça ao Claude: “processe a entrada”.')}</p>
+        <ul class="esc-lista">${novoLocal ? `<li><button type="button" data-esc-abrir="">${esc(novoLocal.titulo || 'Novo resumo')}<span>${esc(novoLocal.materia || '')} · não salvo</span></button></li>` : ''}${lista.map(r => `<li><button type="button" data-esc-abrir="${esc(r.arq)}">${esc(r.titulo)}<span>${esc(r.materia)} · ${dataBR(r.data)} · ${plural(r.palavras, 'palavra', 'palavras')}</span></button></li>`).join('') || (novoLocal ? '' : '<li class="esc-nada">Nenhum. O próximo começa ao lado.</li>')}</ul>
+      </aside>
+      <section class="esc-doc">
+        <div class="esc-cab">
+          <input class="esc-tit" data-esc-campo="titulo" placeholder="Título do resumo" aria-label="Título do resumo" spellcheck="true" lang="pt-BR">
+          <div class="esc-meta">
+            <select class="ed-sel" data-esc-campo="materia" aria-label="Matéria">${D.materias.map(m => `<option>${esc(m.nome)}</option>`).join('')}</select>
+            <input class="ed-sel esc-data" type="date" data-esc-campo="data" aria-label="Data do estudo">
+            <span class="esc-st" role="status" aria-live="polite" data-esc-st></span>
+            <span class="esc-conta" data-esc-conta></span>
+            <button class="bt-icone" type="button" data-escrita="descartar" title="Descartar este resumo" aria-label="Descartar este resumo">${ICO.lixo}</button>
+          </div>
+        </div>
+        ${barraEscrever()}
+        <div class="esc-mesa"><div class="esc-folha" contenteditable="true" spellcheck="true" lang="pt-BR" role="textbox" aria-multiline="true" aria-label="Texto do resumo"></div></div>
+      </section></div>`;
+    const atual = guarda.ler('esc.atual', null);
+    const alvo = atual !== null && (atual === '' ? novoLocal : lista.some(r => r.arq === atual)) ? atual : lista.length ? lista[0].arq : '';
+    abrirRascunho(alvo);
+  }
+
+  async function abrirRascunho(arq) {
+    await salvarRascunhoAgora();
+    if (!rota || rota.v !== 'escrever') return;
+    const folha = $('.esc-folha');
+    if (!folha) return;
+    $$('[data-esc-abrir]').forEach(x => x.toggleAttribute('aria-current', x.dataset.escAbrir === arq));
+    const local = guarda.ler(escLocal(arq), null);
+    let html = '', base = null;
+    if (arq) {
+      const { j } = await pedirRasc(RASC.um + '?arq=' + encodeURIComponent(arq)).catch(() => ({ j: {} }));
+      if (!j.ok) { mostrarRecado('Este resumo não está mais em ENTRADA (já foi processado?).', 'alerta'); try { localStorage.removeItem('estudos.' + escLocal(arq)); } catch (e) { /* */ } guarda.gravar('esc.atual', ''); renderEscrever(); return; }
+      base = j;
+      html = j.html;
+    }
+    escrita = { arq, versao: base ? base.versao : null, materia: base ? base.materia : (local && local.materia) || guarda.ler('esc.materia', D.materias[0].nome), data: base ? base.data : (local && local.data) || hojeISO(), titulo: base ? base.titulo : (local && local.titulo) || '', sujo: false, salvando: null, t: 0, folha, tam: null, salvoEm: base ? new Date(base.alterado) : null };
+    folha.innerHTML = html && html.replace(/<p><br><\/p>/g, '').trim() ? html : '<p><br></p>';
+    if (local && (!arq || local.versao === escrita.versao) && local.html !== undefined) { // mudanças que não chegaram ao servidor
+      folha.innerHTML = local.html || '<p><br></p>';
+      if (base) { // imagens já gravadas voltam do servidor
+        const fontes = {};
+        new DOMParser().parseFromString(base.html, 'text/html').querySelectorAll('img[data-arquivo]').forEach(i => { fontes[i.dataset.arquivo] = i.getAttribute('src'); });
+        $$('img[data-arquivo]', folha).forEach(i => { if (!i.getAttribute('src') && fontes[i.dataset.arquivo]) i.setAttribute('src', fontes[i.dataset.arquivo]); });
+      }
+      if (local.titulo !== undefined) escrita.titulo = local.titulo;
+      escrita.sujo = true;
+    }
+    guarda.gravar('esc.atual', arq);
+    const tit = $('[data-esc-campo="titulo"]'), mat = $('[data-esc-campo="materia"]'), dt = $('[data-esc-campo="data"]');
+    tit.value = escrita.titulo;
+    mat.value = escrita.materia;
+    dt.value = escrita.data;
+    mat.disabled = dt.disabled = !!arq;
+    mat.title = dt.title = arq ? 'Fixados no nome do arquivo, ao criar o resumo' : '';
+    try { document.execCommand('defaultParagraphSeparator', false, 'p'); } catch (e) { /* */ }
+    escStatus();
+    escContar();
+    if (escrita.sujo) agendarSalvar(300);
+    $('[data-esc-sel="tamanho"]').value = ESC_PADRAO_PT;
+    $('[data-esc-sel="espaco"]').value = '1.15';
+    if (!arq && !folha.textContent.trim()) setTimeout(() => (tit.value ? folha : tit).focus(), 0);
+  }
+
+  function escStatus(texto, erro) {
+    const st = $('[data-esc-st]');
+    if (!st || !escrita) return;
+    if (texto === undefined) {
+      if (escrita.salvando || escrita.sujo) texto = 'Salvando…';
+      else if (!escrita.arq) texto = 'Novo: salva ao escrever';
+      else texto = escrita.salvoEm ? `Salvo às ${escrita.salvoEm.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}` : 'Salvo';
+    }
+    st.textContent = texto;
+    st.classList.toggle('erro', !!erro);
+  }
+  function escContar() {
+    const f = escFolha(), c = $('[data-esc-conta]');
+    if (!f || !c) return;
+    const n = (f.innerText.match(/[\p{L}\p{N}]+/gu) || []).length;
+    c.textContent = plural(n, 'palavra', 'palavras');
+  }
+
+  // HTML para gravar: imagens já salvas vão só com o nome (o servidor já tem o arquivo).
+  function escHtml(paraLocal) {
+    const f = escFolha();
+    let k = 0;
+    $$('img', f).forEach(i => { if (!i.dataset.arquivo && (i.getAttribute('src') || '').startsWith('data:') && !i.dataset.tmp) i.dataset.tmp = Date.now().toString(36) + (k++); });
+    const c = f.cloneNode(true);
+    $$('.esc-img-sel', c).forEach(i => { i.classList.remove('esc-img-sel'); if (!i.classList.length) i.removeAttribute('class'); });
+    $$('img[data-arquivo]', c).forEach(i => i.removeAttribute('src'));
+    if (paraLocal) $$('img[data-tmp]', c).forEach(i => { if ((i.getAttribute('src') || '').length > 1500000) i.removeAttribute('src'); });
+    return c.innerHTML.replace(/​/g, '');
+  }
+  function marcarEscSujo() {
+    if (!escrita) return;
+    escrita.sujo = true;
+    try { localStorage.setItem('estudos.' + escLocal(escrita.arq), JSON.stringify({ html: escHtml(true), titulo: escrita.titulo, materia: escrita.materia, data: escrita.data, versao: escrita.versao })); } catch (e) { /* cheio: fica só o servidor */ }
+    escStatus();
+    escContar();
+    agendarSalvar(1500);
+  }
+  function agendarSalvar(ms) {
+    clearTimeout(escrita.t);
+    escrita.t = setTimeout(() => salvarRascunhoAgora(), ms);
+  }
+  async function salvarRascunhoAgora() {
+    if (!escrita) return;
+    clearTimeout(escrita.t);
+    if (escrita.salvando) { await escrita.salvando; if (!escrita || !escrita.sujo) return; }
+    if (!escrita.sujo) return;
+    const alvo = escrita;
+    const tarefa = (async () => {
+      try {
+        if (!alvo.arq) {
+          if (!escFolha() || (!alvo.folha.textContent.trim() && !$('img, table', alvo.folha) && !alvo.titulo.trim())) { alvo.sujo = false; return; }
+          const n = await pedirRasc(RASC.novo, { materia: alvo.materia, data: alvo.data, titulo: alvo.titulo || 'Resumo' });
+          if (!n.j.ok) throw new Error(n.j.erro || `erro ${n.status}`);
+          alvo.arq = n.j.arq;
+          alvo.versao = n.j.versao;
+          try { localStorage.removeItem('estudos.' + escLocal('')); } catch (e) { /* */ }
+          guarda.gravar('esc.materia', alvo.materia);
+          if (escrita === alvo) {
+            guarda.gravar('esc.atual', alvo.arq);
+            $$('[data-esc-campo="materia"], [data-esc-campo="data"]').forEach(x => { x.disabled = true; });
+          }
+        }
+        alvo.sujo = false;
+        const corpo = alvo.folha.isConnected ? escHtml(false) : (guarda.ler(escLocal(alvo.arq), {}).html || '');
+        const { status, j } = await pedirRasc(RASC.um, { arq: alvo.arq, versao: alvo.versao, html: corpo, titulo: alvo.titulo });
+        if (!j.ok) {
+          alvo.sujo = true;
+          if (status === 404) { if (escrita === alvo) { mostrarRecado('Este resumo já saiu de ENTRADA (processado). O texto que estava na tela ficou guardado neste navegador.', 'alerta'); } throw new Error('rascunho não encontrado'); }
+          throw new Error(j.erro || `erro ${status}`);
+        }
+        alvo.versao = j.versao;
+        alvo.salvoEm = new Date();
+        Object.entries(j.imagens || {}).forEach(([tmp, nome]) => { const i = alvo.folha.querySelector(`img[data-tmp="${tmp}"]`); if (i) { i.dataset.arquivo = nome; delete i.dataset.tmp; } });
+        if (!alvo.sujo) { try { localStorage.removeItem('estudos.' + escLocal(alvo.arq)); } catch (e) { /* */ } }
+        if (escrita === alvo) { escStatus(); const li = $(`[data-esc-abrir="${CSS.escape(alvo.arq)}"]`); if (!li) atualizarListaEsc(); }
+      } catch (e) {
+        if (escrita === alvo) escStatus('Não salvou no servidor (' + e.message + '): está guardado neste navegador', true);
+      }
+    })();
+    alvo.salvando = tarefa;
+    await tarefa;
+    alvo.salvando = null;
+    if (escrita === alvo && !alvo.sujo && !$('[data-esc-st]').classList.contains('erro')) escStatus();
+  }
+  async function atualizarListaEsc() {
+    const { j } = await pedirRasc(RASC.lista).catch(() => ({ j: {} }));
+    const ul = $('.esc-lista');
+    if (!j.ok || !ul || !escrita) return;
+    ul.innerHTML = j.rascunhos.sort((a, b) => b.alterado.localeCompare(a.alterado)).map(r => `<li><button type="button" data-esc-abrir="${esc(r.arq)}"${r.arq === escrita.arq ? ' aria-current="true"' : ''}>${esc(r.titulo)}<span>${esc(r.materia)} · ${dataBR(r.data)} · ${plural(r.palavras, 'palavra', 'palavras')}</span></button></li>`).join('');
+  }
+
+  // -- seleção e comandos
+  let escFaixa = null;
+  function escGuardarSel() {
+    const f = escFolha(), s = getSelection();
+    if (f && s.rangeCount && f.contains(s.anchorNode)) escFaixa = s.getRangeAt(0).cloneRange();
+  }
+  function escVoltarSel() {
+    const f = escFolha();
+    if (!f) return;
+    const s = getSelection();
+    if (document.activeElement === f && s.rangeCount && f.contains(s.anchorNode)) return; // a seleção já está no texto
+    f.focus({ preventScroll: true });
+    if (escFaixa && f.contains(escFaixa.startContainer)) { s.removeAllRanges(); s.addRange(escFaixa); }
+  }
+  function escCmd(cmd, valor, css) {
+    escVoltarSel();
+    document.execCommand('styleWithCSS', false, !!css);
+    document.execCommand(cmd, false, valor);
+    escNormalizar();
+    marcarEscSujo();
+    escBarra();
+  }
+  const escNoDe = n => (n && n.nodeType === 3 ? n.parentNode : n);
+  function escBloco(n) {
+    const f = escFolha();
+    for (let e = escNoDe(n); e && e !== f; e = e.parentNode) if (/^(P|H[1-6]|LI|BLOCKQUOTE|DIV|TD|TH)$/.test(e.tagName)) return e;
+    return null;
+  }
+  function escBlocosSel() {
+    const s = getSelection(), f = escFolha();
+    if (!s.rangeCount || !f) return [];
+    const r = s.getRangeAt(0);
+    const lista = $$('p, h1, h2, h3, h4, li, blockquote, div', f).filter(b => r.intersectsNode(b) && !b.querySelector('p, h1, h2, h3, h4, li, div'));
+    if (lista.length) return lista;
+    const b = escBloco(r.startContainer);
+    return b ? [b] : [];
+  }
+  function escTamanhoAtual() {
+    const s = getSelection();
+    const el = s.rangeCount ? escNoDe(s.anchorNode) : null;
+    if (!el || !escFolha() || !escFolha().contains(el)) return ESC_PADRAO_PT;
+    return Math.round(parseFloat(getComputedStyle(el).fontSize) * 0.75);
+  }
+  // Com o cursor parado (nada selecionado), o Chrome esquece o tamanho e a cor antes da próxima
+  // letra: entra um <span> com o estilo e um espaço de largura zero, e o cursor fica dentro dele.
+  function escEstiloNoCursor(prop, valor) {
+    const s = getSelection();
+    if (!s.rangeCount || !s.isCollapsed) return false;
+    const span = document.createElement('span');
+    span.style.setProperty(prop, valor);
+    span.textContent = '​';
+    const r = s.getRangeAt(0);
+    r.insertNode(span);
+    s.collapse(span.firstChild, 1);
+    marcarEscSujo();
+    escBarra();
+    return true;
+  }
+  // O Chrome põe listas e outros blocos dentro de <p>: o bloco sai do <p>, sem perder o cursor.
+  function escNormalizar() {
+    const f = escFolha();
+    if (!f) return;
+    const s = getSelection(), no = s.rangeCount ? s.anchorNode : null, pos = s.rangeCount ? s.anchorOffset : 0;
+    let mexeu = false;
+    $$('p', f).forEach(p => {
+      if (!p.isConnected || !p.querySelector(':scope > ul, :scope > ol, :scope > p, :scope > h1, :scope > h2, :scope > h3, :scope > h4, :scope > table, :scope > blockquote')) return;
+      const estilo = p.getAttribute('style');
+      let solto = null;
+      Array.from(p.childNodes).forEach(n => {
+        if (n.nodeType === 1 && /^(UL|OL|P|H[1-4]|TABLE|BLOCKQUOTE)$/.test(n.tagName)) { p.parentNode.insertBefore(n, p); solto = null; return; }
+        if (n.nodeType === 3 && !n.nodeValue.trim() && !solto) { n.remove(); return; }
+        if (!solto) { solto = document.createElement('p'); if (estilo) solto.setAttribute('style', estilo); p.parentNode.insertBefore(solto, p); }
+        solto.appendChild(n);
+      });
+      p.remove();
+      mexeu = true;
+    });
+    if (mexeu && no && no.isConnected) { try { s.collapse(no, pos); } catch (e) { /* */ } }
+  }
+  function escAplicarTamanho(pt) {
+    escVoltarSel();
+    escrita.tam = pt;
+    if (escEstiloNoCursor('font-size', pt + 'pt')) return;
+    document.execCommand('styleWithCSS', false, false);
+    document.execCommand('fontSize', false, '7');
+    escTrocarFontes();
+    marcarEscSujo();
+    escBarra();
+  }
+  function escTrocarFontes() { // <font size="7"> (do execCommand) vira <span style="font-size:Npt">
+    const f = escFolha();
+    if (!f) return;
+    $$('font', f).forEach(fo => {
+      const s = document.createElement('span');
+      if (fo.getAttribute('size') === '7' && escrita.tam) { s.style.fontSize = escrita.tam + 'pt'; $$('[style*="font-size"]', fo).forEach(x => { x.style.fontSize = ''; if (!x.getAttribute('style')) x.removeAttribute('style'); }); }
+      if (fo.getAttribute('color')) s.style.color = fo.getAttribute('color');
+      while (fo.firstChild) s.appendChild(fo.firstChild);
+      const sel = getSelection(), reposicionar = sel.rangeCount && fo.contains(sel.anchorNode);
+      fo.replaceWith(s);
+      if (reposicionar && s.lastChild) { const r = document.createRange(); r.selectNodeContents(s); r.collapse(false); sel.removeAllRanges(); sel.addRange(r); }
+    });
+  }
+  function escPassoTamanho(dir) {
+    const atual = escTamanhoAtual();
+    const prox = dir > 0 ? ESC_TAMANHOS.find(n => n > atual) : ESC_TAMANHOS.slice().reverse().find(n => n < atual);
+    if (prox) escAplicarTamanho(prox);
+  }
+  function escEstilo(tag) {
+    escCmd('formatBlock', tag === 'blockquote' ? 'blockquote' : tag);
+  }
+  function escEspaco(v) {
+    escVoltarSel();
+    escBlocosSel().forEach(b => { b.style.lineHeight = v; });
+    marcarEscSujo();
+  }
+  function escLimpar() {
+    escVoltarSel();
+    document.execCommand('removeFormat');
+    document.execCommand('unlink');
+    escBlocosSel().forEach(b => { ['lineHeight', 'textAlign', 'fontSize', 'color', 'backgroundColor'].forEach(p => { b.style[p] = ''; }); if (!b.getAttribute('style')) b.removeAttribute('style'); });
+    $$('span', escFolha()).forEach(s => { if (getSelection().containsNode(s, true)) { s.style.fontSize = ''; s.style.color = ''; s.style.backgroundColor = ''; if (!s.getAttribute('style')) desembrulhar(s); } });
+    document.execCommand('formatBlock', false, 'p');
+    marcarEscSujo();
+    escBarra();
+  }
+  function escLink() {
+    escGuardarSel();
+    const s = getSelection(), vazio = !s.rangeCount || s.isCollapsed;
+    const a = s.rangeCount && escNoDe(s.anchorNode) && escNoDe(s.anchorNode).closest && escNoDe(s.anchorNode).closest('a');
+    abrirDialogo({
+      titulo: a ? 'Editar link' : 'Inserir link',
+      corpo: `${vazio && !a ? '<label class="dlg-rot">Texto<input id="ui-esc-lt"></label>' : ''}<label class="dlg-rot">Endereço<input id="ui-esc-lu" type="url" placeholder="https://" value="${a ? esc(a.getAttribute('href') || '') : ''}"></label>`,
+      botoes: [...(a ? [{ rot: 'Remover link', lado: 'esq', acao: () => { escVoltarSel(); const r = document.createRange(); r.selectNodeContents(a); getSelection().removeAllRanges(); getSelection().addRange(r); document.execCommand('unlink'); marcarEscSujo(); } }] : []), { rot: 'Cancelar', lado: 'esq' }, { rot: 'Aplicar', principal: true, acao: () => {
+        let url = $('#ui-esc-lu').value.trim();
+        if (!url) return false;
+        if (!/^[a-z]+:/i.test(url)) url = 'https://' + url;
+        const texto = $('#ui-esc-lt') ? $('#ui-esc-lt').value.trim() : '';
+        setTimeout(() => {
+          escVoltarSel();
+          if (a) { a.setAttribute('href', url); marcarEscSujo(); return; }
+          if (vazio) document.execCommand('insertHTML', false, `<a href="${esc(url)}">${esc(texto || url)}</a>&nbsp;`);
+          else document.execCommand('createLink', false, url);
+          marcarEscSujo();
+        }, 0);
+      } }],
+      aoAbrir: d => ($('#ui-esc-lt', d) || $('#ui-esc-lu', d)).focus()
+    });
+  }
+  function escInserirImagens(arquivos) {
+    Array.from(arquivos || []).filter(f => /^image\/(png|jpe?g|gif|webp)$/.test(f.type)).forEach(f => {
+      const leitor = new FileReader();
+      leitor.onload = () => { escVoltarSel(); document.execCommand('insertHTML', false, `<img src="${leitor.result}" alt="imagem" style="width:60%">`); marcarEscSujo(); escGuardarSel(); };
+      leitor.readAsDataURL(f);
+    });
+  }
+  function escTabela() {
+    const cel = '<td><br></td>'.repeat(3);
+    escCmd('insertHTML', `<table><tbody><tr>${cel}</tr><tr>${cel}</tr><tr>${cel}</tr></tbody></table><p><br></p>`);
+  }
+  function escAcaoTabela(acao) {
+    const s = getSelection(), td = s.rangeCount && escNoDe(s.anchorNode) && escNoDe(s.anchorNode).closest('td, th');
+    if (!td || !escFolha().contains(td)) return;
+    const tr = td.parentNode, tabela = td.closest('table'), col = Array.from(tr.children).indexOf(td);
+    if (acao === 'lin-abaixo') { const n = tr.cloneNode(true); $$('td, th', n).forEach(c => { c.innerHTML = '<br>'; }); tr.after(n); }
+    else if (acao === 'col-dir') $$('tr', tabela).forEach(l => { const c = l.children[col]; if (c) { const n = document.createElement(c.tagName); n.innerHTML = '<br>'; c.after(n); } });
+    else if (acao === 'lin-del') { if ($$('tr', tabela).length > 1) tr.remove(); else tabela.remove(); }
+    else if (acao === 'col-del') { if (tr.children.length > 1) $$('tr', tabela).forEach(l => { if (l.children[col]) l.children[col].remove(); }); else tabela.remove(); }
+    else if (acao === 'tab-del') tabela.remove();
+    marcarEscSujo();
+    escBarra();
+  }
+  let escImg = null;
+  function escSelecionarImg(img) {
+    if (escImg) { escImg.classList.remove('esc-img-sel'); if (!escImg.classList.length) escImg.removeAttribute('class'); }
+    escImg = img;
+    if (img) img.classList.add('esc-img-sel');
+    escBarra();
+  }
+  function escBarra() {
+    const barra = $('.esc-barra'), f = escFolha();
+    if (!barra || !f) return;
+    const s = getSelection(), dentro = s.rangeCount && f.contains(s.anchorNode);
+    if (dentro) {
+      $$('[data-esc-cmd][aria-pressed]', barra).forEach(bt => { let v = false; try { v = document.queryCommandState(bt.dataset.escCmd); } catch (e) { /* */ } bt.setAttribute('aria-pressed', v ? 'true' : 'false'); });
+      let bloco = '';
+      try { bloco = (document.queryCommandValue('formatBlock') || '').toLowerCase(); } catch (e) { /* */ }
+      const est = $('[data-esc-sel="estilo"]', barra);
+      est.value = ESC_ESTILOS.some(([v]) => v === bloco) ? bloco : 'p';
+      const tam = escTamanhoAtual(), selTam = $('[data-esc-sel="tamanho"]', barra);
+      if (!ESC_TAMANHOS.includes(tam)) { let o = $('option[data-extra]', selTam); if (!o) { o = document.createElement('option'); o.dataset.extra = '1'; selTam.prepend(o); } o.value = o.textContent = tam; } else { const o = $('option[data-extra]', selTam); if (o) o.remove(); }
+      selTam.value = tam;
+      const b = escBloco(s.anchorNode), lh = b ? b.style.lineHeight : '';
+      $('[data-esc-sel="espaco"]', barra).value = ESC_ESPACOS.some(([v]) => v === lh) ? lh : '1.15';
+    }
+    const td = dentro && escNoDe(s.anchorNode).closest && escNoDe(s.anchorNode).closest('td, th');
+    $('[data-esc-ctx="tabela"]', barra).hidden = !td;
+    const ctxImg = $('[data-esc-ctx="imagem"]', barra);
+    ctxImg.hidden = !(escImg && f.contains(escImg));
+    if (!ctxImg.hidden) { const w = parseInt(escImg.style.width, 10) || 100; $('[data-esc-larg]', barra).value = w; $('[data-esc-larg-v]', barra).textContent = w + '%'; }
+  }
+
+  // -- colar: mantém a formatação básica (Word, Docs, sites) e tira o resto
+  const ESC_TAGS = new Set(['P', 'H1', 'H2', 'H3', 'H4', 'BR', 'B', 'STRONG', 'I', 'EM', 'U', 'S', 'STRIKE', 'DEL', 'UL', 'OL', 'LI', 'TABLE', 'THEAD', 'TBODY', 'TR', 'TD', 'TH', 'IMG', 'A', 'SPAN', 'BLOCKQUOTE', 'HR', 'SUB', 'SUP']);
+  const ESC_FORA = new Set(['SCRIPT', 'STYLE', 'META', 'LINK', 'TITLE', 'HEAD', 'NOSCRIPT', 'TEMPLATE', 'IFRAME', 'OBJECT', 'SVG', 'BUTTON', 'INPUT', 'SELECT', 'TEXTAREA']);
+  const ESC_ESTILOS_OK = ['font-weight', 'font-style', 'text-decoration', 'text-decoration-line', 'color', 'background-color', 'font-size', 'text-align', 'line-height'];
+  function escLimparColado(h) {
+    const doc = new DOMParser().parseFromString(h, 'text/html');
+    const andar = el => {
+      Array.from(el.childNodes).forEach(n => {
+        if (n.nodeType === 3) { if (!n.parentNode.closest || !n.parentNode.closest('pre')) n.nodeValue = n.nodeValue.replace(/[\r\n\t ]+/g, ' '); return; }
+        if (n.nodeType !== 1) { n.remove(); return; }
+        const t = n.tagName.toUpperCase();
+        if (ESC_FORA.has(t) || t.includes(':')) { n.remove(); return; }
+        andar(n);
+        if (t === 'IMG' && /^file:/i.test(n.getAttribute('src') || '')) { n.remove(); return; }
+        const estilo = n.getAttribute('style') || '';
+        const peso = /font-weight\s*:\s*(normal|400)/i.test(estilo);
+        if ((t === 'B' && peso) || !ESC_TAGS.has(t)) { // o Google Docs embrulha tudo num <b style="font-weight:normal">
+          if (/^(DIV|SECTION|ARTICLE|HEADER|FOOTER|MAIN|ASIDE)$/.test(t) && !n.querySelector('p, h1, h2, h3, h4, ul, ol, table, div')) { const p = doc.createElement('p'); while (n.firstChild) p.appendChild(n.firstChild); n.replaceWith(p); return; }
+          if (t === 'H5' || t === 'H6') { const h3 = doc.createElement('h3'); while (n.firstChild) h3.appendChild(n.firstChild); n.replaceWith(h3); return; }
+          desembrulhar(n);
+          return;
+        }
+        const manter = { A: ['href'], IMG: ['src', 'alt'], TD: ['colspan', 'rowspan'], TH: ['colspan', 'rowspan'], OL: ['start'] }[t] || [];
+        Array.from(n.attributes).forEach(a => { if (a.name !== 'style' && !manter.includes(a.name)) n.removeAttribute(a.name); });
+        const decl = estilo.split(';').map(x => x.split(':')).filter(([k, v]) => k && v && ESC_ESTILOS_OK.includes(k.trim().toLowerCase())).map(([k, v]) => [k.trim().toLowerCase(), v.trim()])
+          .filter(([k, v]) => !(k === 'color' && /^(#000(000)?|rgb\(0,\s*0,\s*0\)|black|windowtext)$/i.test(v)) && !(k === 'background-color' && /^(transparent|#fff(fff)?|white|rgb\(255,\s*255,\s*255\)|initial|inherit)$/i.test(v))
+            && !(k === 'font-size' && /^(11pt|medium|inherit|initial)$/i.test(v)) && !(k === 'font-weight' && /^(normal|400|inherit)$/i.test(v)) && !(k === 'text-align' && /^(left|start|inherit)$/i.test(v)) && !(k === 'line-height' && /^(normal|inherit)$/i.test(v)));
+        if (decl.length) n.setAttribute('style', decl.map(([k, v]) => `${k}:${v}`).join(';')); else n.removeAttribute('style');
+        if (t === 'SPAN' && !n.attributes.length) desembrulhar(n);
+      });
+    };
+    andar(doc.body);
+    return doc.body.innerHTML;
+  }
+
+  // -- eventos
+  vista.addEventListener('mousedown', e => {
+    if (!rota || rota.v !== 'escrever') return;
+    if (e.target.closest('.esc-barra button')) e.preventDefault(); // mantém a seleção no texto
+  });
+  vista.addEventListener('click', e => {
+    if (!rota || rota.v !== 'escrever') return;
+    const t = e.target;
+    const bEsc = t.closest('[data-escrita]');
+    if (bEsc) {
+      const a = bEsc.dataset.escrita;
+      if (a === 'entrar') dialogoEntrar(() => renderEscrever());
+      else if (a === 'novo') { salvarRascunhoAgora().then(() => { try { localStorage.removeItem('estudos.' + escLocal('')); } catch (er) { /* */ } guarda.gravar('esc.atual', ''); abrirRascunho(''); }); }
+      else if (a === 'descartar' && escrita) {
+        abrirDialogo({ titulo: 'Descartar este resumo?', corpo: '<p class="dlg-sub">Ele sai da pasta ENTRADA e não será processado. Uma cópia fica em <code>edicoes-anteriores/rascunhos-descartados</code>.</p>',
+          botoes: [{ rot: 'Cancelar', lado: 'esq' }, { rot: 'Descartar', principal: true, acao: () => {
+            const arq = escrita.arq;
+            clearTimeout(escrita.t);
+            escrita.sujo = false;
+            try { localStorage.removeItem('estudos.' + escLocal(arq)); } catch (er) { /* */ }
+            (arq ? pedirRasc(RASC.descartar, { arq }) : Promise.resolve()).then(() => { guarda.gravar('esc.atual', ''); escrita = null; renderEscrever(); });
+          } }] });
+      }
+      return;
+    }
+    const abrir = t.closest('[data-esc-abrir]');
+    if (abrir) { abrirRascunho(abrir.dataset.escAbrir); return; }
+    const cor = t.closest('[data-esc-cor]');
+    if (cor) {
+      const pal = cor.closest('[data-esc-paleta]'), tipo = pal.dataset.escPaleta, v = cor.dataset.escCor;
+      pal.hidden = true;
+      $(`[data-esc-amostra="${tipo}"]`).style.background = v || '';
+      if (v) { escVoltarSel(); if (escEstiloNoCursor(tipo === 'cor' ? 'color' : 'background-color', v)) return; }
+      if (tipo === 'cor') { if (v) escCmd('foreColor', v, true); else { escVoltarSel(); document.execCommand('styleWithCSS', false, true); document.execCommand('foreColor', false, 'inherit'); $$('[style*="color: inherit"], [style*="color:inherit"]', escFolha()).forEach(s => { s.style.color = ''; if (!s.getAttribute('style')) desembrulhar(s); }); marcarEscSujo(); } }
+      else escCmd('hiliteColor', v || 'transparent', true);
+      return;
+    }
+    const bt = t.closest('[data-esc-cmd]');
+    if (bt) {
+      const c = bt.dataset.escCmd;
+      $$('[data-esc-paleta]').forEach(p => { if (p.dataset.escPaleta !== c) p.hidden = true; });
+      if (c === 'cor' || c === 'realce') { escGuardarSel(); const p = $(`[data-esc-paleta="${c}"]`); p.hidden = !p.hidden; return; }
+      if (c === 'maior' || c === 'menor') escPassoTamanho(c === 'maior' ? 1 : -1);
+      else if (c === 'link') escLink();
+      else if (c === 'imagem') { escGuardarSel(); arqEsc.click(); }
+      else if (c === 'tabela') escTabela();
+      else if (c === 'limpar') escLimpar();
+      else if (c === 'img-del') { if (escImg) { escImg.remove(); escImg = null; marcarEscSujo(); escBarra(); } }
+      else if (/^(lin|col|tab)-/.test(c)) escAcaoTabela(c);
+      else escCmd(c);
+      return;
+    }
+    if (t.tagName === 'IMG' && t.closest('.esc-folha')) { escSelecionarImg(t); return; }
+    if (t.closest('.esc-folha')) escSelecionarImg(null);
+    if (!t.closest('.esc-ancora')) $$('[data-esc-paleta]').forEach(p => { p.hidden = true; });
+  });
+  vista.addEventListener('change', e => {
+    if (!rota || rota.v !== 'escrever' || !escrita) return;
+    const t = e.target;
+    if (t.dataset.escSel === 'estilo') escEstilo(t.value);
+    else if (t.dataset.escSel === 'tamanho') escAplicarTamanho(+t.value);
+    else if (t.dataset.escSel === 'espaco') escEspaco(t.value);
+    else if (t.dataset.escCampo === 'materia') { escrita.materia = t.value; marcarEscSujo(); }
+    else if (t.dataset.escCampo === 'data') { escrita.data = t.value || hojeISO(); marcarEscSujo(); }
+  });
+  vista.addEventListener('input', e => {
+    if (!rota || rota.v !== 'escrever' || !escrita) return;
+    const t = e.target;
+    if (t.matches('[data-esc-larg]')) { if (escImg) { escImg.style.width = t.value + '%'; $('[data-esc-larg-v]').textContent = t.value + '%'; marcarEscSujo(); } return; }
+    if (t.dataset.escCampo === 'titulo') { escrita.titulo = t.value; marcarEscSujo(); return; }
+    if (t.classList.contains('esc-folha')) {
+      if ($('font', t)) escTrocarFontes();
+      escNormalizar();
+      if (!t.firstElementChild && t.textContent) document.execCommand('formatBlock', false, 'p');
+      marcarEscSujo();
+    }
+  });
+  vista.addEventListener('paste', e => {
+    if (!rota || rota.v !== 'escrever' || !e.target.closest('.esc-folha')) return;
+    const cd = e.clipboardData;
+    if (!cd) return;
+    const imagens = Array.from(cd.files || []).filter(f => f.type.startsWith('image/'));
+    const h = cd.getData('text/html');
+    e.preventDefault();
+    if (imagens.length && !h) { escInserirImagens(imagens); return; }
+    if (h && !escColarSimples) document.execCommand('insertHTML', false, escLimparColado(h));
+    else document.execCommand('insertText', false, cd.getData('text/plain'));
+    escColarSimples = false;
+    marcarEscSujo();
+  });
+  let escColarSimples = false;
+  vista.addEventListener('drop', e => {
+    if (!rota || rota.v !== 'escrever' || !e.target.closest('.esc-folha')) return;
+    const arqs = Array.from((e.dataTransfer && e.dataTransfer.files) || []).filter(f => f.type.startsWith('image/'));
+    if (!arqs.length) return;
+    e.preventDefault();
+    const pos = document.caretRangeFromPoint ? document.caretRangeFromPoint(e.clientX, e.clientY) : null;
+    if (pos) { const s = getSelection(); s.removeAllRanges(); s.addRange(pos); escGuardarSel(); }
+    escInserirImagens(arqs);
+  });
+  vista.addEventListener('keydown', e => {
+    if (!rota || rota.v !== 'escrever' || !escrita) return;
+    if (e.target.dataset && e.target.dataset.escCampo === 'titulo' && e.key === 'Enter') { e.preventDefault(); escFolha().focus(); return; }
+    if (!e.target.closest('.esc-folha')) return;
+    const mod = e.ctrlKey || e.metaKey, c = e.code;
+    if (escImg && (e.key === 'Delete' || e.key === 'Backspace')) { e.preventDefault(); escImg.remove(); escImg = null; marcarEscSujo(); escBarra(); return; }
+    if (mod && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 's') { e.preventDefault(); salvarRascunhoAgora(); return; }
+    if (mod && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'k') { e.preventDefault(); escLink(); return; }
+    if (mod && e.shiftKey && !e.altKey && e.key.toLowerCase() === 'v') { escColarSimples = true; return; }
+    if (mod && !e.shiftKey && !e.altKey && (c === 'Backslash' || c === 'IntlBackslash')) { e.preventDefault(); escLimpar(); return; }
+    if (mod && e.altKey && /^Digit[0-3]$/.test(c)) { e.preventDefault(); escEstilo(c === 'Digit0' ? 'p' : 'h' + c.slice(-1)); return; }
+    if (mod && e.shiftKey && !e.altKey) {
+      const mapa = { Digit7: 'insertOrderedList', Digit8: 'insertUnorderedList', KeyL: 'justifyLeft', KeyE: 'justifyCenter', KeyR: 'justifyRight', KeyJ: 'justifyFull' };
+      if (mapa[c]) { e.preventDefault(); escCmd(mapa[c]); return; }
+      if (c === 'Period' || c === 'Comma') { e.preventDefault(); escGuardarSel(); escPassoTamanho(c === 'Period' ? 1 : -1); return; }
+    }
+    if (e.altKey && e.shiftKey && !mod && c === 'Digit5') { e.preventDefault(); escCmd('strikeThrough'); return; }
+    if (e.key === 'Tab') {
+      e.preventDefault();
+      const s = getSelection(), n = s.rangeCount ? escNoDe(s.anchorNode) : null;
+      const td = n && n.closest('td, th');
+      if (td) { // próxima célula (ou a anterior)
+        const cels = $$('td, th', td.closest('table')), i = cels.indexOf(td) + (e.shiftKey ? -1 : 1);
+        if (cels[i]) { const r = document.createRange(); r.selectNodeContents(cels[i]); r.collapse(false); s.removeAllRanges(); s.addRange(r); }
+        return;
+      }
+      if (n && n.closest('li')) { escCmd(e.shiftKey ? 'outdent' : 'indent'); return; }
+      if (!e.shiftKey) { document.execCommand('insertText', false, '\t'); marcarEscSujo(); }
+    }
+  });
+  document.addEventListener('selectionchange', () => {
+    if (!rota || rota.v !== 'escrever' || !escFolha()) return;
+    escGuardarSel();
+    escBarra();
+  });
+  const arqEsc = document.createElement('input');
+  arqEsc.type = 'file';
+  arqEsc.accept = 'image/png,image/jpeg,image/gif,image/webp';
+  arqEsc.multiple = true;
+  arqEsc.hidden = true;
+  document.body.appendChild(arqEsc);
+  arqEsc.addEventListener('change', () => { escInserirImagens(arqEsc.files); arqEsc.value = ''; });
+  window.addEventListener('beforeunload', e => { if (escrita && (escrita.sujo || escrita.salvando)) { salvarRascunhoAgora(); e.preventDefault(); e.returnValue = ''; } });
+
   // ---------- Partida ----------
   aplicarAjustes();
   desenharCaneta();
   desenharAdm();
-  servidorVerificado.then(conferirSessao);
+  const admVerificado = servidorVerificado.then(conferirSessao);
   rota = lerRota(location.hash);
   if (rota.v === 'busca') rota = { v: 'inicio' };
   renderizar(rota, {});

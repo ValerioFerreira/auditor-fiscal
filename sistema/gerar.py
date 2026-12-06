@@ -12,6 +12,10 @@ Uso (na raiz do projeto):
     python sistema/gerar.py --questoes-pendentes --me ["Matéria"]
     python sistema/gerar.py --cobrir "<Matéria>/Questões Múltipla Escolha/<tema>.md" [...]
                                          o mesmo para as questões de múltipla escolha
+    python sistema/gerar.py --importar-html "<Matéria>" <arquivo.html> [--origem "<endereço | título>"]
+                                         salva o HTML (ex.: resumo lido no Guruja) como a próxima
+                                         parte do resumo sintético e registra a origem em
+                                         _CONTROLE/guruja.md
 
 Não depende de nenhum pacote externo. Mantenha o código compatível com Python 3.9: o build da
 Vercel (vercel.json) roda este script com o python3 da imagem de build. A ordem das matérias e
@@ -104,6 +108,11 @@ SESSAO_DIAS = 30  # o login vale neste navegador até "Sair" ou por 30 dias
 ROTA_ENTRAR, ROTA_SESSAO = "/__estudos/entrar", "/__estudos/sessao"
 ROTA_FONTE, ROTA_SALVAR = "/__estudos/fonte", "/__estudos/salvar"
 EDICOES_ANTERIORES = RAIZ / "edicoes-anteriores"  # cópia de cada arquivo antes de uma edição
+# Página "Escrever" (só com --servir e logado): os resumos próprios ficam como rascunhos .html
+# em ENTRADA/ até o "processe a entrada" (ver a seção "Rascunhos").
+ENTRADA = RAIZ / "ENTRADA"
+ROTA_RASCUNHOS, ROTA_RASCUNHO = "/__estudos/rascunhos", "/__estudos/rascunho"
+ROTA_RASCUNHO_NOVO, ROTA_RASCUNHO_DESCARTAR = "/__estudos/rascunho-novo", "/__estudos/rascunho-descartar"
 TITULO_MAPA = "mapa mental"
 # Tamanho de uma página do resumo geral, em caracteres de texto (cerca de uma folha A4).
 CARACTERES_POR_PAGINA = 3000
@@ -934,6 +943,84 @@ def salvar_sintetico(pasta_materia: Path, texto: str = "", docx: bytes = b"") ->
     caminho = pasta / f"{nome}.md"
     with open(caminho, "x", encoding="utf-8", newline="\n") as f:
         f.write(md + "\n")
+    return caminho
+
+
+def html_para_md(h: str, pasta: Path, nome: str) -> str:
+    """Converte HTML (o resumo lido de uma página, como a do Guruja) em Markdown no estilo da base.
+
+    Usa o mesmo conversor do editor do site (Escritor): negrito, itálico, sublinhado, títulos,
+    listas, tabelas e quebras de linha. Imagens têm de vir embutidas (src="data:..."); viram
+    arquivos ao lado ("<nome> - imagem N.ext"). Se alguma palavra ou imagem se perderia na
+    conversão, nada fica gravado (ErroEdicao).
+    """
+    raiz = ler_html(h)
+    caminho = pasta / f"{nome}.md"
+    novas: list[tuple[Path, bytes]] = []
+    for k, img in enumerate(elementos(raiz, "img"), 1):
+        src = img.attrs.get("src", "").strip()
+        m = re.match(r"data:image/(png|jpe?g|gif|webp);base64,(.+)$", src, re.S)
+        if not m:
+            raise ErroEdicao(f"imagem sem os dados embutidos (só o endereço): {src[:100]}")
+        extensao = ".jpg" if m.group(1).startswith("jp") else "." + m.group(1)
+        arquivo = f"{nome} - imagem {k}{extensao}"
+        img.attrs["data-arquivo"] = arquivo
+        img.attrs["alt"] = re.sub(r"\s+", " ", img.attrs.get("alt", "")).strip() or "imagem"
+        novas.append((pasta / arquivo, base64.b64decode(m.group(2))))
+    for destino, dados in novas:
+        if destino.exists():
+            raise ErroEdicao(f"já existe {destino.name}")
+    for destino, dados in novas:
+        destino.write_bytes(dados)
+    try:
+        md = "\n\n".join(Escritor(renderizador_editor(caminho)).blocos(raiz.filhos))
+        if not md.strip():
+            raise ErroEdicao("nenhum texto encontrado no HTML")
+        md += "\n"
+        enviado = palavras_e_imagens(raiz)
+        gravado = palavras_e_imagens(ler_html(html_editor(md, caminho)))
+        if enviado != gravado:
+            for k, (x, y) in enumerate(zip(enviado[0] + [""], gravado[0] + [""])):
+                if x != y:
+                    perto = " ".join(enviado[0][max(0, k - 6):k + 6])
+                    raise ErroEdicao(f"a conversão mudaria o texto perto de “{perto}”; nada foi gravado")
+            raise ErroEdicao("a conversão perderia uma imagem; nada foi gravado")
+    except Exception:
+        for destino, _ in novas:
+            destino.unlink(missing_ok=True)
+        raise
+    return md
+
+
+def importar_html(materia: str, arquivo: Path, origem: str = "") -> Path:
+    """--importar-html: salva o HTML como a próxima parte do resumo sintético da matéria.
+
+    Com `origem` (ex.: "endereço da página | título"), registra a importação em
+    _CONTROLE/guruja.md, que lista o que já veio do Guruja (para não importar duas vezes).
+    """
+    pastas = pastas_das_materias()
+    pasta_materia = pastas.get(slug(materia))
+    if pasta_materia is None:
+        raise ErroEdicao(f"matéria desconhecida: {materia} (há: {', '.join(p.name for p in pastas.values())})")
+    pasta = pasta_materia / PASTA_SINTETICO
+    pasta.mkdir(exist_ok=True)
+    nome = proxima_parte(pasta)
+    md = html_para_md(decodificar(arquivo.read_bytes()), pasta, nome)
+    caminho = pasta / f"{nome}.md"
+    with open(caminho, "x", encoding="utf-8", newline="\n") as f:
+        f.write(md)
+    if origem.strip():
+        registro = BASE / CONTROLE / "guruja.md"
+        if not registro.exists():
+            registro.write_text(
+                "# Importações do Guruja\n\n"
+                "Resumos sintéticos trazidos do Guruja (python sistema/gerar.py --importar-html). "
+                "Um resumo listado aqui não é importado de novo.\n\n"
+                "| Data | Disciplina | Parte criada | Origem no Guruja |\n|---|---|---|---|\n",
+                encoding="utf-8", newline="\n")
+        celula = origem.strip().replace("|", "/").replace("\n", " ")
+        with open(registro, "a", encoding="utf-8", newline="\n") as f:
+            f.write(f"| {date.today().isoformat()} | {pasta_materia.name} | {caminho.name} | {celula} |\n")
     return caminho
 
 
@@ -3578,6 +3665,147 @@ def gerar(escrever_saida: bool = True) -> tuple["Base", dict, int]:
 TRAVA_GERACAO = threading.Lock()
 
 
+# ----------------------------------------------------------------------------- rascunhos
+#
+# A página "Escrever" grava cada resumo próprio em ENTRADA/ como um .html simples:
+#   ENTRADA/AAAA-MM-DD - <Matéria> - <título>.html
+# com <meta name="materia">, <meta name="data"> e <title>, e o texto no <body>, com a formatação
+# que o editor dá (tamanho, cor, realce e alinhamento em style="..."). As imagens ficam ao lado,
+# "<nome do arquivo> - imagem N.ext", e o <img src> aponta para elas: o arquivo abre em qualquer
+# navegador. No "processe a entrada" o .html e as imagens dele são lidos juntos e vão juntos para
+# ENTRADA/processados/.
+
+def _meta(h: str, nome: str) -> str:
+    m = re.search(rf'<meta name="{nome}" content="([^"]*)"', h)
+    return html.unescape(m.group(1)) if m else ""
+
+
+def rascunho_caminho(arq: object) -> Path | None:
+    """Rascunho pelo nome do arquivo: só .html direto em ENTRADA/ (sem pastas nem "..")."""
+    if not isinstance(arq, str) or not arq.lower().endswith(".html") or arq != Path(arq).name:
+        return None
+    if arq.startswith(".") or any(c in arq for c in '\\/:*?"<>|'):
+        return None
+    caminho = ENTRADA / arq
+    return caminho if caminho.is_file() else None
+
+
+def ler_rascunho(caminho: Path) -> dict:
+    dados = caminho.read_bytes()
+    h = dados.decode("utf-8", errors="replace")
+    m = re.search(r"<body[^>]*>(.*)</body>", h, re.S)
+    corpo = m.group(1).strip() if m else h
+    titulo = re.search(r"<title>(.*?)</title>", h, re.S)
+
+    def embutir(m: re.Match) -> str:  # imagem ao lado -> data: (o editor não lê arquivos)
+        tag, src = m.group(0), html.unescape(m.group(2))
+        arquivo = ENTRADA / src
+        if src != Path(src).name or not arquivo.is_file():
+            return tag
+        tipo = TIPOS_IMAGEM.get(arquivo.suffix.lower(), "image/png")
+        dados_img = base64.b64encode(arquivo.read_bytes()).decode("ascii")
+        return (tag.replace(m.group(1), f'src="data:{tipo};base64,{dados_img}" '
+                                        f'data-arquivo="{esc(src)}"', 1))
+
+    corpo = re.sub(r'<img\b[^>]*?(src="([^"]*)")[^>]*>', embutir, corpo)
+    return {"arq": caminho.name, "versao": versao_de(dados), "html": corpo,
+            "titulo": html.unescape(titulo.group(1).strip()) if titulo else caminho.stem,
+            "materia": _meta(h, "materia"), "data": _meta(h, "data"),
+            "alterado": datetime.fromtimestamp(caminho.stat().st_mtime).isoformat(timespec="seconds")}
+
+
+def listar_rascunhos() -> list[dict]:
+    if not ENTRADA.is_dir():
+        return []
+    saida = []
+    for p in sorted(ENTRADA.glob("*.html")):
+        r = ler_rascunho(p)
+        r["palavras"] = len(re.findall(r"\w+", texto_de_html(r.pop("html"))))
+        saida.append(r)
+    return saida
+
+
+def documento_rascunho(corpo: str, titulo: str, materia: str, data_estudo: str) -> str:
+    return ("<!DOCTYPE html>\n<html lang=\"pt-BR\">\n<head>\n<meta charset=\"utf-8\">\n"
+            f"<title>{esc(titulo)}</title>\n<meta name=\"materia\" content=\"{esc(materia)}\">\n"
+            f"<meta name=\"data\" content=\"{esc(data_estudo)}\">\n"
+            "<meta name=\"origem\" content=\"Missão Fiscal · Escrever\">\n"
+            "<style>body{font-family:Arial,sans-serif;max-width:21cm;margin:2cm auto;line-height:1.5}"
+            "img{max-width:100%}table{border-collapse:collapse}td,th{border:1px solid #999;"
+            "padding:4px 8px}</style>\n</head>\n<body>\n" + corpo.strip() + "\n</body>\n</html>\n")
+
+
+def novo_rascunho(materia: str, data_estudo: str, titulo: str) -> Path:
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", data_estudo or ""):
+        data_estudo = date.today().isoformat()
+    limpo = lambda s: re.sub(r"\s+", " ", re.sub(r'[\\/:*?"<>|\x00-\x1f]', " ", s)).strip(" .")
+    titulo = re.sub(r"\s+", " ", titulo).strip()[:120] or "Resumo"
+    base_nome = f"{data_estudo} - {limpo(materia)[:60] or 'Matéria'} - {limpo(titulo)[:80] or 'Resumo'}"
+    ENTRADA.mkdir(exist_ok=True)
+    caminho, n = ENTRADA / f"{base_nome}.html", 1
+    while caminho.exists():
+        n += 1
+        caminho = ENTRADA / f"{base_nome} ({n}).html"
+    caminho.write_text(documento_rascunho("<p><br></p>", titulo, materia, data_estudo),
+                       encoding="utf-8", newline="\n")
+    return caminho
+
+
+def salvar_rascunho(caminho: Path, corpo: str, titulo: str | None = None) -> dict:
+    """Grava o texto do editor: imagens novas (data:) viram arquivos ao lado; as que já eram
+    arquivos voltam a apontar para eles; imagens que saíram do texto são apagadas."""
+    atual = ler_rascunho(caminho)
+    stem = caminho.stem
+    usados = {int(m.group(1)) for p in ENTRADA.iterdir()
+              for m in [re.match(re.escape(stem) + r" - imagem (\d+)\.", p.name)] if m}
+    proximo = [max(usados, default=0)]
+    novos: list[tuple[str, bytes]] = []
+    nomes_tmp: dict[str, str] = {}  # data-tmp do editor -> arquivo criado (o editor passa a usá-lo)
+
+    def trocar(m: re.Match) -> str:
+        tag = m.group(0)
+        tmp = re.search(r'data-tmp="([^"]*)"', tag)
+        arq = re.search(r'data-arquivo="([^"]*)"', tag)
+        src = re.search(r'src="([^"]*)"', tag)
+        if arq and Path(html.unescape(arq.group(1))).name.startswith(stem + " - imagem "):
+            nome = html.unescape(arq.group(1))
+        else:
+            d = re.match(r"data:image/(png|jpe?g|gif|webp);base64,(.+)$",
+                         html.unescape(src.group(1)) if src else "", re.S)
+            if not d:
+                return tag  # imagem de fora: fica o endereço
+            proximo[0] += 1
+            extensao = ".jpg" if d.group(1).startswith("jp") else "." + d.group(1)
+            nome = f"{stem} - imagem {proximo[0]}{extensao}"
+            novos.append((nome, base64.b64decode(d.group(2))))
+            if tmp:
+                nomes_tmp[tmp.group(1)] = nome
+        tag = re.sub(r'\s*data-(?:arquivo|tmp)="[^"]*"', "", tag)
+        novo_src = f'src="{esc(nome)}"'
+        return tag.replace(src.group(0), novo_src, 1) if src else tag.replace("<img", f"<img {novo_src}", 1)
+
+    corpo = re.sub(r"<img\b[^>]*>", trocar, corpo)
+    for nome, dados in novos:
+        (ENTRADA / nome).write_bytes(dados)
+    em_uso = {html.unescape(s) for s in re.findall(r'<img\b[^>]*?src="([^"]*)"', corpo)}
+    for p in ENTRADA.iterdir():
+        if p.name.startswith(stem + " - imagem ") and p.name not in em_uso:
+            p.unlink()
+    caminho.write_text(documento_rascunho(corpo, titulo or atual["titulo"], atual["materia"],
+                                          atual["data"]), encoding="utf-8", newline="\n")
+    return nomes_tmp
+
+
+def descartar_rascunho(caminho: Path) -> Path:
+    """Tira o rascunho (e as imagens dele) de ENTRADA/, guardando em edicoes-anteriores/."""
+    destino = EDICOES_ANTERIORES / "rascunhos-descartados" / f"{datetime.now():%Y-%m-%d %H-%M-%S}"
+    destino.mkdir(parents=True, exist_ok=True)
+    for p in list(ENTRADA.iterdir()):
+        if p == caminho or p.name.startswith(caminho.stem + " - imagem "):
+            p.replace(destino / p.name)
+    return destino
+
+
 class Manipulador(http.server.SimpleHTTPRequestHandler):
     """Serve a pasta site/ sem cache, recebe as novas partes do resumo sintético e as edições.
 
@@ -3611,6 +3839,18 @@ class Manipulador(http.server.SimpleHTTPRequestHandler):
 
     def do_GET(self) -> None:
         url = urlsplit(self.path)
+        if url.path in (ROTA_RASCUNHOS, ROTA_RASCUNHO):
+            if not self.administrador():
+                self.responder(401, {"ok": False, "erro": "entre como administrador"})
+            elif url.path == ROTA_RASCUNHOS:
+                self.responder(200, {"ok": True, "rascunhos": listar_rascunhos()})
+            else:
+                caminho = rascunho_caminho((parse_qs(url.query).get("arq") or [""])[0])
+                if caminho is None:
+                    self.responder(404, {"ok": False, "erro": "rascunho não encontrado"})
+                else:
+                    self.responder(200, {"ok": True, **ler_rascunho(caminho)})
+            return
         if url.path in (ROTA_SINTETICO, ROTA_SESSAO, ROTA_FONTE):
             if not self.da_propria_pagina():
                 self.responder(403, {"ok": False, "erro": "pedido recusado"})
@@ -3642,6 +3882,12 @@ class Manipulador(http.server.SimpleHTTPRequestHandler):
 
     def do_POST(self) -> None:
         rota = urlsplit(self.path).path
+        if rota in (ROTA_RASCUNHO, ROTA_RASCUNHO_NOVO, ROTA_RASCUNHO_DESCARTAR):
+            if not self.administrador():
+                self.responder(401, {"ok": False, "erro": "a sessão expirou; entre de novo"})
+            else:
+                self.rascunho(rota)
+            return
         if rota not in (ROTA_SINTETICO, ROTA_ENTRAR, ROTA_SALVAR, ROTA_RELATO):
             self.responder(404, {"ok": False, "erro": "endereço desconhecido"})
             return
@@ -3659,6 +3905,41 @@ class Manipulador(http.server.SimpleHTTPRequestHandler):
             self.salvar_edicao()
         else:
             self.receber_sintetico()
+
+    def rascunho(self, rota: str) -> None:
+        pedido = self.ler_pedido()
+        if pedido is None:
+            return
+        with TRAVA_GERACAO:
+            if rota == ROTA_RASCUNHO_NOVO:
+                materia, titulo = pedido.get("materia"), pedido.get("titulo", "")
+                if not (isinstance(materia, str) and materia.strip() and isinstance(titulo, str)):
+                    self.responder(400, {"ok": False, "erro": "escolha a matéria"})
+                    return
+                caminho = novo_rascunho(materia, str(pedido.get("data") or ""), titulo)
+                print(f"Escrever: rascunho novo em ENTRADA/{caminho.name}", flush=True)
+                self.responder(200, {"ok": True, **ler_rascunho(caminho)})
+                return
+            caminho = rascunho_caminho(pedido.get("arq"))
+            if caminho is None:
+                self.responder(404, {"ok": False, "erro": "rascunho não encontrado (já processado?)"})
+                return
+            if rota == ROTA_RASCUNHO_DESCARTAR:
+                destino = descartar_rascunho(caminho)
+                print(f"Escrever: rascunho descartado ({destino.relative_to(RAIZ).as_posix()})", flush=True)
+                self.responder(200, {"ok": True})
+                return
+            corpo, titulo = pedido.get("html"), pedido.get("titulo")
+            if not isinstance(corpo, str) or (titulo is not None and not isinstance(titulo, str)):
+                self.responder(400, {"ok": False, "erro": "pedido inválido"})
+                return
+            if pedido.get("versao") != versao_de(caminho.read_bytes()):
+                self.responder(409, {"ok": False, "erro": "o rascunho mudou em outra aba; "
+                                     "recarregue a página"})
+                return
+            nomes = salvar_rascunho(caminho, corpo, (titulo or "").strip() or None)
+            self.responder(200, {"ok": True, "versao": versao_de(caminho.read_bytes()),
+                                 "imagens": nomes})
 
     def receber_relato(self) -> None:
         pedido = self.ler_pedido()
@@ -3845,6 +4126,26 @@ def main(argv: list[str]) -> int:
         else:
             print(questoes_pendentes(base, args[0] if args else "", me="--me" in argv))
         return 0
+    if "--importar-html" in argv:
+        i = argv.index("--importar-html")
+        origem = ""
+        if "--origem" in argv:
+            j = argv.index("--origem")
+            origem = argv[j + 1] if j + 1 < len(argv) else ""
+            argv = argv[:j] + argv[j + 2:]
+            i = argv.index("--importar-html")
+        args = [a for a in argv[i + 1:] if not a.startswith("--")]
+        if len(args) != 2:
+            print('Uso: python sistema/gerar.py --importar-html "<Matéria>" <arquivo.html> '
+                  '[--origem "<endereço | título>"]')
+            return 1
+        try:
+            caminho = importar_html(args[0], Path(args[1]), origem)
+        except (ErroEdicao, OSError) as erro:
+            print(f"Nada importado: {erro}")
+            return 1
+        print(f"Parte salva em ESTUDOS/{caminho.relative_to(BASE).as_posix()}")
+        argv = [a for a in argv if a not in ("--importar-html", *args)]
     verificar = "--verificar" in argv
     base, dados, tamanho = gerar(escrever_saida=not verificar)
     n_temas, n_ctrl = len(base.docs), len(base.controle)
