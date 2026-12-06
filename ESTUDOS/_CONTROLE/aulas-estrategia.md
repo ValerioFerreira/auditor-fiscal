@@ -487,6 +487,7 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 ## Tecnologia da Informação
 
 - Disciplina no site: Tecnologia da Informação
+- Ciclo atual do Guruja (06/12/2026): aulas 02 a 08, 11 a 13 e 36. Na atribuição, estas têm prioridade sobre as demais.
 
 ### 00 - Pirâmide DIKW. Dados Abertos. Metadados de Arquivos.
 

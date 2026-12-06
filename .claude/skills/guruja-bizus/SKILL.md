@@ -30,4 +30,5 @@ DCON → Direito Constitucional · DADM → Direito Administrativo · DTRIB → 
 
 ## Depois
 - Atribua cada parte nova à aula certa em `ESTUDOS/_CONTROLE/aulas-estrategia.md` (`- Sintético: <Matéria>, parte NN`). Só as matérias com lista de aulas no arquivo; dúvida: pergunte.
+- **Tecnologia da Informação:** o ciclo atual do Guruja cobre só as aulas 02 (Conceitos Básicos de Bancos de Dados), 03 (Modelagem Conceitual), 04 (Modelagem Lógica), 05 (Normalização), 06 (Noções de SQL), 07 (DW e BI), 08 (Modelagem Multidimensional), 11 (Noções de Big Data), 12 (Soluções de Big Data), 13 (NoSQL) e 36 (Computação em Nuvem). Atribua os bizus de TI a uma delas de preferência; aula fora desse rol só se nenhuma delas couber.
 - `python sistema/gerar.py` sem avisos, `_CONTROLE` com versão nova, página privada republicada e commit, como no fechamento de sessão do `CLAUDE.md`.
