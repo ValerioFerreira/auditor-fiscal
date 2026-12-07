@@ -7714,22 +7714,41 @@ html:not([data-ebook]) .ebook-veu { display: none; }
     return b ? [b] : [];
   }
   function escTamanhoAtual() {
+    const pend = escPendenteValido();
+    if (pend && pend.estilos['font-size']) return parseFloat(pend.estilos['font-size']);
     const s = getSelection();
     const el = s.rangeCount ? escNoDe(s.anchorNode) : null;
     if (!el || !escFolha() || !escFolha().contains(el)) return ESC_PADRAO_PT;
     return Math.round(parseFloat(getComputedStyle(el).fontSize) * 0.75);
   }
-  // Com o cursor parado (nada selecionado), o Chrome esquece o tamanho e a cor antes da próxima
-  // letra: entra um <span> com o estilo e um espaço de largura zero, e o cursor fica dentro dele.
+  // Com o cursor parado (nada selecionado), tamanho, cor e realce ficam guardados para a próxima
+  // letra, como no Docs: em `beforeinput`, o texto digitado entra num <span> com o estilo e o
+  // cursor fica dentro dele. Se o cursor sair do lugar antes de digitar, o estilo guardado cai.
+  let escPendente = null;
   function escEstiloNoCursor(prop, valor) {
+    const s = getSelection(), f = escFolha();
+    if (!s.rangeCount || !s.isCollapsed || !f || !f.contains(s.anchorNode)) return false;
+    if (!escPendente || escPendente.no !== s.anchorNode || escPendente.pos !== s.anchorOffset) escPendente = { no: s.anchorNode, pos: s.anchorOffset, estilos: {} };
+    escPendente.estilos[prop] = valor;
+    escBarra();
+    return true;
+  }
+  function escPendenteValido() {
     const s = getSelection();
-    if (!s.rangeCount || !s.isCollapsed) return false;
+    if (escPendente && !(s.rangeCount && s.isCollapsed && s.anchorNode === escPendente.no && s.anchorOffset === escPendente.pos)) escPendente = null;
+    return escPendente;
+  }
+  function escDigitarPendente(texto) {
+    const s = getSelection(), p = escPendenteValido();
+    if (!p || !texto) return false;
+    escPendente = null;
     const span = document.createElement('span');
-    span.style.setProperty(prop, valor);
-    span.textContent = '​';
+    Object.entries(p.estilos).forEach(([k, v]) => span.style.setProperty(k, v));
+    span.textContent = texto;
     const r = s.getRangeAt(0);
     r.insertNode(span);
-    s.collapse(span.firstChild, 1);
+    s.collapse(span.firstChild, texto.length);
+    escNormalizar();
     marcarEscSujo();
     escBarra();
     return true;
@@ -7988,6 +8007,10 @@ html:not([data-ebook]) .ebook-veu { display: none; }
       if (!t.firstElementChild && t.textContent) document.execCommand('formatBlock', false, 'p');
       marcarEscSujo();
     }
+  });
+  vista.addEventListener('beforeinput', e => {
+    if (!rota || rota.v !== 'escrever' || !escrita || !e.target.closest || !e.target.closest('.esc-folha')) return;
+    if (e.inputType === 'insertText' && escDigitarPendente(e.data)) e.preventDefault();
   });
   vista.addEventListener('paste', e => {
     if (!rota || rota.v !== 'escrever' || !e.target.closest('.esc-folha')) return;
