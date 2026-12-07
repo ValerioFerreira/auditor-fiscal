@@ -1243,8 +1243,20 @@ body.com-achados .dock { bottom: calc(76px + env(safe-area-inset-bottom, 0px)); 
 .bt-escrever { display: none; }
 body.adm .bt-escrever { display: inline-flex; }
 .bt-escrever[aria-current] { background: var(--hover); color: var(--ink); }
-.esc { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 24px; align-items: start; }
-.esc-lat { position: sticky; top: calc(var(--top-h) + 16px); display: grid; gap: 12px; }
+/* Escrever (07/12/2026): a folha ocupa quase toda a largura, centralizada; a lista de resumos é
+   uma gaveta por cima (recolhida por padrão) e a barra mostra só as listas e "Mais". */
+.esc { position: relative; }
+.esc-lat { position: fixed; top: calc(var(--top-h) + 12px); left: 12px; bottom: 12px; z-index: 50; display: flex; flex-direction: column; gap: 12px; width: 280px; padding: 12px; overflow-y: auto; border: 1px solid var(--rule-2); border-radius: 12px; background: var(--raised); box-shadow: var(--shadow); }
+.esc-lat[hidden] { display: none; }
+.esc-lat-cab { display: flex; align-items: center; justify-content: space-between; }
+.esc-lat-cab .nav-rot { margin: 0; }
+.esc-fixo { display: flex; align-items: center; gap: 2px; width: 100%; }
+.esc-sep { width: 1px; height: 20px; margin: 0 6px; background: var(--rule); }
+.esc-fixo .esc-st { margin-left: auto; }
+.esc-fixo .esc-conta { margin-left: 12px; }
+.esc-mais { display: grid; gap: 8px; width: 100%; padding-top: 8px; margin-top: 6px; border-top: 1px solid var(--rule); }
+.esc-mais[hidden] { display: none; }
+.esc-grupos { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 2px; }
 .esc-novo { justify-content: center; }
 .esc-lat .nav-rot { display: flex; align-items: center; gap: 4px; margin: 8px 0 0; }
 .esc-lista { display: grid; gap: 2px; margin: 0; padding: 0; list-style: none; }
@@ -1254,8 +1266,8 @@ body.adm .bt-escrever { display: inline-flex; }
 .esc-lista button[aria-current] { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 .esc-nada { padding: 8px 12px; font: 500 12px/16px var(--font-ui); color: var(--ink-3); }
 .esc-doc { min-width: 0; }
-.esc-cab { display: grid; gap: 8px; margin-bottom: 12px; }
-.esc-tit { width: 100%; padding: 4px 0; border: 0; border-bottom: 1px solid transparent; background: none; color: var(--ink); font: 700 24px/32px var(--font-display); }
+.esc-cab { display: grid; gap: 8px; }
+.esc-tit { width: 100%; padding: 4px 0; border: 0; border-bottom: 1px solid transparent; background: none; color: var(--ink); font: 700 18px/26px var(--font-display); }
 .esc-tit:focus { outline: none; border-bottom-color: var(--rule-2); }
 .esc-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .esc-meta .ed-sel { max-width: 260px; }
@@ -1276,13 +1288,13 @@ body.adm .bt-escrever { display: inline-flex; }
 .esc-cor { width: 28px; height: 28px; border: 1px solid var(--rule-2); border-radius: 50%; cursor: pointer; transition: transform .15s cubic-bezier(0.32, 0.72, 0, 1); }
 .esc-cor:hover { transform: scale(1.1); }
 .esc-cor-nada { background: linear-gradient(135deg, transparent 45%, var(--err) 45%, var(--err) 55%, transparent 55%), var(--paper); }
-.esc-mesa { margin-top: 12px; padding: 32px 16px; border-radius: 12px; background: color-mix(in srgb, var(--ink) 6%, var(--paper)); }
-.esc-folha { box-sizing: border-box; width: 100%; max-width: 21cm; min-height: 29.7cm; margin: 0 auto; padding: 2.5cm 2cm; border-radius: 4px; background: var(--raised); color: var(--ink); box-shadow: 0 1px 3px rgba(0, 0, 0, .12), 0 8px 24px rgba(0, 0, 0, .08); font: 400 12pt/1.15 var(--font-ui); text-align: left; white-space: pre-wrap; overflow-wrap: break-word; tab-size: 4; outline: none; cursor: text; }
+.esc-mesa { margin-top: 12px; padding: 16px; border-radius: 12px; background: color-mix(in srgb, var(--ink) 6%, var(--paper)); }
+.esc-folha { box-sizing: border-box; width: 100%; min-height: calc(100vh - var(--top-h) - 140px); margin: 0 auto; padding: 1.5cm clamp(16px, 4vw, 2cm); border-radius: 4px; background: var(--raised); color: var(--ink); box-shadow: 0 1px 3px rgba(0, 0, 0, .12), 0 8px 24px rgba(0, 0, 0, .08); font: 400 11pt/1.15 Arial, Helvetica, sans-serif; text-align: left; white-space: pre-wrap; overflow-wrap: break-word; tab-size: 4; outline: none; cursor: text; }
 .esc-folha > :first-child { margin-top: 0; }
 .esc-folha p { margin: 0 0 6pt; }
-.esc-folha h1 { margin: 18pt 0 8pt; font: 700 20pt/1.2 var(--font-ui); }
-.esc-folha h2 { margin: 16pt 0 6pt; font: 700 16pt/1.25 var(--font-ui); }
-.esc-folha h3 { margin: 14pt 0 4pt; font: 700 13pt/1.3 var(--font-ui); }
+.esc-folha h1 { margin: 18pt 0 8pt; font: 700 20pt/1.2 Arial, Helvetica, sans-serif; }
+.esc-folha h2 { margin: 16pt 0 6pt; font: 700 16pt/1.25 Arial, Helvetica, sans-serif; }
+.esc-folha h3 { margin: 14pt 0 4pt; font: 700 13pt/1.3 Arial, Helvetica, sans-serif; }
 .esc-folha ul, .esc-folha ol { margin: 0 0 6pt; padding-left: 2em; }
 .esc-folha blockquote { margin: 0 0 6pt; padding: 4pt 12pt; border-left: 3px solid var(--rule-2); color: var(--ink-2); }
 .esc-folha table { width: 100%; margin: 6pt 0; border-collapse: collapse; white-space: normal; }
@@ -7463,7 +7475,7 @@ html:not([data-ebook]) .ebook-veu { display: none; }
   // Claude incorpora os rascunhos à base e os move para ENTRADA/processados/; a página volta em branco.
   const RASC = { lista: '/__estudos/rascunhos', um: '/__estudos/rascunho', novo: '/__estudos/rascunho-novo', descartar: '/__estudos/rascunho-descartar' };
   const ESC_TAMANHOS = [8, 9, 10, 11, 12, 14, 16, 18, 20, 24, 28, 36];
-  const ESC_PADRAO_PT = 12;
+  const ESC_PADRAO_PT = 11; // Arial 11, alinhado à esquerda (pedido de 07/12/2026)
   const ESC_CORES = [['', 'Automática'], ['#C00000', 'Vermelho'], ['#E36C09', 'Laranja'], ['#00A040', 'Verde'], ['#0070C0', 'Azul'], ['#7030A0', 'Roxo'], ['#6635A5', 'Muito importante'], ['#808080', 'Cinza']];
   const ESC_REALCES = [['', 'Sem realce'], ['rgba(102,53,165,.35)', 'Muito importante'], ['rgba(0,242,46,.35)', 'Importante'], ['rgba(255,106,1,.35)', 'Atenção'], ['rgba(253,253,2,.55)', 'Pegadinha']];
   const ESC_ESPACOS = [['1', 'Simples'], ['1.15', '1,15'], ['1.5', '1,5'], ['2', 'Duplo']];
@@ -7471,6 +7483,8 @@ html:not([data-ebook]) .ebook-veu { display: none; }
   const EI = {
     tachado: svg('M224,128a8,8,0,0,1-8,8H175.93c9.19,7.11,16.07,17.2,16.07,32,0,13.34-7,25.7-19.75,34.79C160.33,211.31,144.61,216,128,216s-32.33-4.69-44.25-13.21C71,193.7,64,181.34,64,168a8,8,0,0,1,16,0c0,17.35,22,32,48,32s48-14.65,48-32c0-14.85-10.54-23.58-38.77-32H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM76.33,104a8,8,0,0,0,7.61-10.49A17.3,17.3,0,0,1,83.11,88c0-18.24,19.3-32,44.89-32,18.84,0,34.16,7.42,41,19.85a8,8,0,0,0,14-7.7C173.33,50.52,152.77,40,128,40,93.29,40,67.11,60.63,67.11,88a33.73,33.73,0,0,0,1.62,10.49A8,8,0,0,0,76.33,104Z'),
     justificar: svg('M32,64a8,8,0,0,1,8-8H216a8,8,0,0,1,0,16H40A8,8,0,0,1,32,64Zm184,32H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Zm0,40H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Zm0,40H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z'),
+    lateral: svg('M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM40,56H80V200H40ZM216,200H96V56H216V200Z'),
+    reticencias: svg('M140,128a12,12,0,1,1-12-12A12,12,0,0,1,140,128ZM196,116a12,12,0,1,0,12,12A12,12,0,0,0,196,116ZM60,116a12,12,0,1,0,12,12A12,12,0,0,0,60,116Z'),
     link: svg('M165.66,90.34a8,8,0,0,1,0,11.32l-64,64a8,8,0,0,1-11.32-11.32l64-64A8,8,0,0,1,165.66,90.34ZM215.6,40.4a56,56,0,0,0-79.2,0L106.34,70.45a8,8,0,0,0,11.32,11.32l30.06-30a40,40,0,0,1,56.57,56.56l-30.07,30.06a8,8,0,0,0,11.31,11.32L215.6,119.6a56,56,0,0,0,0-79.2ZM138.34,174.22l-30.06,30.06a40,40,0,1,1-56.56-56.57l30.05-30.05a8,8,0,0,0-11.32-11.32L40.4,136.4a56,56,0,0,0,79.2,79.2l30.06-30.07a8,8,0,0,0-11.32-11.31Z')
   };
   let escrita = null; // { arq, versao, materia, data, titulo, sujo, salvando, t, folha, tam, salvoEm }
@@ -7481,7 +7495,29 @@ html:not([data-ebook]) .ebook-veu { display: none; }
     const b = (acao, rot, conteudo, extra = '') => `<button class="ed-bt" type="button" data-esc-cmd="${acao}" title="${rot}" aria-label="${rot}"${extra}>${conteudo}</button>`;
     const sel = (nome, rot, opcoes) => `<select class="ed-sel" data-esc-sel="${nome}" title="${rot}" aria-label="${rot}">${opcoes}</select>`;
     const paleta = (nome, lista) => `<div class="esc-pal" data-esc-paleta="${nome}" hidden>${lista.map(([c, r]) => `<button type="button" class="esc-cor${c ? '' : ' esc-cor-nada'}" data-esc-cor="${c}" title="${r}" aria-label="${r}" style="${c ? `background:${c}` : ''}"></button>`).join('')}</div>`;
+    // Visíveis: o menu lateral, as duas listas e "Mais"; o resto (título, matéria, data e as
+    // demais ferramentas) fica recolhido em .esc-mais (pedido de 07/12/2026).
+    const maisAberto = guarda.ler('esc.mais', false), latAberta = guarda.ler('esc.lat', false);
     return `<div class="ed-barra esc-barra" role="toolbar" aria-label="Formatação">
+      <div class="esc-fixo">
+        <button class="ed-bt" type="button" data-escrita="lateral" title="Resumos a processar" aria-label="Resumos a processar" aria-expanded="${latAberta}" aria-controls="esc-lat">${EI.lateral}</button>
+        <span class="esc-sep" aria-hidden="true"></span>
+        ${b('insertUnorderedList', 'Lista com marcadores (Ctrl+Shift+8)', ICO.lista, ' aria-pressed="false"')}${b('insertOrderedList', 'Lista numerada (Ctrl+Shift+7)', ED.ol, ' aria-pressed="false"')}
+        <span class="esc-sep" aria-hidden="true"></span>
+        <button class="ed-bt" type="button" data-escrita="mais" title="Mais ferramentas" aria-label="Mais ferramentas" aria-expanded="${maisAberto}" aria-controls="esc-mais">${EI.reticencias}</button>
+        <span class="esc-st" role="status" aria-live="polite" data-esc-st></span>
+        <span class="esc-conta" data-esc-conta></span>
+      </div>
+      <div class="esc-mais" id="esc-mais"${maisAberto ? '' : ' hidden'}>
+      <div class="esc-cab">
+        <input class="esc-tit" data-esc-campo="titulo" placeholder="Título do resumo" aria-label="Título do resumo" spellcheck="true" lang="pt-BR">
+        <div class="esc-meta">
+          <select class="ed-sel" data-esc-campo="materia" aria-label="Matéria">${D.materias.map(m => `<option>${esc(m.nome)}</option>`).join('')}</select>
+          <input class="ed-sel esc-data" type="date" data-esc-campo="data" aria-label="Data do estudo">
+          <button class="bt-icone" type="button" data-escrita="descartar" title="Descartar este resumo" aria-label="Descartar este resumo">${ICO.lixo}</button>
+        </div>
+      </div>
+      <div class="esc-grupos">
       <div class="ed-grupo">${b('undo', 'Desfazer (Ctrl+Z)', ED.desfazer)}${b('redo', 'Refazer (Ctrl+Y)', ED.refazer)}</div>
       <div class="ed-grupo">${sel('estilo', 'Estilo do parágrafo (Ctrl+Alt+0 a 3)', ESC_ESTILOS.map(([v, r]) => `<option value="${v}">${r}</option>`).join(''))}</div>
       <div class="ed-grupo">${b('menor', 'Diminuir a fonte (Ctrl+Shift+,)', '<span class="esc-aa">A−</span>')}${sel('tamanho', 'Tamanho da fonte', ESC_TAMANHOS.map(n => `<option value="${n}">${n}</option>`).join(''))}${b('maior', 'Aumentar a fonte (Ctrl+Shift+.)', '<span class="esc-aa">A+</span>')}</div>
@@ -7489,8 +7525,9 @@ html:not([data-ebook]) .ebook-veu { display: none; }
         <span class="esc-ancora">${b('cor', 'Cor do texto', '<span class="esc-letra">A<i data-esc-amostra="cor"></i></span>')}${paleta('cor', ESC_CORES)}</span>
         <span class="esc-ancora">${b('realce', 'Cor de realce', `<span class="esc-letra esc-letra-r">${ICO.marcador}<i data-esc-amostra="realce"></i></span>`)}${paleta('realce', ESC_REALCES)}</span></div>
       <div class="ed-grupo">${b('justifyLeft', 'Alinhar à esquerda (Ctrl+Shift+L)', ED.alinEsq, ' aria-pressed="false"')}${b('justifyCenter', 'Centralizar (Ctrl+Shift+E)', ED.alinCentro, ' aria-pressed="false"')}${b('justifyRight', 'Alinhar à direita (Ctrl+Shift+R)', ED.alinDir, ' aria-pressed="false"')}${b('justifyFull', 'Justificar (Ctrl+Shift+J)', EI.justificar, ' aria-pressed="false"')}${sel('espaco', 'Espaçamento entre linhas', ESC_ESPACOS.map(([v, r]) => `<option value="${v}">${r}</option>`).join(''))}</div>
-      <div class="ed-grupo">${b('insertUnorderedList', 'Lista com marcadores (Ctrl+Shift+8)', ICO.lista, ' aria-pressed="false"')}${b('insertOrderedList', 'Lista numerada (Ctrl+Shift+7)', ED.ol, ' aria-pressed="false"')}${b('outdent', 'Diminuir recuo (Shift+Tab)', ED.recuoMenos)}${b('indent', 'Aumentar recuo (Tab)', ED.recuoMais)}</div>
+      <div class="ed-grupo">${b('outdent', 'Diminuir recuo (Shift+Tab)', ED.recuoMenos)}${b('indent', 'Aumentar recuo (Tab)', ED.recuoMais)}</div>
       <div class="ed-grupo">${b('link', 'Inserir link (Ctrl+K)', EI.link)}${b('imagem', 'Inserir imagem', ED.imagem)}${b('tabela', 'Inserir tabela', ED.tabela)}${b('insertHorizontalRule', 'Inserir linha horizontal', ED.menos)}${b('limpar', 'Limpar formatação (Ctrl+\\)', ED.limpar)}</div>
+      </div></div>
       <div class="ed-ctx" data-esc-ctx="tabela" hidden><span class="ed-ctx-rot">Tabela</span>${b('lin-abaixo', 'Inserir linha abaixo', 'Linha abaixo')}${b('col-dir', 'Inserir coluna à direita', 'Coluna à direita')}${b('lin-del', 'Excluir a linha', 'Excluir linha')}${b('col-del', 'Excluir a coluna', 'Excluir coluna')}${b('tab-del', 'Excluir a tabela', 'Excluir tabela')}</div>
       <div class="ed-ctx" data-esc-ctx="imagem" hidden><span class="ed-ctx-rot">Imagem</span><label class="ed-faixa">Largura<input type="range" min="10" max="100" step="1" value="100" data-esc-larg aria-label="Largura da imagem, em % da página"><output data-esc-larg-v>100%</output></label>${b('img-del', 'Remover a imagem', 'Remover imagem')}</div>
     </div>`;
@@ -7519,22 +7556,13 @@ html:not([data-ebook]) .ebook-veu { display: none; }
     const lista = j.rascunhos.sort((a, b) => b.alterado.localeCompare(a.alterado));
     const novoLocal = guarda.ler(escLocal(''), null);
     vista.innerHTML = `<div class="esc">
-      <aside class="esc-lat" aria-label="Resumos a processar">
+      <aside class="esc-lat" id="esc-lat" aria-label="Resumos a processar"${guarda.ler('esc.lat', false) ? '' : ' hidden'}>
+        <div class="esc-lat-cab"><span class="nav-rot">Resumos</span><button class="bt-icone" type="button" data-escrita="lateral" title="Recolher" aria-label="Recolher a lista de resumos">${ICO.fechar}</button></div>
         <button class="bt bt-p esc-novo" type="button" data-escrita="novo">${ICO.mais}Novo resumo</button>
         <p class="nav-rot">Para processar ${dica('Ficam em ENTRADA/. Ao fim do dia, peça ao Claude: “processe a entrada”.')}</p>
         <ul class="esc-lista">${novoLocal ? `<li><button type="button" data-esc-abrir="">${esc(novoLocal.titulo || 'Novo resumo')}<span>${esc(novoLocal.materia || '')} · não salvo</span></button></li>` : ''}${lista.map(r => `<li><button type="button" data-esc-abrir="${esc(r.arq)}">${esc(r.titulo)}<span>${esc(r.materia)} · ${dataBR(r.data)} · ${plural(r.palavras, 'palavra', 'palavras')}</span></button></li>`).join('') || (novoLocal ? '' : '<li class="esc-nada">Nenhum. O próximo começa ao lado.</li>')}</ul>
       </aside>
       <section class="esc-doc">
-        <div class="esc-cab">
-          <input class="esc-tit" data-esc-campo="titulo" placeholder="Título do resumo" aria-label="Título do resumo" spellcheck="true" lang="pt-BR">
-          <div class="esc-meta">
-            <select class="ed-sel" data-esc-campo="materia" aria-label="Matéria">${D.materias.map(m => `<option>${esc(m.nome)}</option>`).join('')}</select>
-            <input class="ed-sel esc-data" type="date" data-esc-campo="data" aria-label="Data do estudo">
-            <span class="esc-st" role="status" aria-live="polite" data-esc-st></span>
-            <span class="esc-conta" data-esc-conta></span>
-            <button class="bt-icone" type="button" data-escrita="descartar" title="Descartar este resumo" aria-label="Descartar este resumo">${ICO.lixo}</button>
-          </div>
-        </div>
         ${barraEscrever()}
         <div class="esc-mesa"><div class="esc-folha" contenteditable="true" spellcheck="true" lang="pt-BR" role="textbox" aria-multiline="true" aria-label="Texto do resumo"></div></div>
       </section></div>`;
@@ -7942,6 +7970,14 @@ html:not([data-ebook]) .ebook-veu { display: none; }
     const bEsc = t.closest('[data-escrita]');
     if (bEsc) {
       const a = bEsc.dataset.escrita;
+      if (a === 'lateral' || a === 'mais') {
+        const alvo = $(a === 'lateral' ? '#esc-lat' : '#esc-mais'), abrir = alvo.hidden;
+        alvo.hidden = !abrir;
+        guarda.gravar('esc.' + a, abrir);
+        $$(`[data-escrita="${a}"][aria-expanded]`).forEach(x => x.setAttribute('aria-expanded', abrir));
+        if (!abrir && a === 'lateral') escVoltarSel();
+        return;
+      }
       if (a === 'entrar') dialogoEntrar(() => renderEscrever());
       else if (a === 'novo') { salvarRascunhoAgora().then(() => { try { localStorage.removeItem('estudos.' + escLocal('')); } catch (er) { /* */ } guarda.gravar('esc.atual', ''); abrirRascunho(''); }); }
       else if (a === 'descartar' && escrita) {
