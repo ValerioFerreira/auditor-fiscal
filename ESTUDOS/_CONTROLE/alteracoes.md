@@ -563,3 +563,54 @@ Sem alteração de conteúdo nos temas. Questões de múltipla escolha novas em 
 | Classificação | Como estava | Como ficou na base |
 |---|---|---|
 | DIVERGÊNCIA | Reserva especial de ágio na incorporação, "segundo o material" | Marcada com ⚠️ (fonte a verificar por você) |
+
+## v032 — 08/12/2026 (resumos de cinco disciplinas)
+
+### Direito Constitucional
+
+| Classificação | Como estava no resumo | Como ficou na base |
+|---|---|---|
+| INCORRETA | Mandado de segurança: controvérsia sobre matéria de direito impede a concessão | **Não impede** (Súmula 625 do STF) |
+| INCORRETA | Quatro tratados com status de emenda, incluída a convenção dos idosos | **Três** aprovados; a dos idosos aguardava a Câmara (PDL 863/2017), com ⚠️ |
+| INCORRETA | Ação civil pública: efeitos na competência territorial do órgão prolator | Sem limite territorial (STF, Tema 1.075) |
+| DIVERGÊNCIA | Falta de aviso do direito ao silêncio gera nulidade absoluta | STJ trata como nulidade **relativa**; posição do material mantida com ⚠️ |
+| IMPRECISA | Ação penal subsidiária da pública | O Ministério Público **continua titular** (CPP, art. 29) |
+| IMPRECISA | *Habeas corpus* com "outorga de mandado" | Dispensa **procuração** |
+| IMPRECISA | Convenção das pessoas com deficiência "inseriu" a teoria das incapacidades | **Reformulou** a teoria |
+| INCOMPLETA | Mandado de segurança contra medida provisória em matéria tributária | Completado com o caso em que o ato coator se confunde com a própria adoção da MP (MS 25.265 ED) |
+
+### Direito Tributário
+
+| Classificação | Como estava no resumo | Como ficou na base |
+|---|---|---|
+| INCORRETA | IR publicado no meio do ano "só valerá para os 6 meses restantes" | Pelo art. 105 alcançaria o fato pendente inteiro, mas a anterioridade empurra o aumento para o ano seguinte |
+| IMPRECISA | Interpretação literal: isenção e anistia | Isenção dispensa o **tributo**; anistia, a **penalidade** |
+| IMPRECISA | Analogia não pode conceder isenção, pelo § 1º do art. 108 | O § 1º veda **criar tributo**; a vedação de estender isenção vem do art. 111 |
+| INCOMPLETA | Desmembramento citado para Município | Vale para qualquer pessoa jurídica de direito público criada (art. 120) |
+
+### Contabilidade Geral e Avançada
+
+| Classificação | Como estava no resumo | Como ficou na base |
+|---|---|---|
+| INCORRETA | Recebimento de clientes: + saldo inicial e − saldo final de adiantamento de clientes | **+ saldo final − saldo inicial** de adiantamento de clientes |
+| IMPRECISA | "Arrendamento mercantil financeiro" no fluxo de financiamento | **Arrendamento** (CPC 06 R2 não separa, no arrendatário) |
+| DIVERGÊNCIA | Duplicatas descontadas nas operações (modelo do método direto) | Mantido com ⚠️: CEBRASPE operacional × FGV financiamento |
+
+### Direito Administrativo
+
+| Classificação | Como estava no resumo | Como ficou na base |
+|---|---|---|
+| INCORRETA | O STF considerou inconstitucional a obrigatoriedade do regime jurídico único | Quem retirou a obrigatoriedade foi a **EC 19/1998**, que o STF declarou **constitucional** (ADI 2.135) |
+| IMPRECISA | "Órgãos da Administração Indireta" | São **entidades** |
+| IMPRECISA | Doações de particulares viram patrimônio público | Dito para as fundações de **direito público** |
+| INCOMPLETA | Precatórios só para as fundações de direito público | Regra mantida, com a extensão do STF à prestadora de serviço público sem concorrência e sem lucro |
+
+### Língua Portuguesa
+
+| Classificação | Como estava no resumo | Como ficou na base |
+|---|---|---|
+| INCORRETA | Adjetivo explicativo: "valente" | "Valente" é **restritivo**; explicativo: gelo **frio**, homem **mortal** |
+| IMPRECISA | Plural composto: "reduz-se o primeiro termo e pluraliza o segundo" | Só o **último** varia; o primeiro fica invariável |
+| IMPRECISA | "Fuzilado" como advérbio de modo | Anotado que o particípio concorda e costuma ser **predicativo** |
+| IMPRECISA | "Palavrões são interjeições por excelência" | São **usados** como interjeições |
+| INCOMPLETA | Plural dos adjetivos compostos | Acrescentadas as exceções surdos-mudos e azul-celeste |

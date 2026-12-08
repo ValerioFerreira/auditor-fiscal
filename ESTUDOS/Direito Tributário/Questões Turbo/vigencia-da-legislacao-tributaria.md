@@ -2,9 +2,11 @@
 <!-- cobertura
 Vigência temporal = 53c8e0b961
 Vigência e eficácia = 333d746444
-Vigência das normas complementares (CTN, art. 103) = b6ef53890f
-Pegadinhas = 8d9befa5ea
-Base legal / referência = dbe59a54df
+Vigência das normas complementares (CTN, art. 103) = 422d42f403
+Impostos sobre patrimônio ou renda (CTN, art. 104) = ddd3127810
+Vigência espacial (CTN, arts. 101, 102 e 120) = 1d4d9fb8e8
+Pegadinhas = 91ca21be31
+Base legal / referência = 83397fe918
 -->
 
 ## Q001 · médio · Vigência temporal
@@ -46,3 +48,23 @@ Salvo disposição em contrário, o convênio celebrado entre a União e os Esta
 Na ausência de prazo fixado pelo CTN para as práticas reiteradamente observadas pelas autoridades administrativas, elas passam a valer 30 dias após a sua caracterização como praxe.
 - Gabarito: ERRADO
 - Comentário: O CTN não fixa prazo para as práticas reiteradas: valem quando se caracterizam como praxe. Os 30 dias são das decisões administrativas com eficácia normativa. Em caso de omissão total, aplica-se a LINDB (45 dias).
+
+## Q009 · médio · Impostos sobre patrimônio ou renda (CTN, art. 104)
+Segundo o CTN, o dispositivo de lei que defina nova hipótese de incidência de imposto sobre o patrimônio entra em vigor na data de sua publicação, ficando diferida para o exercício seguinte apenas a produção dos seus efeitos.
+- Gabarito: ERRADO
+- Comentário: O art. 104 do CTN adia a própria **entrada em vigor** para o primeiro dia do exercício seguinte ao da publicação, no caso de impostos sobre patrimônio ou renda que sejam instituídos, majorados ou tenham novas hipóteses de incidência.
+
+## Q010 · difícil · Impostos sobre patrimônio ou renda (CTN, art. 104)
+Situação hipotética: lei estadual suprimiu benefício fiscal, o que resultou em majoração indireta de tributo. Nessa situação, conforme entendimento do STF, a supressão sujeita-se às anterioridades anual e nonagesimal, observadas as exceções constitucionais próprias do tributo.
+- Gabarito: CERTO
+- Comentário: STF, Tema 1.383: a anterioridade, anual e nonagesimal, alcança a redução ou supressão de benefício ou incentivo fiscal que implique majoração indireta do tributo, com as exceções de cada tributo.
+
+## Q011 · fácil · Vigência espacial (CTN, arts. 101, 102 e 120)
+Em razão do princípio da territorialidade, a legislação tributária municipal não pode vigorar fora do território do Município, ainda que convênio de que este participe lhe reconheça extraterritorialidade.
+- Gabarito: ERRADO
+- Comentário: A territorialidade é a regra, mas o art. 102 do CTN admite a extraterritorialidade nos limites reconhecidos por convênios de que o ente participe, pelo CTN ou por outras leis de normas gerais da União.
+
+## Q012 · médio · Vigência espacial (CTN, arts. 101, 102 e 120)
+Salvo disposição de lei em contrário, o Município criado por desmembramento territorial sub-roga-se nos direitos daquele de que se originou e aplica a legislação tributária deste até que entre em vigor a sua própria.
+- Gabarito: CERTO
+- Comentário: É a regra do art. 120 do CTN: o ente novo não fica impedido de cobrar tributos enquanto não edita lei própria.

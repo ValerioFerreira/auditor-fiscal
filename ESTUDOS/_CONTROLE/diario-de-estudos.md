@@ -1,6 +1,6 @@
 # Diário de Estudos
 
-> Versão atual da base: **v031** (06/12/2026)
+> Versão atual da base: **v032** (08/12/2026)
 
 ## 26/09/2026 — Carga inicial (v001)
 
@@ -379,3 +379,27 @@
 - Cada parte nova foi atribuída à sua aula em `aulas-estrategia.md`.
 - **Tecnologia da Informação:** matéria nova no site (sigla TI), com os dois bizus de "[TI I] Conceitos Básicos de Banco de Dados" da meta 13 (partes 01 e 02). Lista das 54 aulas do Estratégia (00 a 53) acrescentada a `aulas-estrategia.md`; as duas partes ficaram na aula 02 (Conceitos Básicos de Bancos de Dados).
 - **Skill `guruja-bizus`:** o passo a passo da importação dos bizus (navegação, captura com hash e importação) ficou em `.claude/skills/guruja-bizus/`. Os bizus entram na literalidade, com as imagens.
+
+## 08/12/2026 — Resumos de cinco disciplinas (v032)
+
+- **Origem:** cinco arquivos .docx (Administrativo, Português, Contabilidade, Constitucional e Tributário), os últimos nesse formato; os próximos serão escritos na página Escrever.
+
+### Direito Tributário
+- Vigência: nuances do art. 103, art. 104 e vigência espacial. Temas novos: aplicação da legislação (arts. 105 e 106) e interpretação e integração (arts. 107 a 112).
+- **Principais enriquecimentos:** STF, Tema 1.383 (anterioridade na redução de benefício fiscal) e Tema 4; art. 120; § 1º a 3º do art. 107 (LC 236/2026).
+
+### Contabilidade Geral e Avançada
+- Tema novo: demonstração dos fluxos de caixa, com as cinco imagens do resumo.
+- **Principais enriquecimentos:** transações sem caixa; conciliação exigida no método direto; quadro de ajustes do método indireto; aviso do CPC 51.
+
+### Direito Constitucional
+- Art. 5º, LIX a LXXIX e §§ 1º a 4º, em sete temas novos: ação penal, publicidade e prisão; habeas corpus; mandado de segurança; mandado de injunção; habeas data; ação popular e ação civil pública; garantias finais e parágrafos.
+- **Principais enriquecimentos:** Súmulas e Temas ligados a cada remédio; status do quarto tratado de direitos humanos; quadro comparativo dos remédios.
+
+### Direito Administrativo
+- Tema novo: fundações públicas. Em empresas estatais, a nota sobre empresas supranacionais.
+- **Principais enriquecimentos:** STF, Tema 545 e RE 101.126; situação atual do regime jurídico único (ADI 2.135).
+
+### Língua Portuguesa
+- Temas novos: adjetivos; advérbios e palavras denotativas; artigo, numeral e interjeição; palavras com mais de uma classificação.
+- **Principais enriquecimentos:** adjetivo restritivo ao lado do explicativo; exceção surdos-mudos; adjunto adnominal quando o sentido é ativo.

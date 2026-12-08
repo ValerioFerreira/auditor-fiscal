@@ -38,6 +38,12 @@
 - **Contabilidade — reserva especial de ágio na incorporação (resumo de 24/11/2026):** o resumo diz que ela é "revertida para o resultado na medida da amortização do ágio". Mantive como "segundo o material", agora com ⚠️, em `demonstracao-dos-lucros-ou-prejuizos-acumulados.md`. Você vai verificar a fonte.
 
 
+- **Direito Constitucional — falta de aviso do direito ao silêncio (resumo de 08/12/2026):** o material diz nulidade **absoluta** do interrogatório; o STJ trata como **relativa**, com prova do prejuízo. Mantive as duas, com ⚠️ em `acao-penal-publicidade-e-prisao.md`. Qual cobrar?
+
+- **Direito Constitucional — Ministério Público e ação popular (resumo de 08/12/2026):** o material diz que o STJ já admitiu o MP como autor (ação "multitudinária"). Não localizei o julgado. Mantido com ⚠️ em `acao-popular-e-acao-civil-publica.md`. Qual é a fonte?
+
+- **Direito Constitucional — título "Habeas corpus" no fim do resumo de 08/12/2026:** o arquivo termina com esse título sem nada abaixo (o inciso já veio antes, completo). Faltou colar algo?
+
 *As quatro pendências da carga inicial foram resolvidas por você em 27/09/2026 (ver `alteracoes.md`, v002).*
 
 - **Direito Tributário — dupla tributação internacional (resumo de 11/11/2026):** o resumo a coloca como "exceção" à bitributação, definida como invasão de competência; a rigor, a tributação por dois países não invade competência interna (cada país tem a sua). Mantive como no resumo, em `competencia-tributaria.md`. Quer uma frase de ressalva no tema?
@@ -60,6 +66,9 @@
 - **Contabilidade — jogo de DFC, juros capitalizados pagos (27/11/2026):** o CPC 03, item 32, só manda divulgar o total de juros pagos, inclusive os capitalizados, sem fixar a atividade destes. Ficaram fora do jogo. Se o seu material fixar uma atividade, me diga.
 
 ## 🟠 Acompanhar (jurisprudência/legislação em aberto)
+
+- **Convenção Interamericana sobre a Proteção dos Direitos Humanos dos Idosos:** aguardava votação na Câmara (PDL 863/2017) em 08/12/2026. Se for aprovada pelo rito do art. 5º, §3º, atualizar `garantias-finais-e-paragrafos-do-artigo-5.md` e `hierarquia-das-normas.md`.
+- **LC 236/2026:** além do art. 107, §§1º a 3º (já no tema de interpretação), alterou outros pontos do CTN; conferir a cada tema novo de Tributário.
 
 - **CPC 51 / IFRS 18 e a DFC (vigência em 01/01/2027, Resolução CVM 237):** nas entidades não financeiras, juros e dividendos pagos passam a financiamento e os recebidos a investimento, sem opção, e o método indireto parte do lucro operacional. Em 2027, revisar o jogo `classificacao-dfc` (hoje cobra o CPC 03 e avisa a mudança) e o tema de Demonstrações Contábeis.
 
@@ -105,6 +114,6 @@
 ## ⚪ Assuntos mencionados, mas ainda não consolidados (estudar)
 
 - **Tributário:** obrigação tributária (art. 113); impostos em espécie; transação tributária.
-- **Constitucional:** processo legislativo (MP, LC, EC); controle de constitucionalidade (ADI, ADO, mandado de injunção); competências legislativas (art. 22); estado de defesa e de sítio; art. 5º, incisos LIX em diante (remédios constitucionais); direitos sociais, nacionalidade e direitos políticos.
-- **Administrativo:** fundações públicas em detalhe (empresas públicas e sociedades de economia mista já estão no tema próprio); poderes administrativos (polícia, regulamentar, hierárquico); atos administrativos (anulação, revogação, convalidação); serviços públicos e concessões; agentes públicos (estabilidade, greve); improbidade; processo administrativo (Lei 9.784/99); bens públicos.
-- **Contabilidade:** DFC e DVA em detalhe (o conjunto, o balanço patrimonial, a DRE, a DLPA e a DMPL já estão consolidados); o sintético traz a DFC, que ainda não virou tema.
+- **Constitucional:** processo legislativo (MP, LC, EC); controle de constitucionalidade (ADI, ADO); competências legislativas (art. 22); estado de defesa e de sítio; direitos sociais, nacionalidade e direitos políticos.
+- **Administrativo:** poderes administrativos (polícia, regulamentar, hierárquico); atos administrativos (anulação, revogação, convalidação); serviços públicos e concessões; agentes públicos (estabilidade, greve); improbidade; processo administrativo (Lei 9.784/99); bens públicos.
+- **Contabilidade:** DVA em detalhe (o conjunto, o balanço patrimonial, a DRE, a DLPA, a DMPL e a DFC já estão consolidados).

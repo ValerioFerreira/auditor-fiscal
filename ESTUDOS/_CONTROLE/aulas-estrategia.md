@@ -74,6 +74,7 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 
 ### 12 - Demonstração dos Fluxos de Caixa (CPC 03).
 
+- Tema: `Contabilidade Geral e Avançada/06 - Demonstrações Contábeis/demonstracao-dos-fluxos-de-caixa.md`
 - Sintético: Contabilidade Geral e Avançada, parte 06
 
 ### 13 - Demonstração do Valor Adicionado (CPC 09).
@@ -179,6 +180,13 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 - Tema: `Direito Constitucional/03 - Direitos e Garantias Fundamentais/garantias-penais-e-penas.md`
 - Tema: `Direito Constitucional/03 - Direitos e Garantias Fundamentais/extradicao-asilo-e-refugio.md`
 - Tema: `Direito Constitucional/03 - Direitos e Garantias Fundamentais/devido-processo-legal-e-garantias-processuais.md`
+- Tema: `Direito Constitucional/03 - Direitos e Garantias Fundamentais/acao-penal-publicidade-e-prisao.md`
+- Tema: `Direito Constitucional/03 - Direitos e Garantias Fundamentais/habeas-corpus.md`
+- Tema: `Direito Constitucional/03 - Direitos e Garantias Fundamentais/mandado-de-seguranca.md`
+- Tema: `Direito Constitucional/03 - Direitos e Garantias Fundamentais/mandado-de-injuncao.md`
+- Tema: `Direito Constitucional/03 - Direitos e Garantias Fundamentais/habeas-data.md`
+- Tema: `Direito Constitucional/03 - Direitos e Garantias Fundamentais/acao-popular-e-acao-civil-publica.md`
+- Tema: `Direito Constitucional/03 - Direitos e Garantias Fundamentais/garantias-finais-e-paragrafos-do-artigo-5.md`
 - Sintético: Direito Constitucional, parte 05
 - Sintético: Direito Constitucional, parte 06
 
@@ -248,6 +256,7 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 
 ### 03 - Organização Administrativa (parte 2).
 
+- Tema: `Direito Administrativo/03 - Organização Administrativa/fundacoes-publicas.md`
 - Tema: `Direito Administrativo/03 - Organização Administrativa/empresas-estatais.md`
 - Sintético: Direito Administrativo, parte 04
 
@@ -328,6 +337,8 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 
 - Tema: `Direito Tributário/06 - Legislação Tributária/fontes-da-legislacao-tributaria.md`
 - Tema: `Direito Tributário/06 - Legislação Tributária/vigencia-da-legislacao-tributaria.md`
+- Tema: `Direito Tributário/06 - Legislação Tributária/aplicacao-da-legislacao-tributaria.md`
+- Tema: `Direito Tributário/06 - Legislação Tributária/interpretacao-e-integracao-da-legislacao-tributaria.md`
 - Sintético: Direito Tributário, parte 07
 
 ### 05 - Obrigação Tributária.
@@ -389,6 +400,10 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 ### 01 - Classes de palavras I: substantivo, adjetivo, advérbios, artigo, numeral, interjeição.
 
 - Tema: `Língua Portuguesa/04 - Morfologia/substantivos.md`
+- Tema: `Língua Portuguesa/04 - Morfologia/adjetivos.md`
+- Tema: `Língua Portuguesa/04 - Morfologia/adverbios-e-palavras-denotativas.md`
+- Tema: `Língua Portuguesa/04 - Morfologia/artigo-numeral-e-interjeicao.md`
+- Tema: `Língua Portuguesa/04 - Morfologia/palavras-com-mais-de-uma-classificacao.md`
 - Sintético: Língua Portuguesa, parte 03
 - Sintético: Língua Portuguesa, parte 04
 

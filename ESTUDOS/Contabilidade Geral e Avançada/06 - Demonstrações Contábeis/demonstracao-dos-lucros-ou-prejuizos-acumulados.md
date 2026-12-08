@@ -82,6 +82,7 @@ São os **efeitos da mudança de critério contábil** ou da **retificação de 
 - **Reserva para contingências:** é revertida para lucros acumulados quando **deixar de existir o fundamento** de sua constituição ou no exercício em que ocorrer a perda.
 - As **reservas especiais de lucros** também podem ser revertidas.
 - ⚠️ **Reserva especial de ágio na incorporação:** segundo o material, é revertida **para o resultado** na medida da **amortização do ágio** que lhe deu origem, podendo ser **incorporada ao capital** da incorporadora (ver `pendencias.md`).
+- **Reserva de lucros a realizar:** o lucro realizado só se soma ao dividendo **se não tiver sido absorvido por prejuízos** posteriores (Lei 6.404/1976, art. 202, III).
 
 ## Dividendos na DLPA
 

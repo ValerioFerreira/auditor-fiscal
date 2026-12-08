@@ -12,7 +12,7 @@ Falência = 4f89b2fc9a
 Privilégios = 4547bb49f6
 Regime de pessoal = 96a28890b2
 Administradores e dirigentes = f8b89f589a
-Licitações e contratações = 1c2224f821
+Licitações e contratações = aeff253455
 Pegadinhas = fc7e67048c
 Base legal / referência = 262b826f8a
 -->
@@ -136,3 +136,8 @@ A Lei 14.133/2021 não rege as licitações das empresas estatais, que seguem a 
 Situação hipotética: sociedade de economia mista do setor de petróleo vende sua produção, ligada ao objeto social, sem licitação. Nessa situação, trata-se de hipótese de licitação dispensável, cabendo ao agente optar por licitar ou não.
 - Gabarito: ERRADO
 - Comentário: A comercialização de produtos relacionados ao objeto social é caso de licitação dispensada (art. 28, § 3º), isto é, inaplicável, e não de dispensa (art. 29), em que o agente escolhe se licita.
+
+## Q025 · médio · Licitações e contratações
+Por contar o Brasil entre os detentores de seu capital, a empresa supranacional Itaipu Binacional submete-se, em suas contratações, ao regime licitatório da Lei n.º 13.303/2016.
+- Gabarito: ERRADO
+- Comentário: Às empresas supranacionais, cujo capital é formado por mais de um ente soberano, como a Itaipu Binacional, não se aplicam a Lei n.º 13.303/2016 nem a Lei n.º 14.133/2021.

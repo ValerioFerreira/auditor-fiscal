@@ -4,7 +4,7 @@ Conceito = 78c46d282b
 Estrutura = 0a167e6e32
 Saldo do início do período = 5e0ecfdfa0
 Ajustes de exercícios anteriores (art. 186, §1º; CPC 23) = e432387c29
-Reversão e transferência de reservas = 2033caad78
+Reversão e transferência de reservas = 2ae99fd3e6
 Dividendos na DLPA = 325e263662
 Pegadinhas = 40fb4e8f9d
 Base legal / referência = 3198d54a67
@@ -69,3 +69,13 @@ O dividendo obrigatório calculado sobre lucros não realizados em períodos ant
 Na estrutura da DLPA, o saldo à disposição resulta do saldo ajustado acrescido do lucro líquido do exercício e das reversões de reservas, sendo a ele aplicadas, em seguida, as transferências para reservas e os dividendos, até se chegar ao saldo no fim do período.
 - Gabarito: CERTO
 - Comentário: Saldo ajustado (+) lucro líquido (+) reversão de reservas = saldo à disposição; deduzem-se então as transferências para reservas, os dividendos e a parcela incorporada ao capital.
+
+## Q013 · médio · Reversão e transferência de reservas
+Situação hipotética: uma companhia constituiu reserva para contingências em razão de perda que reputava provável, mas, no exercício seguinte, deixaram de existir as razões que justificaram a constituição, sem que a perda ocorresse. Nesse caso, a reserva deve ser revertida para lucros acumulados.
+- Gabarito: CERTO
+- Comentário: A reserva para contingências é revertida quando deixa de existir o fundamento de sua constituição ou no exercício em que ocorre a perda; a concretização do prejuízo não é condição para a reversão.
+
+## Q014 · difícil · Reversão e transferência de reservas
+Como a Lei nº 11.638/2007 extinguiu a reavaliação, o saldo remanescente de reserva de reavaliação não pode mais ser objeto de transferência evidenciada na demonstração dos lucros ou prejuízos acumulados.
+- Gabarito: ERRADO
+- Comentário: A extinção impede novas reavaliações, mas o saldo remanescente, constituído quando a legislação permitia, subsiste e pode ser transferido.

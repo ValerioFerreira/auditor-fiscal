@@ -12,7 +12,7 @@ Falência = 4f89b2fc9a
 Privilégios = 4547bb49f6
 Regime de pessoal = 96a28890b2
 Administradores e dirigentes = f8b89f589a
-Licitações e contratações = 1c2224f821
+Licitações e contratações = aeff253455
 Pegadinhas = fc7e67048c
 Base legal / referência = 262b826f8a
 -->
@@ -140,3 +140,16 @@ Sobre a situação, é correto afirmar que o bem é
 - E) impenhorável apenas se a estatal explorasse atividade econômica, por ser essa a hipótese em que predomina o direito público.
 - Gabarito: C
 - Comentário: os bens das estatais são, em regra, privados, mas os bens das prestadoras de serviço público diretamente afetados ao serviço gozam dos atributos dos bens públicos (impenhorabilidade, imprescritibilidade e inalienabilidade), pelo princípio da continuidade. A e B generalizam; D erra, pois as estatais não se sujeitam à falência (Lei nº 11.101/2005, art. 2º, I); E inverte: o direito público predomina nas prestadoras de serviço público, e não nas exploradoras de atividade econômica.
+
+## M011 · médio · FGV · Licitações e contratações
+A Sociedade de Economia Mista Beta S.A., controlada pelo Estado Alfa, realizou licitação para contratar uma obra. Apurou-se que João, empregado da companhia, fraudou o caráter competitivo do certame. A defesa sustenta que, como a Lei nº 14.133/2021 não se aplica às estatais, nenhuma de suas disposições pode alcançar a conduta.
+
+Sobre o argumento da defesa, assinale a afirmativa correta.
+
+- A) Procede, pois as estatais se submetem exclusivamente à Lei nº 13.303/2016, inclusive quanto aos crimes licitatórios.
+- B) Não procede, pois a Lei nº 14.133/2021 rege integralmente as licitações das sociedades de economia mista.
+- C) Não procede, pois a Lei nº 13.303/2016 alcança só as empresas públicas, ficando as sociedades de economia mista sob a Lei nº 14.133/2021.
+- D) Não procede, pois, embora a licitação siga a Lei nº 13.303/2016, os crimes licitatórios da Lei nº 14.133/2021 alcançam as estatais.
+- E) Procede, pois a Lei nº 14.133/2021 só tem reflexos nas estatais em matéria de pregão e de critérios de desempate.
+- Gabarito: D
+- Comentário: a Lei nº 14.133/2021 não se aplica às estatais, regidas pela Lei nº 13.303/2016, mas a própria lei ressalva os crimes licitatórios (arts. 1º, § 1º, e 178). B e C ignoram que a Lei nº 13.303/2016 disciplina as licitações das duas espécies de estatal. A e E esquecem a ressalva penal.

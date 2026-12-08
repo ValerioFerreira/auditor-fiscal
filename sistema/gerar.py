@@ -80,6 +80,8 @@ MODELO = PASTA_SISTEMA / "modelo.html"
 PASTA_SITE = RAIZ / "site"
 SAIDA_SITE = PASTA_SITE / "index.html"
 SAIDA_PAGINA_PRIVADA = PASTA_SISTEMA / "pagina-privada" / "Estudos.html"
+# os dados da página privada vão à parte: o serviço limita o HTML a 16 MiB
+SAIDA_DADOS_PRIVADA = SAIDA_PAGINA_PRIVADA.with_name("dados.js")
 PORTA_LOCAL = 8765
 MARCADOR_DADOS = "__DADOS_JSON__"
 
@@ -3624,8 +3626,20 @@ def ler_conta() -> dict | None:
     return {"cliente": cliente, "api": api}
 
 
-def montar_paginas(dados: dict) -> tuple[str, str]:
-    """Devolve (página completa do site, página sem esqueleto HTML para a página privada)."""
+ESQUELETO_PRIVADO = (
+    '<!DOCTYPE html>\n<html lang="pt-BR"><head><meta charset="utf-8">'
+    '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
+    '<meta name="claude:search" content="Missão Fiscal: caderno de estudos em português para '
+    'concursos, com resumos por disciplina, mapas mentais, questões de Certo ou Errado e de '
+    'múltipla escolha e jogos de contabilidade. Tem busca, marca-texto e tema claro ou escuro.">'
+    '<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);'
+    'padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}'
+    'body{margin:0;padding:0}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}'
+    '</style></head><body>\n')
+
+
+def montar_paginas(dados: dict) -> tuple[str, str, str]:
+    """Devolve (página do site, HTML da página privada e o dados.js que vai ao lado dele)."""
     modelo = MODELO.read_text(encoding="utf-8")
     if MARCADOR_DADOS not in modelo:
         raise SystemExit(f"O modelo {MODELO.name} não contém o marcador {MARCADOR_DADOS}.")
@@ -3641,7 +3655,11 @@ def montar_paginas(dados: dict) -> tuple[str, str]:
             f'<meta name="description" content="{esc(DESCRICAO)}">\n'
             '<meta name="robots" content="noindex, nofollow">\n'
             f'<link rel="icon" href="{icone}">\n' + pagina + "\n</html>\n")
-    return site, pagina
+    vazia = modelo.replace(MARCADOR_DADOS + "</script>", '</script>\n<script src="dados.js"></script>')
+    if vazia == modelo:
+        raise SystemExit(f"O modelo {MODELO.name} não fecha o script logo após o marcador.")
+    privada = ESQUELETO_PRIVADO + vazia + "\n</body></html>\n"
+    return site, privada, "window.__DADOS=" + bruto + ";\n"
 
 
 def escrever(caminho: Path, texto: str) -> None:
@@ -3658,9 +3676,10 @@ def gerar(escrever_saida: bool = True) -> tuple["Base", dict, int]:
     dados = base.renderizar()
     tamanho = 0
     if escrever_saida:
-        site, pagina_privada = montar_paginas(dados)
+        site, pagina_privada, dados_privada = montar_paginas(dados)
         escrever(SAIDA_SITE, site)
         escrever(SAIDA_PAGINA_PRIVADA, pagina_privada)
+        escrever(SAIDA_DADOS_PRIVADA, dados_privada)
         tamanho = len(site.encode("utf-8"))
     return base, dados, tamanho
 

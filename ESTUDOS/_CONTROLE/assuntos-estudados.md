@@ -1,6 +1,6 @@
 # Assuntos Estudados — Visão Geral
 
-> Versão da base: **v031** (06/12/2026) · ✅ consolidado · 🔶 consolidado com pendência (ver `pendencias.md`)
+> Versão da base: **v032** (08/12/2026) · ✅ consolidado · 🔶 consolidado com pendência (ver `pendencias.md`)
 
 ## Direito Tributário
 
@@ -28,7 +28,9 @@
 | 04 - Limitações ao Poder de Tributar | `imunidades-em-especie.md` | Recíproca, religiosa, partidos, sindicatos, educação e assistência; cultural; musical; outras imunidades; entidades beneficentes; ITCMD e IPVA | 🔶 |
 | 05 - Competência Tributária | `competencia-tributaria.md` | Conceito; competência para legislar; características; capacidade ativa; classificação (privativa, comum, cumulativa, residual, extraordinária e compartilhada); bis in idem e bitributação; quadro geral por espécie | ✅ |
 | 06 - Legislação Tributária | `fontes-da-legislacao-tributaria.md` | Conceito (CTN, art. 96); fontes; lei complementar; lei ordinária; MP; lei delegada; resoluções do Senado; decretos legislativos; tratados; decretos; normas complementares | ✅ |
-| 06 - Legislação Tributária | `vigencia-da-legislacao-tributaria.md` | Vigência temporal; LINDB; vigência x eficácia; ultratividade; art. 103 | ✅ |
+| 06 - Legislação Tributária | `vigencia-da-legislacao-tributaria.md` | Vigência temporal; LINDB; vigência x eficácia; ultratividade; arts. 103 e 104; vigência espacial | ✅ |
+| 06 - Legislação Tributária | `aplicacao-da-legislacao-tributaria.md` | Art. 105 (futuros e pendentes); art. 106 (lei interpretativa e lei mais benigna) | ✅ |
+| 06 - Legislação Tributária | `interpretacao-e-integracao-da-legislacao-tributaria.md` | Classificações; arts. 107 a 112; solução de consulta (LC 236/2026); integração (art. 108) | ✅ |
 
 ## Contabilidade Geral e Avançada
 
@@ -52,6 +54,7 @@
 | 06 - Demonstrações Contábeis | `demonstracao-do-resultado-do-exercicio.md` | Composição; CMV; participações; estrutura do CPC 26; Lei x CPC; natureza x função; ARE | ✅ |
 | 06 - Demonstrações Contábeis | `demonstracao-dos-lucros-ou-prejuizos-acumulados.md` | Conceito; estrutura; ajustes de exercícios anteriores (política, estimativa, erro); reversões; dividendos | ✅ |
 | 06 - Demonstrações Contábeis | `demonstracao-das-mutacoes-do-patrimonio-liquido.md` | Conceito e exigibilidade; conteúdo; fatos que alteram o PL; estrutura do CPC 26 (com imagem) | ✅ |
+| 06 - Demonstrações Contábeis | `demonstracao-dos-fluxos-de-caixa.md` | Obrigatoriedade; caixa e equivalentes; três atividades; juros e dividendos; métodos direto e indireto (com imagens) | ✅ |
 | 07 - Destinação do Resultado | `reservas-de-lucros.md` | Rol; limite (art. 199); reserva legal; estatutária; contingências; incentivos fiscais; retenção; lucros a realizar; especial de dividendo; prêmio de debêntures | 🔶 |
 | 07 - Destinação do Resultado | `dividendos.md` | Dividendo obrigatório e LLA; intermediários; pagamento; dividendos propostos | ✅ |
 
@@ -80,6 +83,13 @@
 | 03 - Direitos e Garantias Fundamentais | `garantias-penais-e-penas.md` | Art. 5º, XXXIX a L: legalidade e retroatividade penal, racismo, crimes sem graça, penas, presos | ✅ |
 | 03 - Direitos e Garantias Fundamentais | `extradicao-asilo-e-refugio.md` | Art. 5º, LI e LII: extradição, vedações, asilo e refúgio, etapas | 🔶 |
 | 03 - Direitos e Garantias Fundamentais | `devido-processo-legal-e-garantias-processuais.md` | Art. 5º, LIV a LVIII: devido processo, ampla defesa, provas ilícitas, presunção de inocência, identificação criminal | ✅ |
+| 03 - Direitos e Garantias Fundamentais | `acao-penal-publicidade-e-prisao.md` | Art. 5º, LIX a LXVII: ação penal subsidiária, publicidade, prisão, silêncio, prisão civil | 🔶 |
+| 03 - Direitos e Garantias Fundamentais | `habeas-corpus.md` | Art. 5º, LXVIII: cabimento, espécies, legitimidade, súmulas | ✅ |
+| 03 - Direitos e Garantias Fundamentais | `mandado-de-seguranca.md` | Art. 5º, LXIX e LXX: individual e coletivo; descabimento; prazo; liminar | ✅ |
+| 03 - Direitos e Garantias Fundamentais | `mandado-de-injuncao.md` | Art. 5º, LXXI: omissão; Lei 13.300; efeitos | ✅ |
+| 03 - Direitos e Garantias Fundamentais | `habeas-data.md` | Art. 5º, LXXII: cabimento; requisitos; quadro dos remédios | ✅ |
+| 03 - Direitos e Garantias Fundamentais | `acao-popular-e-acao-civil-publica.md` | Art. 5º, LXXIII; ação civil pública (Lei 7.347) | 🔶 |
+| 03 - Direitos e Garantias Fundamentais | `garantias-finais-e-paragrafos-do-artigo-5.md` | Art. 5º, LXXIV a LXXIX e §§ 1º a 4º | 🔶 |
 
 ## Direito Administrativo
 
@@ -95,6 +105,7 @@
 | 03 - Organização Administrativa | `centralizacao-descentralizacao-e-desconcentracao.md` | Entidades políticas e administrativas; tipos de descentralização; desconcentração | ✅ |
 | 03 - Organização Administrativa | `administracao-direta-e-indireta.md` | Direta; órgãos (teorias, capacidade processual, criação, classificações); indireta; instituição das entidades; consórcios; tutela | ✅ |
 | 03 - Organização Administrativa | `autarquias.md` | Conceito; regime jurídico; prerrogativas; foro; conselhos profissionais e OAB; regime especial (com imagem) | 🔶 |
+| 03 - Organização Administrativa | `fundacoes-publicas.md` | Conceito; natureza jurídica; criação; atividade; regime; foro | ✅ |
 | 03 - Organização Administrativa | `empresas-estatais.md` | EP x SEM; criação e extinção; subsidiárias; regime; responsabilidade; privilégios; pessoal; dirigentes (art. 17); licitações | ✅ |
 | 03 - Organização Administrativa | `agencias-reguladoras-e-executivas.md` | Origem; rol; características; dirigentes; avocação; agências executivas | ✅ |
 | 04 - Princípios da Administração Pública | `principios-expressos.md` | LIMPE; nepotismo | 🔶 |
@@ -111,3 +122,7 @@
 | 03 - Ortografia | `maiusculas-siglas-e-abreviacoes.md` | Maiúsculas; siglas; abreviatura x abreviação | ✅ |
 | 03 - Ortografia | `expressoes-problematicas.md` | Mal e mau; há e a; porquês; onde e aonde; senão; pares semelhantes | ✅ |
 | 04 - Morfologia | `substantivos.md` | Classes variáveis e invariáveis; classificações; gênero; formação; número (compostos); grau; sintagma | ✅ |
+| 04 - Morfologia | `adjetivos.md` | Classificações; plural; valor; função; locução x complemento nominal; grau | ✅ |
+| 04 - Morfologia | `adverbios-e-palavras-denotativas.md` | Advérbio; pronome indefinido; circunstâncias; palavras denotativas | ✅ |
+| 04 - Morfologia | `artigo-numeral-e-interjeicao.md` | Artigo e efeitos de sentido; numeral; interjeição | ✅ |
+| 04 - Morfologia | `palavras-com-mais-de-uma-classificacao.md` | O/a, só, até, ainda, mesmo | ✅ |

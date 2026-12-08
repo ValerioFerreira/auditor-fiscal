@@ -2,9 +2,11 @@
 <!-- cobertura
 Vigência temporal = 53c8e0b961
 Vigência e eficácia = 333d746444
-Vigência das normas complementares (CTN, art. 103) = b6ef53890f
-Pegadinhas = 8d9befa5ea
-Base legal / referência = dbe59a54df
+Vigência das normas complementares (CTN, art. 103) = 422d42f403
+Impostos sobre patrimônio ou renda (CTN, art. 104) = ddd3127810
+Vigência espacial (CTN, arts. 101, 102 e 120) = 1d4d9fb8e8
+Pegadinhas = 91ca21be31
+Base legal / referência = 83397fe918
 -->
 
 ## M001 · fácil · CEBRASPE · Vigência temporal
@@ -47,3 +49,33 @@ Assinale a opção correta.
 - E) Todos os itens estão certos.
 - Gabarito: D
 - Comentário: o item I é falso: a vigência é validade formal e a eficácia diz respeito à produção de efeitos, e uma lei pode estar vigente e não ser eficaz (por exemplo, pendente a anterioridade). O item II descreve a ultratividade da lei tributária (CTN, art. 144). O item III está de acordo com o tratamento da lei que depende de regulamento.
+
+## M004 · médio · FGV · Impostos sobre patrimônio ou renda (CTN, art. 104)
+O Estado Alfa publicou, em 15 de novembro, lei que passou a submeter ao IPVA veículos até então não tributados, sem dispor sobre o início de sua vigência. À luz do Código Tributário Nacional e da jurisprudência do STF, analise as afirmativas a seguir.
+
+I. Por criar nova hipótese de incidência, o dispositivo entra em vigor na data da publicação, ficando apenas a sua eficácia adiada para o exercício seguinte.
+
+II. Como o CTN fixa a vigência no primeiro dia do exercício seguinte, a lei estadual fica dispensada de observar a noventena prevista na Constituição.
+
+III. Caso a lei reduzisse benefício fiscal e, com isso, majorasse indiretamente o tributo, também se aplicariam as anterioridades anual e nonagesimal, ressalvadas as exceções de cada tributo.
+
+Está correto o que se afirma em
+
+- A) I, somente.
+- B) II, somente.
+- C) III, somente.
+- D) I e III, somente.
+- E) II e III, somente.
+- Gabarito: C
+- Comentário: III reflete o entendimento do STF no Tema 1.383. I é falsa: pelo art. 104, II, do CTN, é a própria entrada em vigor que ocorre no primeiro dia do exercício seguinte. II é falsa: o art. 104 não se sobrepõe às anterioridades constitucionais, inclusive a noventena.
+
+## M005 · fácil · CEBRASPE · Vigência espacial (CTN, arts. 101, 102 e 120)
+A respeito da vigência da legislação tributária no espaço, assinale a opção correta com base no CTN.
+
+- A) Em razão da territorialidade, a legislação municipal não pode, em nenhuma hipótese, produzir efeitos fora do território do Município que a editou.
+- B) A legislação estadual somente terá vigência fora do respectivo território se assim dispuser convênio de que o Estado participe.
+- C) O Município criado por desmembramento fica impedido de exigir tributos enquanto não entrar em vigor a sua própria legislação tributária.
+- D) A extraterritorialidade da legislação do Distrito Federal pode ser fixada por lei distrital, independentemente de convênio ou de norma geral da União.
+- E) Salvo lei em contrário, o ente criado por desmembramento sub-roga-se nos direitos do anterior e aplica a legislação deste até que a sua entre em vigor.
+- Gabarito: E
+- Comentário: é a regra do art. 120 do CTN, que também afasta a opção C. Pelo art. 102, a extraterritorialidade é admitida nos limites reconhecidos por convênios de que o ente participe ou pelo CTN e outras leis de normas gerais da União, o que torna erradas as opções A, B e D.

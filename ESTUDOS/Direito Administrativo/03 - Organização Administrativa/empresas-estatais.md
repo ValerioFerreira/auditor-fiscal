@@ -141,6 +141,7 @@
 | **Licitação inexigível** (art. 30) | Competição **inviável** (fornecedor único etc.) |
 
 - Nos **dois últimos casos** (contratação direta), a estatal ainda deve cumprir as **formalidades mínimas** da lei (justificativa de preços, razão da escolha etc.).
+- **Empresas supranacionais** (capital formado por mais de um ente soberano, como a **Itaipu Binacional**): segundo o material, **não se aplicam** a elas a Lei 13.303/2016 nem a Lei 14.133/2021.
 
 ## Pegadinhas
 
@@ -170,7 +171,8 @@
 - Desconcentração e descentralização → `centralizacao-descentralizacao-e-desconcentracao.md`
 - Imunidade recíproca das estatais → `../../Direito Tributário/04 - Limitações ao Poder de Tributar/imunidades-em-especie.md`
 - Princípios (LIMPE) → `../04 - Princípios da Administração Pública/principios-expressos.md`
-- Fundações públicas, licitações e contratos — a estudar
+- Fundações públicas → `fundacoes-publicas.md`
+- Licitações e contratos — a estudar
 
 ## Mapa mental
 

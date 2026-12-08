@@ -1887,7 +1887,7 @@ html:not([data-ebook]) .ebook-veu { display: none; }
 <script>
 (() => {
   'use strict';
-  const D = JSON.parse(document.getElementById('dados').textContent);
+  const D = window.__DADOS || JSON.parse(document.getElementById('dados').textContent);
   document.documentElement.lang = 'pt-BR';
 
   const $ = (s, r = document) => r.querySelector(s);

@@ -4,7 +4,7 @@ Conceito = 78c46d282b
 Estrutura = 0a167e6e32
 Saldo do início do período = 5e0ecfdfa0
 Ajustes de exercícios anteriores (art. 186, §1º; CPC 23) = e432387c29
-Reversão e transferência de reservas = 2033caad78
+Reversão e transferência de reservas = 2ae99fd3e6
 Dividendos na DLPA = 325e263662
 Pegadinhas = 40fb4e8f9d
 Base legal / referência = 3198d54a67
@@ -64,3 +64,16 @@ Acerca da reversão e da transferência de reservas na demonstração dos lucros
 - E) A reserva para contingências é revertida quando deixa de existir o fundamento de sua constituição ou no exercício em que ocorre a perda.
 - Gabarito: E
 - Comentário: a reserva para contingências é revertida nessas duas situações. A: só as reservas de lucros são revertidas para lucros acumulados. B: a reavaliação foi extinta pela Lei 11.638/2007 (subsiste só o saldo remanescente). C: a reserva de expansão pode ser revertida se a companhia reteve mais que o necessário. D: as reservas especiais também podem ser revertidas.
+
+## M006 · médio · FGV · Reversão e transferência de reservas
+A Cia. Épsilon mantinha reserva de lucros a realizar constituída em exercício anterior. Em X2, parcela de R$ 30.000 dos lucros nela registrados foi realizada financeiramente, sem que houvesse prejuízos a absorver, devendo ser entregue aos acionistas.
+
+Assinale a opção que indica o lançamento de reversão dessa parcela.
+
+- A) D – Lucros acumulados R$ 30.000; C – Reserva de lucros a realizar R$ 30.000.
+- B) D – Reserva de lucros a realizar R$ 30.000; C – Receitas do exercício R$ 30.000.
+- C) D – Reserva de lucros a realizar R$ 30.000; C – Dividendos a pagar R$ 30.000.
+- D) D – Reserva de lucros a realizar R$ 30.000; C – Capital social R$ 30.000.
+- E) D – Dividendos a pagar R$ 30.000; C – Reserva de lucros a realizar R$ 30.000.
+- Gabarito: C
+- Comentário: quando os lucros se realizam financeiramente, a reserva de lucros a realizar é revertida diretamente para Dividendos a pagar, no passivo. A representa a constituição da reserva; B leva a reversão ao resultado; D capitaliza o valor, que não chegaria aos acionistas como dividendo; E inverte débito e crédito.
