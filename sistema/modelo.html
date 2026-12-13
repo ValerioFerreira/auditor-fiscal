@@ -1303,6 +1303,18 @@ body.adm .bt-escrever { display: inline-flex; }
 .esc-folha img.esc-img-sel { outline: 2px solid var(--accent); outline-offset: 2px; }
 .esc-folha a { color: var(--accent); text-decoration: underline; }
 .esc-folha hr { margin: 12pt 0; border: 0; border-top: 1px solid var(--rule-2); }
+/* Ortografia (12/12/2026): sublinhado ondulado vermelho e cartão de sugestões (Tab, Enter) */
+::highlight(esc-orto) { text-decoration: underline wavy #e5484d; text-decoration-skip-ink: none; }
+.esc-orto { position: absolute; z-index: 46; display: grid; gap: 2px; min-width: 200px; max-width: 300px; padding: 6px; border: 1px solid var(--rule-2); border-radius: 12px; background: var(--raised); box-shadow: var(--shadow); }
+.esc-orto[hidden] { display: none; }
+.esc-orto-op { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 6px 10px; border: 0; border-radius: 8px; background: none; color: var(--ink); font: 600 14px/20px var(--font-ui); text-align: left; cursor: pointer; transition: background-color .15s cubic-bezier(0.32, 0.72, 0, 1); }
+.esc-orto-op:hover { background: var(--hover); }
+.esc-orto-op[aria-selected="true"] { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.esc-orto-acao { font-weight: 500; color: var(--ink-2); }
+.esc-orto kbd { padding: 2px 6px; font-size: 11px; }
+.esc-orto kbd[hidden] { display: none; }
+.esc-orto-sep { height: 1px; margin: 4px 6px; background: var(--rule); }
+.esc-orto-nada { padding: 6px 10px; font: 500 13px/20px var(--font-ui); color: var(--ink-3); }
 .esc-vazio { display: grid; gap: 16px; justify-items: start; max-width: 60ch; }
 .esc-h1 { display: flex; align-items: center; gap: 8px; margin: 0; font: 700 24px/32px var(--font-display); }
 .esc-h1 svg { width: 24px; height: 24px; }
@@ -7564,7 +7576,7 @@ html:not([data-ebook]) .ebook-veu { display: none; }
       </aside>
       <section class="esc-doc">
         ${barraEscrever()}
-        <div class="esc-mesa"><div class="esc-folha" contenteditable="true" spellcheck="true" lang="pt-BR" role="textbox" aria-multiline="true" aria-label="Texto do resumo"></div></div>
+        <div class="esc-mesa"><div class="esc-folha" contenteditable="true" spellcheck="false" lang="pt-BR" role="textbox" aria-multiline="true" aria-label="Texto do resumo"></div></div>
       </section></div>`;
     const atual = guarda.ler('esc.atual', null);
     const alvo = atual !== null && (atual === '' ? novoLocal : lista.some(r => r.arq === atual)) ? atual : lista.length ? lista[0].arq : '';
@@ -7611,6 +7623,7 @@ html:not([data-ebook]) .ebook-veu { display: none; }
     $('[data-esc-sel="tamanho"]').value = ESC_PADRAO_PT;
     $('[data-esc-sel="espaco"]').value = '1.15';
     if (!arq && !folha.textContent.trim()) setTimeout(() => (tit.value ? folha : tit).focus(), 0);
+    ortoIniciar();
   }
 
   function escStatus(texto, erro) {
@@ -7959,10 +7972,241 @@ html:not([data-ebook]) .ebook-veu { display: none; }
     return doc.body.innerHTML;
   }
 
+  // -- ortografia, como no Google Docs (pedido de 12/12/2026). O servidor local confere as palavras
+  // (sistema/ortografia.py: dicionário VERO do LibreOffice + vocabulário dos temas + dicionário
+  // pessoal); a errada ganha um sublinhado vermelho ondulado pela CSS Custom Highlight API, que não
+  // mexe no texto salvo. Com o cursor de volta na palavra abre o cartão de sugestões: Tab escolhe
+  // (Tab de novo, ou as setas, passa para a próxima), Enter aplica e Esc fecha. A palavra que está
+  // sendo digitada só é conferida quando o cursor sai dela. Sem o servidor novo (ou num navegador
+  // sem a API), volta a verificação do próprio navegador.
+  const ORTO = { url: '/__estudos/ortografia', adicionar: '/__estudos/ortografia-adicionar' };
+  const RE_ORTO = /[\p{L}\p{M}]+(?:['’-][\p{L}\p{M}]+)*/gu;
+  const RE_ORTO_FORA = /\S*(?:https?:\/\/|www\.|@)\S*/g; // endereços e e-mails
+  const ORTO_QUEBRA = /^(BR|IMG|P|H[1-6]|LI|BLOCKQUOTE|DIV|TD|TH|TR|TABLE|UL|OL|HR)$/;
+  const orto = { estado: new Map(), sug: new Map(), t: 0, quadro: 0, digitando: false, redesenhar: false, cartao: null, alvo: null, ops: [], ativo: -1, fechado: '',
+    desligado: !(window.CSS && CSS.highlights && window.Highlight) };
+  const ortoIgnoradas = () => new Set(guarda.ler('esc.ignorar', []));
+  function ortoTexto(f) { // o texto corrido da folha (blocos separados por \n), com o caminho de volta para os nós
+    let txt = '';
+    const mapa = [], ini = new Map();
+    const w = document.createTreeWalker(f, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
+    for (let n = w.nextNode(); n; n = w.nextNode()) {
+      if (n.nodeType === 1) { if (ORTO_QUEBRA.test(n.tagName)) txt += '\n'; continue; }
+      mapa.push({ ini: txt.length, no: n });
+      ini.set(n, txt.length);
+      txt += n.nodeValue;
+    }
+    return { txt, mapa, ini };
+  }
+  function ortoPalavras(t) {
+    const fora = [];
+    for (const m of t.txt.matchAll(RE_ORTO_FORA)) fora.push([m.index, m.index + m[0].length]);
+    const lista = [];
+    for (const m of t.txt.matchAll(RE_ORTO)) {
+      const p = m[0], ini = m.index, fim = ini + p.length;
+      if (p.length < 2 || /\p{Lu}/u.test(p.slice(1))) continue; // letra solta, siglas (CTN, ICMS) e nomes como iPhone
+      const antes = t.txt[ini - 1] || ' ', depois = t.txt[fim] || ' ';
+      if (/[\d\-_]/.test(antes) || /[\d\-_]/.test(depois)) continue; // 5º, art5, -ção, pré- (sufixos e prefixos citados)
+      if (fora.some(([a, b]) => ini < b && fim > a)) continue;
+      lista.push({ p, ini, fim });
+    }
+    return lista;
+  }
+  function ortoPos(t, i, fim) { // posição no texto corrido -> [nó, deslocamento]
+    let lo = 0, hi = t.mapa.length - 1, k = 0;
+    while (lo <= hi) { const m = (lo + hi) >> 1; if (fim ? t.mapa[m].ini < i : t.mapa[m].ini <= i) { k = m; lo = m + 1; } else hi = m - 1; }
+    const e = t.mapa[k];
+    return [e.no, Math.max(0, Math.min(i - e.ini, e.no.nodeValue.length))];
+  }
+  function ortoFaixa(t, ini, fim) {
+    const r = document.createRange(), a = ortoPos(t, ini, false), b = ortoPos(t, fim, true);
+    r.setStart(a[0], a[1]);
+    r.setEnd(b[0], b[1]);
+    return r;
+  }
+  function ortoNoCursor(t, lista) { // a palavra em que o cursor está (inclusive logo depois da última letra)
+    const s = getSelection();
+    if (!s.rangeCount || !s.isCollapsed || s.anchorNode.nodeType !== 3 || !t.ini.has(s.anchorNode)) return null;
+    const pos = t.ini.get(s.anchorNode) + s.anchorOffset;
+    return lista.find(w => w.ini <= pos && pos <= w.fim) || null;
+  }
+  const ortoErrada = (w, ign) => orto.estado.get(w.p) === false && !ign.has(w.p.toLowerCase());
+  function ortoDesenhar() {
+    const f = escFolha();
+    if (!f || orto.desligado) return;
+    const t = ortoTexto(f), lista = ortoPalavras(t), ign = ortoIgnoradas();
+    const atual = orto.digitando ? ortoNoCursor(t, lista) : null;
+    const h = new Highlight();
+    lista.forEach(w => { if (ortoErrada(w, ign) && !(atual && atual.ini === w.ini)) h.add(ortoFaixa(t, w.ini, w.fim)); });
+    CSS.highlights.set('esc-orto', h);
+  }
+  function ortoDesenharLogo() { cancelAnimationFrame(orto.quadro); orto.quadro = requestAnimationFrame(ortoDesenhar); }
+  function ortoAgendar(ms) { clearTimeout(orto.t); orto.t = setTimeout(ortoConferir, ms); }
+  async function ortoConferir() {
+    const f = escFolha();
+    if (!f || orto.desligado) return;
+    const novas = [...new Set(ortoPalavras(ortoTexto(f)).map(w => w.p))].filter(p => !orto.estado.has(p));
+    if (novas.length) {
+      novas.forEach(p => orto.estado.set(p, null)); // pedida
+      const { status, j } = await pedirRasc(ORTO.url, { palavras: novas }).catch(() => ({ status: 0, j: {} }));
+      if (!j.ok) {
+        novas.forEach(p => orto.estado.delete(p));
+        if (status === 404 || status === 503) ortoDesligar(); // servidor aberto antes desta versão, ou sem o dicionário
+        return;
+      }
+      const erradas = new Set(j.erradas);
+      novas.forEach(p => orto.estado.set(p, !erradas.has(p)));
+    }
+    ortoDesenhar();
+    ortoCursor();
+  }
+  function ortoDesligar() {
+    orto.desligado = true;
+    ortoFecharCartao();
+    if (window.CSS && CSS.highlights) CSS.highlights.delete('esc-orto');
+    const f = escFolha();
+    if (f) f.spellcheck = true;
+  }
+  function ortoIniciar() {
+    const f = escFolha();
+    if (!f) return;
+    f.spellcheck = orto.desligado; // com a verificação daqui, a do navegador sai (senão seriam dois sublinhados)
+    orto.digitando = false;
+    orto.fechado = '';
+    ortoFecharCartao();
+    if (!orto.desligado) { CSS.highlights.delete('esc-orto'); ortoAgendar(30); }
+  }
+  function ortoAoDigitar() {
+    if (orto.desligado) return;
+    orto.digitando = true;
+    ortoFecharCartao();
+    ortoDesenharLogo();
+    ortoAgendar(700);
+  }
+  function ortoParou() { // o cursor andou sem digitar (clique ou setas)
+    if (!orto.digitando) return;
+    orto.digitando = false;
+    orto.redesenhar = true;
+  }
+  function ortoCursor() {
+    const f = escFolha();
+    if (!f || orto.desligado) return;
+    if (orto.redesenhar) { orto.redesenhar = false; ortoDesenhar(); }
+    if (orto.digitando || document.activeElement !== f) { ortoFecharCartao(); return; }
+    const t = ortoTexto(f), lista = ortoPalavras(t), w = ortoNoCursor(t, lista);
+    if (!w || !ortoErrada(w, ortoIgnoradas())) { ortoFecharCartao(); orto.fechado = ''; return; }
+    const chave = w.ini + ':' + w.p;
+    if (orto.fechado === chave || (orto.alvo && orto.alvo.chave === chave)) return; // fechado com Esc, ou já aberto
+    orto.alvo = { chave, p: w.p, r: ortoFaixa(t, w.ini, w.fim) };
+    orto.ativo = -1;
+    ortoMontar();
+    if (!orto.sug.has(w.p)) {
+      pedirRasc(ORTO.url, { sugerir: w.p }).then(({ j }) => {
+        if (!j.ok) return;
+        orto.sug.set(w.p, j.sugestoes);
+        if (orto.alvo && orto.alvo.chave === chave) ortoMontar();
+      }).catch(() => { /* sem sugestões: o cartão fica com Ignorar e Adicionar */ });
+    }
+  }
+  function ortoMontar() {
+    const a = orto.alvo, esc0 = $('.esc');
+    if (!a || !esc0) return;
+    let c = orto.cartao;
+    if (!c || !c.isConnected) {
+      c = document.createElement('div');
+      c.className = 'esc-orto';
+      c.setAttribute('role', 'listbox');
+      c.setAttribute('aria-label', 'Sugestões de ortografia');
+      esc0.appendChild(c);
+      orto.cartao = c;
+    }
+    const sugs = orto.sug.get(a.p);
+    orto.ops = (sugs || []).map(v => ({ tipo: 'sug', v })).concat([{ tipo: 'ignorar' }, { tipo: 'adicionar' }]);
+    if (orto.ativo >= orto.ops.length) orto.ativo = -1;
+    c.innerHTML = (sugs === undefined ? '<div class="esc-orto-nada">Procurando…</div>' : sugs.length ? '' : '<div class="esc-orto-nada">Sem sugestões</div>')
+      + orto.ops.map((o, i) => (o.tipo === 'ignorar' ? '<div class="esc-orto-sep" role="separator"></div>' : '')
+        + `<button type="button" class="esc-orto-op${o.tipo === 'sug' ? '' : ' esc-orto-acao'}" role="option" id="esc-orto-${i}" data-orto="${i}"><span>${o.tipo === 'sug' ? esc(o.v) : o.tipo === 'ignorar' ? 'Ignorar' : 'Adicionar ao dicionário'}</span><kbd hidden></kbd></button>`).join('');
+    c.hidden = false;
+    ortoMarcar();
+    ortoPosicionar();
+  }
+  function ortoMarcar() { // opção escolhida com Tab e a tecla que vem a seguir
+    const c = orto.cartao;
+    if (!c) return;
+    $$('[data-orto]', c).forEach((b, i) => {
+      b.setAttribute('aria-selected', i === orto.ativo ? 'true' : 'false');
+      const k = $('kbd', b);
+      k.hidden = !(i === orto.ativo || (orto.ativo < 0 && i === 0));
+      k.textContent = i === orto.ativo ? 'Enter' : 'Tab';
+    });
+    const f = escFolha();
+    if (f) { if (orto.ativo >= 0) f.setAttribute('aria-activedescendant', 'esc-orto-' + orto.ativo); else f.removeAttribute('aria-activedescendant'); }
+  }
+  function ortoPosicionar() {
+    const c = orto.cartao, a = orto.alvo, esc0 = $('.esc');
+    if (!c || c.hidden || !a || !esc0) return;
+    const rs = a.r.getClientRects(), q = rs.length ? rs[0] : a.r.getBoundingClientRect(), base = esc0.getBoundingClientRect();
+    let top = q.bottom - base.top + 6;
+    if (q.bottom + 6 + c.offsetHeight > innerHeight - 8 && q.top - c.offsetHeight - 6 > 0) top = q.top - base.top - c.offsetHeight - 6;
+    c.style.top = Math.round(top) + 'px';
+    c.style.left = Math.round(Math.max(0, Math.min(q.left - base.left, base.width - c.offsetWidth - 8))) + 'px';
+  }
+  function ortoFecharCartao(porEsc) {
+    if (porEsc && orto.alvo) orto.fechado = orto.alvo.chave;
+    orto.alvo = null;
+    orto.ativo = -1;
+    if (orto.cartao) orto.cartao.hidden = true;
+    const f = escFolha();
+    if (f) f.removeAttribute('aria-activedescendant');
+  }
+  function ortoEscolher(i) {
+    const o = orto.ops[i], a = orto.alvo, f = escFolha();
+    if (!o || !a || !f) return;
+    if (o.tipo === 'sug') {
+      if (a.r.toString() !== a.p) { ortoFecharCartao(); return; } // o texto mudou por baixo do cartão
+      f.focus({ preventScroll: true });
+      const s = getSelection();
+      s.removeAllRanges();
+      s.addRange(a.r.cloneRange());
+      orto.estado.set(o.v, true);
+      ortoFecharCartao();
+      document.execCommand('insertText', false, o.v); // entra no Ctrl+Z e fica com a formatação da palavra
+      return;
+    }
+    // "Adicionar": a forma minúscula aceita também a maiúscula do início da frase (Razonete)
+    const p = o.tipo === 'adicionar' && a.p[0] !== a.p[0].toLowerCase() && a.p.slice(1) === a.p.slice(1).toLowerCase() ? a.p.toLowerCase() : a.p;
+    if (o.tipo === 'ignorar') guarda.gravar('esc.ignorar', [...ortoIgnoradas().add(a.p.toLowerCase())]);
+    else {
+      pedirRasc(ORTO.adicionar, { palavra: p }).then(({ j }) => { if (!j.ok) mostrarRecado('Não entrou no dicionário: ' + (j.erro || 'erro no servidor local'), 'alerta'); });
+      [...orto.estado.keys()].forEach(k => { if (k.toLowerCase() === p.toLowerCase()) orto.estado.set(k, true); });
+    }
+    ortoFecharCartao();
+    ortoDesenhar();
+  }
+  function ortoTeclas(e) { // true: a tecla foi do cartão
+    if (orto.desligado || !orto.alvo || !orto.cartao || orto.cartao.hidden || e.ctrlKey || e.metaKey || e.altKey) return false;
+    const n = orto.ops.length;
+    if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); ortoFecharCartao(true); return true; }
+    if (e.key === 'Tab' && (orto.ativo >= 0 || !e.shiftKey)) {
+      e.preventDefault();
+      orto.ativo = orto.ativo < 0 ? 0 : (orto.ativo + (e.shiftKey ? -1 : 1) + n) % n;
+      ortoMarcar();
+      return true;
+    }
+    if (orto.ativo < 0) return false;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); orto.ativo = (orto.ativo + (e.key === 'ArrowDown' ? 1 : -1) + n) % n; ortoMarcar(); return true; }
+    if (e.key === 'Enter') { e.preventDefault(); ortoEscolher(orto.ativo); return true; }
+    orto.ativo = -1; // outra tecla: sai da lista e segue para o texto
+    ortoMarcar();
+    return false;
+  }
+  window.addEventListener('resize', () => { if (rota && rota.v === 'escrever') ortoPosicionar(); });
+
   // -- eventos
   vista.addEventListener('mousedown', e => {
     if (!rota || rota.v !== 'escrever') return;
-    if (e.target.closest('.esc-barra button')) e.preventDefault(); // mantém a seleção no texto
+    if (e.target.closest('.esc-barra button, .esc-orto')) e.preventDefault(); // mantém a seleção no texto
+    if (e.target.closest('.esc-folha')) ortoParou();
   });
   vista.addEventListener('click', e => {
     if (!rota || rota.v !== 'escrever') return;
@@ -7994,6 +8238,8 @@ html:not([data-ebook]) .ebook-veu { display: none; }
     }
     const abrir = t.closest('[data-esc-abrir]');
     if (abrir) { abrirRascunho(abrir.dataset.escAbrir); return; }
+    const op = t.closest('[data-orto]');
+    if (op) { ortoEscolher(+op.dataset.orto); return; }
     const cor = t.closest('[data-esc-cor]');
     if (cor) {
       const pal = cor.closest('[data-esc-paleta]'), tipo = pal.dataset.escPaleta, v = cor.dataset.escCor;
@@ -8042,6 +8288,7 @@ html:not([data-ebook]) .ebook-veu { display: none; }
       escNormalizar();
       if (!t.firstElementChild && t.textContent) document.execCommand('formatBlock', false, 'p');
       marcarEscSujo();
+      ortoAoDigitar();
     }
   });
   vista.addEventListener('beforeinput', e => {
@@ -8075,6 +8322,8 @@ html:not([data-ebook]) .ebook-veu { display: none; }
     if (!rota || rota.v !== 'escrever' || !escrita) return;
     if (e.target.dataset && e.target.dataset.escCampo === 'titulo' && e.key === 'Enter') { e.preventDefault(); escFolha().focus(); return; }
     if (!e.target.closest('.esc-folha')) return;
+    if (ortoTeclas(e)) return;
+    if (/^(Arrow|Home$|End$|Page)/.test(e.key)) ortoParou();
     const mod = e.ctrlKey || e.metaKey, c = e.code;
     if (escImg && (e.key === 'Delete' || e.key === 'Backspace')) { e.preventDefault(); escImg.remove(); escImg = null; marcarEscSujo(); escBarra(); return; }
     if (mod && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 's') { e.preventDefault(); salvarRascunhoAgora(); return; }
@@ -8105,6 +8354,7 @@ html:not([data-ebook]) .ebook-veu { display: none; }
     if (!rota || rota.v !== 'escrever' || !escFolha()) return;
     escGuardarSel();
     escBarra();
+    ortoCursor();
   });
   const arqEsc = document.createElement('input');
   arqEsc.type = 'file';

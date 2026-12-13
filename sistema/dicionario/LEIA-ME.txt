@@ -1,0 +1,15 @@
+Dicionário da verificação ortográfica da página Escrever (sistema/ortografia.py)
+
+pt_BR.dic e pt_BR.aff
+  VERO 3.3.0 (português do Brasil, com o Acordo Ortográfico de 1990), o mesmo verificador do
+  LibreOffice, copiado de C:\Program Files\LibreOffice\share\extensions\dict-pt-BR\ em
+  12/12/2026, sem alteração. Licença LGPLv3 e MPL; autoria e créditos em README_pt_BR.txt.
+  Versões novas: https://extensions.libreoffice.org (procure "VERO").
+
+pessoal.dic
+  Dicionário pessoal: uma palavra por linha. O botão "Adicionar ao dicionário" do cartão de
+  sugestões grava aqui (criado na primeira vez). Pode ser editado à mão; vale depois de
+  reabrir o servidor (python sistema/gerar.py --servir).
+
+Também valem como certas as palavras que aparecem pelo menos duas vezes nos temas da base
+(termos técnicos, latinismos e nomes de autores que o VERO não tem).

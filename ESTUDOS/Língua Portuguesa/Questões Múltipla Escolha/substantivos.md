@@ -5,7 +5,7 @@ Conceito = cd4280e29a
 Classificações = af131bf5f5
 Flexão de gênero = 9e6b5054f6
 Formação = 13a5d7adde
-Flexão de número = c3620dabea
+Flexão de número = 574553ca27
 Grau = 9e3e111353
 Sintagma e papel sintático = c670b0ddc8
 Pegadinhas = 5581f62542
@@ -125,3 +125,70 @@ Quanto ao valor assumido no discurso pelos sufixos de grau, assinale a opção c
 - E) "Casebre" expressa ironia.
 - Gabarito: B
 - Comentário: "Padreco" traz o sufixo com valor depreciativo. "Carrão" expressa admiração; "sabichão", ironia; "gentalha", desprezo; "casebre", depreciação. As demais alternativas trocam o valor discursivo de cada forma.
+
+## M009 · fácil · CEBRASPE · Substantivos compostos
+Assinale a opção em que o plural do substantivo composto está de acordo com a norma-padrão.
+
+- A) beijas-flores
+- B) altos-falantes
+- C) aves-marias
+- D) quartas-feiras
+- E) baixo-relevos
+- Gabarito: D
+- Comentário: Em numeral + substantivo, os dois elementos são de classe variável e flexionam: quartas-feiras. Em beija-flor (verbo + substantivo), alto-falante (advérbio + adjetivo) e ave-maria (interjeição + substantivo), a parte invariável não recebe plural: beija-flores, alto-falantes, ave-marias. Baixo-relevo, de adjetivo + substantivo, flexiona os dois elementos: baixos-relevos.
+
+## M010 · médio · FGV · Substantivos simples
+Embora o plural dos substantivos simples se faça, em regra, com o acréscimo de "s", há palavras que fogem a esse padrão. Considere as afirmativas a seguir.
+
+I. "Tórax" e "ônix" mantêm a mesma forma no plural, como em "os tórax" e "os ônix".
+
+II. "Férias", no sentido de período de descanso, e "fezes" são substantivos empregados sempre no plural.
+
+III. "Vilão" e "refrão" admitem uma única forma de plural, terminada em "-ões", tal como ocorre com "leão/leões".
+
+Está correto o que se afirma em
+
+- A) I e II, somente.
+- B) I e III, somente.
+- C) II e III, somente.
+- D) III, somente.
+- E) I, II e III.
+- Gabarito: A
+- Comentário: Tórax e ônix não se flexionam no plural (I), e férias e fezes se empregam sempre no plural (II). A afirmativa III está errada: vilão e refrão têm mais de uma forma de plural (vilões e vilães; refrãos e refrães), e a terminação de leão/leões não é a única possível para eles.
+
+## M011 · médio · CEBRASPE · Substantivos compostos
+Na frase "O edital destacou as palavras-chave do projeto", o plural do substantivo composto
+
+- A) está incorreto, pois, quando o composto é formado por dois substantivos, ambos devem obrigatoriamente variar.
+- B) está correto, e também seria correta a forma "palavras-chaves", porque o segundo substantivo especifica o primeiro.
+- C) está correto e é o único admitido, porque na estrutura substantivo + preposição + substantivo só o primeiro varia.
+- D) está incorreto, pois o correto seria "palavra-chaves", com flexão apenas do último elemento.
+- E) está correto e é o único admitido, porque "chave", no composto, pertence a classe invariável.
+- Gabarito: B
+- Comentário: Quando o segundo substantivo especifica o primeiro (relação de tipo, semelhança ou finalidade), podem flexionar os dois elementos ou só o primeiro, como em banhos-maria ou banhos-marias; daí palavras-chave ou palavras-chaves. A flexão de ambos não é obrigatória (A), e a forma do enunciado não é a única (C e E); C confunde o caso com a estrutura substantivo + preposição + substantivo, ausente em palavra-chave, e E atribui a um substantivo classe invariável. A flexão só do segundo elemento (D) não é admitida.
+
+## M012 · difícil · FGV · Substantivos compostos
+No plural dos substantivos compostos, vale, em regra, o princípio "quem varia, varia; quem não varia, não varia", ao lado de exceções e de casos particulares.
+
+Assinale a frase em que todos os substantivos compostos estão flexionados de acordo com a norma-padrão.
+
+- A) Os turistas fotografaram os pôr do sol e os vira-latas da praia.
+- B) Os amor-perfeitos do canteiro resistiram aos fins de semana de calor.
+- C) Os louva-a-deus pousaram sobre os guarda-chuvas abertos na varanda.
+- D) Os mal-estar da viagem passaram, e as obras-primas do museu encantaram a todos.
+- E) Os abaixos-assinados foram enviados junto com os cartões-postais.
+- Gabarito: C
+- Comentário: Louva-a-deus não varia, e em guarda-chuva "guarda" é verbo, de modo que só o segundo termo flexiona (guarda-chuvas). Nas demais há um erro em cada frase: pôr do sol faz pores do sol, porque em substantivo + preposição + substantivo só o primeiro varia (A); amor-perfeito, de substantivo + adjetivo, faz amores-perfeitos (B); mal-estar faz mal-estares, pois "estar" é forma substantivada (D); e o advérbio "abaixo" não varia: abaixo-assinados (E). Vira-latas, fins de semana, obras-primas e cartões-postais estão corretos.
+
+## M013 · médio · FGV · Substantivos compostos
+Na formação do plural dos substantivos compostos, flexiona-se o elemento de classe variável e mantém-se sem flexão o elemento de classe invariável ou de natureza verbal, ressalvadas as exceções.
+
+Assinale a alternativa em que a forma de plural e a justificativa apresentada estão ambas corretas.
+
+- A) "sempre-vivas": só o segundo elemento varia, porque "sempre" é adjetivo e, anteposto, fica invariável.
+- B) "cachorro-quentes": só o segundo elemento varia, porque o primeiro é substantivo e o segundo é adjetivo.
+- C) "bates-bocas": ambos os elementos variam, porque "bate" e "boca" são substantivos.
+- D) "segundas-feira": só o primeiro elemento varia, porque o segundo especifica o primeiro por relação de tipo.
+- E) "porta-vozes": só o segundo elemento varia, porque "porta" é forma verbal.
+- Gabarito: E
+- Comentário: Porta-voz une forma verbal e substantivo; o verbo não varia, e só o substantivo recebe o plural: porta-vozes. Em A, a forma está certa, mas "sempre" é advérbio, e não adjetivo; cachorro-quente, de substantivo + adjetivo, flexiona os dois elementos: cachorros-quentes (B); em bate-boca, "bate" é verbo e não varia: bate-bocas (C); segunda-feira, de numeral + substantivo, faz segundas-feiras, e não é caso de substantivo que especifica o primeiro (D).

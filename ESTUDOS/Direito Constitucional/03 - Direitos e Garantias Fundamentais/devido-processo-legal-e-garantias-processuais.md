@@ -79,6 +79,7 @@
 > O civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei.
 
 - **Eficácia contida:** a **Lei 12.037/2009** dispõe sobre os casos de identificação criminal do civilmente identificado.
+- Documentos rasurados, insuficientes, conflitantes, registro de uso de outros nomes ou determinação judicial, por exemplo
 
 | Identificação | Conteúdo |
 |---|---|

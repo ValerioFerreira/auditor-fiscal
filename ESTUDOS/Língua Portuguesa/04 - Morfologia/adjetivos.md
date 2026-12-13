@@ -2,7 +2,7 @@
 
 ## Conceito
 
-- Classe **variável** que se refere ao **substantivo** ou a termo de valor substantivo (como pronomes), atribuindo-lhe **qualificação, condição ou estado**, e concorda com ele em **gênero e número**.
+- Classe **variável** que se refere ao **substantivo** ou a termo de valor substantivo (como pronomes), atribuindo-lhe **característica,** **qualificação, condição ou estado**, e concorda com ele em **gênero e número**.
 
 | Movimento | Exemplo |
 |---|---|

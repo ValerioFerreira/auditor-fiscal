@@ -2,6 +2,12 @@
 
 ## 🔴 Confirmar com você (intenção do resumo original)
 
+- **Direito Constitucional — Tema 350 (sua edição pelo site, depois da v032):** em `consumidor-informacao-peticao-e-acesso-a-justica.md`, a linha "Benefício previdenciário" agora diz que o requerimento prévio ao INSS é exigido "nos casos em que" há entendimento administrativo notoriamente contrário e na revisão, restabelecimento ou manutenção de benefício. No RE 631.240 (Tema 350), essas são as hipóteses em que o requerimento é **dispensado**; o excesso de prazo é o que caracteriza a lesão depois do requerimento. Falta também abrir o parêntese antes de "STF, Tema 350". Como a edição é sua, não mexi: confirme se quer a correção. As questões novas dessa seção deixaram essa linha de fora. Na correção, vale incluir a ressalva do próprio Tema 350: na revisão, restabelecimento ou manutenção, o requerimento volta a ser exigido quando o pedido depende de fato ainda não levado ao INSS.
+
+- **Direito Constitucional — desistência do mandado de segurança (sua edição pelo site):** em `mandado-de-seguranca.md`, todas as exceções (trânsito em julgado, decisão de mérito em repercussão geral ou repetitivo, fraude ao juízo natural, MS coletivo) estão atribuídas ao STF, Tema 530, cuja tese só fixa a regra (desistir a qualquer tempo antes do fim do processo, sem anuência, mesmo após sentença favorável). A regra dos 30 dias é da Lei 12.016/2009, art. 22, §1º, e é o prazo para desistir e aproveitar a decisão coletiva, não uma proibição. Qual é a fonte das demais exceções? As questões Q021 a Q023 do tema seguem o texto como está e serão revistas se ele mudar.
+
+- **Direito Constitucional — "extender" (sua edição pelo site):** em `mandado-de-injuncao.md`, "pode extender-se a casos análogos" (a grafia é "estender"). Corrijo?
+
 - **Direito Administrativo — resumo de 29/09/2026:** o arquivo "29_09_26 - Resumos - Auditor Fiscal.docx" tem o título "Direito Administrativo" no fim, mas nenhum conteúdo abaixo dele. Faltou colar essa parte? Se sim, mande-a para eu incorporar.
 
 - **Direito Tributário — resumo de 04/10/2026:** o arquivo "04_10_26 - Resumos - Auditor Fiscal.docx" tem o título "Direito Tributário" no começo, mas nenhum conteúdo abaixo dele. Faltou colar essa parte? Se sim, mande-a para eu incorporar.

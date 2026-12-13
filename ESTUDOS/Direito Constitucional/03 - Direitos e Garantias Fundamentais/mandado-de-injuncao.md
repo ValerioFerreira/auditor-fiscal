@@ -10,6 +10,7 @@
 - **Não é gratuito**, **exige advogado** e **não cabe liminar**.
 - **Não** serve para impor **sanção pecuniária** pela continuidade da omissão.
 - É **inviável** usá-lo como substituto (sucedâneo) do mandado de segurança.
+- Lei posterior, que venha a regulamentar, terá efeitos ex-nunc para beneficiados de decisão transitada em julgado anterior, salvo se lhes for mais favorável
 
 ## Pressupostos
 
@@ -54,7 +55,7 @@
 | ↳↳ **Direta** | O Judiciário concretiza o direito **imediatamente** |
 | ↳↳ **Intermediária** | Fixa **prazo** para o órgão omisso editar a norma e só concretiza se a omissão persistir |
 
-- **Lei 13.300/2016 (arts. 8º e 9º):** como regra, **concretista individual intermediária** (prazo ao impetrado; efeitos limitados às partes até a norma). O prazo é **dispensado** se o impetrado já o descumpriu em injunção anterior, e a decisão **pode** ter eficácia ***ultra partes* ou *erga omnes*** quando isso for inerente ou indispensável ao exercício do direito.
+- **Lei 13.300/2016 (arts. 8º e 9º):** como regra, **concretista individual intermediária** (prazo ao impetrado; efeitos limitados às partes até a norma). O prazo é **dispensado** se o impetrado já o descumpriu em injunção anterior, e a decisão **pode** ter eficácia ***ultra partes ou erga omnes*** quando isso for inerente ou indispensável ao exercício do direito ou, após trânsito em julgado, pode extender-se a casos análogos por decisão monocrática do relator
 
 ## Competência (depende de quem se omitiu)
 

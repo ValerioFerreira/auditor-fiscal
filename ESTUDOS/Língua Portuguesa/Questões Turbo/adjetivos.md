@@ -1,6 +1,6 @@
 # Questões turbo — Adjetivos
 <!-- cobertura
-Conceito = d1300c9bcb
+Conceito = 1a94e32d45
 Classificações = 19099b14ac
 Plural dos adjetivos compostos = 905bf92897
 Valor semântico = 4fa8a89242
@@ -60,3 +60,33 @@ Em "Aquele meu antigo caderno sumiu", os termos "Aquele", "meu" e "antigo" exerc
 Em "Helena é a mais dedicada da turma", o adjetivo está no grau superlativo absoluto analítico, pois a intensidade é expressa pelo advérbio "mais".
 - Gabarito: ERRADO
 - Comentário: Há superlativo relativo, porque a qualidade é graduada em relação a outros seres ("da turma"). O absoluto analítico não compara: "Helena é muito dedicada".
+
+## Q011 · médio · Conceito
+Em "Ela parecia tranquila", o adjetivo "tranquila" refere-se a um pronome, e não a um substantivo, o que é compatível com a classe, já que o adjetivo também se liga a termos de valor substantivo e com eles concorda.
+- Gabarito: CERTO
+- Comentário: O adjetivo se refere ao substantivo ou a termo de valor substantivo, como os pronomes, e concorda com ele em gênero e número (ela → tranquila).
+
+## Q012 · médio · Conceito
+O adjetivo limita-se a atribuir qualidades ao substantivo, razão pela qual palavras que indicam estado ou condição, como "doente" em "o servidor doente", não pertencem a essa classe.
+- Gabarito: ERRADO
+- Comentário: O adjetivo atribui ao substantivo característica, qualificação, condição ou estado; "doente" é adjetivo.
+
+## Q013 · fácil · Conceito
+O adjetivo pertence às classes variáveis, mas concorda com o substantivo a que se refere apenas em número, uma vez que a flexão de gênero é própria do substantivo.
+- Gabarito: ERRADO
+- Comentário: O adjetivo concorda com o substantivo em gênero e em número: "auditor atento", "auditoras atentas".
+
+## Q014 · fácil · Conceito
+Na oração "O verde da mata impressionou os visitantes", a palavra "verde", normalmente empregada como adjetivo, assume valor de substantivo, passando a núcleo do termo determinado pelo artigo.
+- Gabarito: CERTO
+- Comentário: O adjetivo pode ser substantivado, como em "o céu azul" → "o azul do céu".
+
+## Q015 · médio · Conceito
+Na reescrita de "vinho chileno" como "vinho do Chile", o adjetivo dá lugar a uma locução adjetiva, e a caracterização atribuída ao substantivo "vinho" se mantém.
+- Gabarito: CERTO
+- Comentário: O adjetivo pode desdobrar-se em locução adjetiva (preposição + substantivo) de sentido equivalente: cidadão inglês → cidadão da Inglaterra.
+
+## Q016 · difícil · Conceito
+Na reescrita de "turista francês" como "turista que nasceu na França", o adjetivo dá lugar a uma oração de valor substantivo, porquanto a nova estrutura passa a conter verbo.
+- Gabarito: ERRADO
+- Comentário: A oração continua a caracterizar o substantivo "turista": é oração adjetiva, um dos desdobramentos possíveis do adjetivo (cidadão inglês → cidadão que é nativo da Inglaterra). Ter verbo não a torna substantiva.

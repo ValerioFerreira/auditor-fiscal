@@ -3,7 +3,7 @@
 Inciso XXXII: defesa do consumidor = 399214c47f
 Inciso XXXIII: direito à informação dos órgãos públicos = febb939c79
 Inciso XXXIV: petição e certidões = de0606eb5c
-Inciso XXXV: inafastabilidade da jurisdição = 5c17491183
+Inciso XXXV: inafastabilidade da jurisdição = ef3cc31965
 Pegadinhas = 8a9586dc2a
 Base legal / referência = 2cfeafac19
 -->
@@ -87,3 +87,28 @@ Viola a garantia de acesso à justiça a fixação de taxa judiciária calculada
 O interessado que pretende reclamar ao STF contra a inobservância de súmula vinculante por ato da Administração Pública pode fazê-lo diretamente, sem necessidade de esgotar as vias administrativas.
 - Gabarito: ERRADO
 - Comentário: Contra ato administrativo, a reclamação por descumprimento de SV só é admitida após o esgotamento das vias administrativas (Lei 11.417/2006, art. 7º, §1º).
+
+## Q017 · médio · Inciso XXXV: inafastabilidade da jurisdição
+Por força do princípio da universalidade da jurisdição, somente as decisões do Poder Judiciário têm aptidão para formar coisa julgada material, razão pela qual a decisão definitiva proferida em processo administrativo pode ser levada à apreciação judicial.
+- Gabarito: CERTO
+- Comentário: Inafastabilidade e universalidade da jurisdição são o mesmo princípio (CF, art. 5º, XXXV): só a decisão judicial faz coisa julgada material, e qualquer litígio decidido na esfera administrativa pode ser submetido ao Judiciário.
+
+## Q018 · fácil · Inciso XXXV: inafastabilidade da jurisdição
+A inafastabilidade da jurisdição assegura a todos o acesso gratuito aos tribunais, independentemente da condição econômica do jurisdicionado.
+- Gabarito: ERRADO
+- Comentário: O inciso XXXV garante o acesso ao Judiciário, mas não assegura gratuidade universal. O que viola a Constituição é o excesso, como a taxa judiciária calculada sem limite sobre o valor da causa.
+
+## Q019 · fácil · Inciso XXXV: inafastabilidade da jurisdição
+A garantia constitucional de acesso ao Poder Judiciário não exime aquele que a invoca de observar os pressupostos e as formas estabelecidos pelas normas processuais.
+- Gabarito: CERTO
+- Comentário: A inafastabilidade é garantia de acesso, mas o seu exercício se faz nos termos das normas processuais, que não a violam ao fixar requisitos para a ação.
+
+## Q020 · médio · Jurisdição condicionada (instância administrativa de curso forçado)
+Servidor público punido com suspensão ajuizou ação anulatória da penalidade sem antes interpor recurso administrativo. Nessa situação, o processo deve ser extinto, porque o prévio exaurimento da via administrativa é, como regra, condição para o acesso ao Judiciário.
+- Gabarito: ERRADO
+- Comentário: A regra é a inexistência de instância administrativa de curso forçado: não se exige prévio processo administrativo para ir a juízo. As exceções são pontuais (*habeas data*, justiça desportiva, reclamação contra ato administrativo que contraria SV e benefício previdenciário).
+
+## Q021 · médio · Jurisdição condicionada (instância administrativa de curso forçado)
+É compatível com a inafastabilidade da jurisdição a exigência de que o impetrante de *habeas data* demonstre a recusa ou a omissão prévia da entidade em fornecer as informações pretendidas.
+- Gabarito: CERTO
+- Comentário: O *habeas data* é hipótese de jurisdição condicionada: sem negativa ou omissão prévia não há interesse para a impetração (Súmula 2 do STJ).

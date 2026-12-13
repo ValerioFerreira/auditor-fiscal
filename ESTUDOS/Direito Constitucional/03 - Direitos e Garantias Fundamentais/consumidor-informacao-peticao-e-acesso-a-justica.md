@@ -56,7 +56,7 @@
 | ***Habeas data*** | Deve haver **negativa ou omissão prévia** (Súmula 2 do STJ) |
 | **Controvérsias desportivas** | Só **após esgotadas as instâncias da justiça desportiva**, reguladas em lei (CF, art. 217, §1º) |
 | **Reclamação contra o cumprimento de SV pela Administração** | Só após o **esgotamento das vias administrativas** (Lei 11.417/2006, art. 7º, §1º); depois segue ao STF |
-| **Benefício previdenciário** | Exige **prévio requerimento ao INSS**, sem necessidade de esgotar as vias administrativas (STF, Tema 350) |
+| **Benefício previdenciário** | Exige **prévio requerimento ao INSS**, sem necessidade de esgotar as vias administrativas, nos casos em que: 1. Há entendimento administrativo notoriamente contrário; 2. Revisão, restabelecimento ou manutenção de benefício já concedido; 3. Excesso de prazo para análise STF, Tema 350) |
 
 ### Duplo grau de jurisdição
 

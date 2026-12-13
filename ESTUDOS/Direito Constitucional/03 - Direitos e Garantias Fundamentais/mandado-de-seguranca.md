@@ -26,7 +26,7 @@
 | **Prazo** | **120 dias**, **decadencial**, contados do conhecimento do ato pelo interessado (constitucional: Súmula 632) |
 | **Liminar** | Cabível, por ser ação mandamental; o STF declarou inconstitucionais as vedações legais de liminar (ADI 4.296) |
 | **Sentença concessiva** | **Duplo grau de jurisdição obrigatório**, com **execução provisória** autorizada |
-| **Desistência** | A **qualquer tempo**, mesmo após decisão de mérito favorável e **sem anuência** da parte contrária (STF, Tema 530) |
+| **Desistência** | A **qualquer tempo**, mesmo após decisão de mérito favorável e **sem anuência** da parte contrária, exceto se: já ocorreu o trânsito em julgado, prolação de decisão de mérito em Repercussão Geral ou Recurso Repetitivo, fraude ao juízo natural ou para aproveitar os benefícios de outro MS coletivo em andamento, devendo desistir do seu atual em até 30 dias da ciência da impetração do MS coletivo (STF, Tema 530) |
 | **Custas e honorários** | **Não é gratuito** (há custas), mas **não há condenação em honorários advocatícios** (Súmula 512; Lei, art. 25) |
 
 ### Não cabe mandado de segurança

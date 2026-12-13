@@ -58,7 +58,7 @@
 | Se formado por... | Resultado | Exemplos |
 |---|---|---|
 | **Classes variáveis** | **Ambos variam** | substantivo + substantivo: couve-flor/couves-flores; numeral + substantivo: quarta-feira/quartas-feiras; adjetivo + substantivo: baixo-relevo/baixos-relevos |
-| **Classes invariáveis** | **Não variam** (a parte invariável) | verbo + substantivo: beija-flor/beija-flores; advérbio + adjetivo: alto-falante/alto-falantes; interjeição + substantivo: ave-maria/ave-marias |
+| **Classes invariáveis (e os verbos)** | **Não variam** (a parte invariável) | verbo + substantivo: beija-flor/beija-flores; advérbio + adjetivo: alto-falante/alto-falantes; interjeição + substantivo: ave-maria/ave-marias |
 
 **Exceções:**
 

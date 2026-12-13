@@ -1,6 +1,6 @@
 # Assuntos Estudados — Visão Geral
 
-> Versão da base: **v032** (08/12/2026) · ✅ consolidado · 🔶 consolidado com pendência (ver `pendencias.md`)
+> Versão da base: **v033** (12/12/2026) · ✅ consolidado · 🔶 consolidado com pendência (ver `pendencias.md`)
 
 ## Direito Tributário
 
@@ -78,7 +78,7 @@
 | 03 - Direitos e Garantias Fundamentais | `intimidade-domicilio-e-comunicacoes.md` | Art. 5º, X a XII: intimidade, sigilo bancário, domicílio, interceptação | 🔶 |
 | 03 - Direitos e Garantias Fundamentais | `profissao-locomocao-reuniao-e-associacao.md` | Art. 5º, XIII a XXI: profissão, informação, locomoção, reunião, associação, representação | ✅ |
 | 03 - Direitos e Garantias Fundamentais | `direito-de-propriedade.md` | Art. 5º, XXII a XXXI: desapropriação, requisição, pequena propriedade, propriedade intelectual, herança | ✅ |
-| 03 - Direitos e Garantias Fundamentais | `consumidor-informacao-peticao-e-acesso-a-justica.md` | Art. 5º, XXXII a XXXV: consumidor, informação, petição e certidões, inafastabilidade da jurisdição | ✅ |
+| 03 - Direitos e Garantias Fundamentais | `consumidor-informacao-peticao-e-acesso-a-justica.md` | Art. 5º, XXXII a XXXV: consumidor, informação, petição e certidões, inafastabilidade da jurisdição | 🔶 |
 | 03 - Direitos e Garantias Fundamentais | `seguranca-juridica-juiz-natural-e-juri.md` | Art. 5º, XXXVI a XXXVIII e LIII: direito adquirido, juiz natural, tribunal do júri | ✅ |
 | 03 - Direitos e Garantias Fundamentais | `garantias-penais-e-penas.md` | Art. 5º, XXXIX a L: legalidade e retroatividade penal, racismo, crimes sem graça, penas, presos | ✅ |
 | 03 - Direitos e Garantias Fundamentais | `extradicao-asilo-e-refugio.md` | Art. 5º, LI e LII: extradição, vedações, asilo e refúgio, etapas | 🔶 |

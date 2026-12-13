@@ -4,7 +4,7 @@ Inciso LIV: devido processo legal = 5db86fbd6f
 Inciso LV: contraditório e ampla defesa = e43c7b186d
 Inciso LVI: provas ilícitas = 9f60c75794
 Inciso LVII: presunção de inocência = 99b5a77329
-Inciso LVIII: identificação criminal = 1a6e9e578a
+Inciso LVIII: identificação criminal = 954932a030
 Pegadinhas = 603227e599
 Base legal / referência = 60fc2dc716
 -->
@@ -93,3 +93,27 @@ Acerca da identificação criminal prevista no art. 5º, LVIII, da Constituiçã
 - E) A norma tem eficácia contida: a regra é a vedação, salvo nas hipóteses previstas em lei, como a Lei 12.037/2009.
 - Gabarito: E
 - Comentário: O civilmente identificado não será submetido à identificação criminal, salvo nas hipóteses legais (Lei 12.037/2009), o que caracteriza eficácia contida. A) usa o absoluto "nunca". B) inverte os conceitos: a civil é feita por documentos, e a criminal compreende impressão digital e fotografia. C) erra a eficácia. D) omite a impressão digital.
+
+## M008 · fácil · FGV · Inciso LVIII: identificação criminal
+Pedro, indiciado em inquérito policial, apresentou à autoridade policial carteira de identidade com rasuras visíveis no campo destinado à filiação. O delegado determinou que ele fosse submetido à identificação criminal. O advogado de Pedro sustentou que a medida violaria o art. 5º, LVIII, da Constituição Federal, pois o cliente é civilmente identificado.
+
+Considerando a Constituição e a lei que regulamenta o dispositivo, assinale a afirmativa correta.
+
+- A) A medida é inválida, pois a ressalva constitucional alcança apenas quem não apresenta documento algum de identificação civil.
+- B) A medida é inválida, pois a identificação criminal do civilmente identificado depende, em qualquer caso, de determinação judicial.
+- C) A medida é válida, pois o documento rasurado é hipótese legal de identificação criminal, que compreende a impressão digital e a fotografia.
+- D) A medida é válida, mas deve limitar-se à fotografia, pois a coleta de impressão digital exige sempre autorização judicial.
+- E) A medida é válida, pois a norma constitucional tem eficácia limitada e, enquanto não editada a lei, a autoridade policial decide livremente.
+- Gabarito: C
+- Comentário: A Lei 12.037/2009, que regulamenta a norma de eficácia contida do art. 5º, LVIII, admite a identificação criminal do civilmente identificado em hipóteses como documento rasurado, insuficiente ou conflitante, registro de uso de outros nomes ou determinação judicial; a identificação criminal compreende impressão digital e fotografia. A) restringe as hipóteses legais à falta de documento, e B) transforma uma delas (a determinação judicial) em requisito de todas. D) exclui a impressão digital, e E) erra a eficácia, que é contida, e ignora a lei já editada.
+
+## M009 · médio · CEBRASPE · Inciso LVIII: identificação criminal
+De acordo com a Lei 12.037/2009, que regulamenta o art. 5º, LVIII, da Constituição Federal, o civilmente identificado poderá ser submetido à identificação criminal quando
+
+- A) for preso em flagrante, ainda que apresente documento de identidade idôneo e sem rasuras.
+- B) constar de registros policiais o uso de outros nomes.
+- C) se recusar a prestar declarações à autoridade policial durante o inquérito.
+- D) a autoridade policial entender a medida conveniente, independentemente de motivação.
+- E) for indiciado por crime punido com reclusão, qualquer que seja o documento apresentado.
+- Gabarito: B
+- Comentário: Entre as hipóteses da Lei 12.037/2009 estão os documentos rasurados, insuficientes ou conflitantes, o registro de uso de outros nomes e a determinação judicial. Como a regra constitucional é a vedação, a prisão em flagrante (A), o silêncio do investigado (C), a mera conveniência da autoridade policial (D) e a pena cominada ao crime (E) não autorizam, por si sós, a identificação criminal de quem é civilmente identificado.

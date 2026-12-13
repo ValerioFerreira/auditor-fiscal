@@ -48,7 +48,8 @@ Também com --servir, o administrador (botão "Entrar", no alto à direita) edit
 partes do resumo sintético direto no site. O servidor confere o login, converte o texto editado
 de volta em Markdown (só os blocos alterados; os outros ficam exatamente como estavam no
 arquivo), guarda a versão anterior em edicoes-anteriores/ e gera o site de novo. Ver a seção
-"Edição pelo site".
+"Edição pelo site". Na página Escrever, a verificação ortográfica é feita pelo servidor, com
+sistema/ortografia.py e o dicionário de sistema/dicionario/.
 """
 from __future__ import annotations
 
@@ -115,6 +116,8 @@ EDICOES_ANTERIORES = RAIZ / "edicoes-anteriores"  # cópia de cada arquivo antes
 ENTRADA = RAIZ / "ENTRADA"
 ROTA_RASCUNHOS, ROTA_RASCUNHO = "/__estudos/rascunhos", "/__estudos/rascunho"
 ROTA_RASCUNHO_NOVO, ROTA_RASCUNHO_DESCARTAR = "/__estudos/rascunho-novo", "/__estudos/rascunho-descartar"
+# Verificação ortográfica do Escrever (sistema/ortografia.py, dicionário em sistema/dicionario/)
+ROTA_ORTOGRAFIA, ROTA_ORTOGRAFIA_ADICIONAR = "/__estudos/ortografia", "/__estudos/ortografia-adicionar"
 TITULO_MAPA = "mapa mental"
 # Tamanho de uma página do resumo geral, em caracteres de texto (cerca de uma folha A4).
 CARACTERES_POR_PAGINA = 3000
@@ -3904,9 +3907,12 @@ class Manipulador(http.server.SimpleHTTPRequestHandler):
 
     def do_POST(self) -> None:
         rota = urlsplit(self.path).path
-        if rota in (ROTA_RASCUNHO, ROTA_RASCUNHO_NOVO, ROTA_RASCUNHO_DESCARTAR):
+        if rota in (ROTA_RASCUNHO, ROTA_RASCUNHO_NOVO, ROTA_RASCUNHO_DESCARTAR,
+                    ROTA_ORTOGRAFIA, ROTA_ORTOGRAFIA_ADICIONAR):
             if not self.administrador():
                 self.responder(401, {"ok": False, "erro": "a sessão expirou; entre de novo"})
+            elif rota in (ROTA_ORTOGRAFIA, ROTA_ORTOGRAFIA_ADICIONAR):
+                self.ortografia(rota)
             else:
                 self.rascunho(rota)
             return
@@ -3962,6 +3968,36 @@ class Manipulador(http.server.SimpleHTTPRequestHandler):
             nomes = salvar_rascunho(caminho, corpo, (titulo or "").strip() or None)
             self.responder(200, {"ok": True, "versao": versao_de(caminho.read_bytes()),
                                  "imagens": nomes})
+
+    def ortografia(self, rota: str) -> None:
+        """Escrever: {palavras: [...]} -> as erradas; {sugerir: "palavra"} -> as sugestões;
+        em ROTA_ORTOGRAFIA_ADICIONAR, {palavra} vai para o dicionário pessoal."""
+        pedido = self.ler_pedido()
+        if pedido is None:
+            return
+        import ortografia  # só o servidor usa (sistema/ortografia.py)
+        if not ortografia.disponivel():
+            self.responder(503, {"ok": False, "erro": "dicionário não encontrado em sistema/dicionario"})
+            return
+        verificador = ortografia.verificador()
+        if rota == ROTA_ORTOGRAFIA_ADICIONAR:
+            palavra = pedido.get("palavra")
+            if not (isinstance(palavra, str) and verificador.adicionar(palavra)):
+                self.responder(400, {"ok": False, "erro": "palavra inválida"})
+                return
+            print(f"Ortografia: \"{palavra.strip()}\" entrou no dicionário pessoal", flush=True)
+            self.responder(200, {"ok": True})
+            return
+        if isinstance(pedido.get("sugerir"), str):
+            self.responder(200, {"ok": True, "sugestoes": verificador.sugerir(pedido["sugerir"])})
+            return
+        palavras = pedido.get("palavras")
+        if not (isinstance(palavras, list) and len(palavras) <= 20000
+                and all(isinstance(x, str) for x in palavras)):
+            self.responder(400, {"ok": False, "erro": "pedido inválido"})
+            return
+        self.responder(200, {"ok": True, "erradas": [x for x in dict.fromkeys(palavras)
+                                                     if not verificador.certa(x)]})
 
     def receber_relato(self) -> None:
         pedido = self.ler_pedido()
@@ -4121,6 +4157,8 @@ def servir(porta: int, abrir: bool = False) -> int:
         return 1
     porta = servidor.server_address[1]
     print(f"\nSite no ar em http://localhost:{porta}/ (Ctrl+C ou feche a janela para parar)", flush=True)
+    import ortografia  # o dicionário do Escrever carrega em segundo plano (cerca de 2 s)
+    threading.Thread(target=ortografia.aquecer, daemon=True).start()
     if abrir:
         import webbrowser
         webbrowser.open(f"http://localhost:{porta}/")

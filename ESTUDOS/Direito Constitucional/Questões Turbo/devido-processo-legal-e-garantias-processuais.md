@@ -4,7 +4,7 @@ Inciso LIV: devido processo legal = 5db86fbd6f
 Inciso LV: contraditório e ampla defesa = e43c7b186d
 Inciso LVI: provas ilícitas = 9f60c75794
 Inciso LVII: presunção de inocência = 99b5a77329
-Inciso LVIII: identificação criminal = 1a6e9e578a
+Inciso LVIII: identificação criminal = 954932a030
 Pegadinhas = 603227e599
 Base legal / referência = 60fc2dc716
 -->
@@ -88,3 +88,23 @@ Viola a presunção de inocência a exclusão de candidato de concurso público 
 A vedação de identificação criminal do civilmente identificado é norma de eficácia plena, que não admite ressalvas legislativas.
 - Gabarito: ERRADO
 - Comentário: A norma é de eficácia contida: a vedação cede nas hipóteses previstas em lei (Lei 12.037/2009).
+
+## Q017 · médio · Inciso LVIII: identificação criminal
+Durante a lavratura do auto de prisão em flagrante, o conduzido apresentou carteira de identidade com sinais de rasura. Nessa situação, por se tratar de pessoa civilmente identificada, a identificação criminal somente poderá ser realizada mediante prévia autorização judicial.
+- Gabarito: ERRADO
+- Comentário: Documento rasurado é, por si só, hipótese legal de identificação criminal do civilmente identificado (Lei 12.037/2009). A determinação judicial é apenas uma das hipóteses, e não condição para as demais.
+
+## Q018 · médio · Inciso LVIII: identificação criminal
+Ainda que o indiciado apresente documento civil íntegro e autêntico, a existência de registros que apontem o uso de outros nomes autoriza que ele seja submetido à identificação criminal.
+- Gabarito: CERTO
+- Comentário: O registro de uso de outros nomes está entre as hipóteses previstas na Lei 12.037/2009, que restringe a vedação do art. 5º, LVIII, da CF.
+
+## Q019 · fácil · Inciso LVIII: identificação criminal
+Diversamente da identificação civil, feita por meio de documentos, a identificação criminal compreende a coleta das impressões digitais e a fotografia do identificado.
+- Gabarito: CERTO
+- Comentário: Identificação civil = documentos de identificação; identificação criminal = impressão digital e fotografia.
+
+## Q020 · difícil · Inciso LVIII: identificação criminal
+Por veicular norma constitucional de eficácia limitada, a garantia de que o civilmente identificado não será submetido a identificação criminal só passou a produzir efeitos com a edição da Lei 12.037/2009, que a integrou.
+- Gabarito: ERRADO
+- Comentário: A norma é de eficácia contida: a garantia vale desde logo, e a Lei 12.037/2009 não a completa, mas a restringe, ao prever os casos em que o civilmente identificado pode ser identificado criminalmente.

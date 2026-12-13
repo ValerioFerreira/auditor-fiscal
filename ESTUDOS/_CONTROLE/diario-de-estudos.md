@@ -1,6 +1,6 @@
 # Diário de Estudos
 
-> Versão atual da base: **v032** (08/12/2026)
+> Versão atual da base: **v033** (12/12/2026)
 
 ## 26/09/2026 — Carga inicial (v001)
 
@@ -403,3 +403,9 @@
 ### Língua Portuguesa
 - Temas novos: adjetivos; advérbios e palavras denotativas; artigo, numeral e interjeição; palavras com mais de uma classificação.
 - **Principais enriquecimentos:** adjetivo restritivo ao lado do explicativo; exceção surdos-mudos; adjunto adnominal quando o sentido é ativo.
+
+## 12/12/2026 — Verificação ortográfica no Escrever (v033)
+
+- **Sessão de sistema** (sem resumo próprio de estudo).
+- **Ortografia no Escrever:** como no Google Docs, a palavra com grafia errada ganha um sublinhado vermelho ondulado; com o cursor de volta nela abre o cartão de sugestões (Tab escolhe, Enter aplica, Esc fecha), com "Ignorar" e "Adicionar ao dicionário". Dicionário VERO do LibreOffice (`sistema/dicionario/`), mais os termos que aparecem nos temas da base e o dicionário pessoal.
+- **Edições feitas pelo site** depois da v032 (quatro temas de Constitucional e dois de Português) entraram no commit como estavam, com questões novas do texto alterado. Duas ficaram para você confirmar em `pendencias.md` (a linha do Tema 350, que parece inverter a regra, e a grafia "extender").

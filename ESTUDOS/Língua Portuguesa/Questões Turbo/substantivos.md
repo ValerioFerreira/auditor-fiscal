@@ -5,7 +5,7 @@ Conceito = cd4280e29a
 Classificações = af131bf5f5
 Flexão de gênero = 9e6b5054f6
 Formação = 13a5d7adde
-Flexão de número = c3620dabea
+Flexão de número = 574553ca27
 Grau = 9e3e111353
 Sintagma e papel sintático = c670b0ddc8
 Pegadinhas = 5581f62542
@@ -58,9 +58,9 @@ Em "Feito é melhor que perfeito", a passagem do particípio de "fazer" à condi
 - Comentário: Não há redução nem afixo: a palavra apenas muda de classe, o que é derivação imprópria. A regressiva dá origem a substantivos abstratos de ação a partir de verbos (cantar/canto).
 
 ## Q010 · fácil · Substantivos compostos
-O composto "beija-flor", formado por verbo e substantivo, tem como plural "beija-flores", visto que o elemento verbal, classe invariável, não se flexiona.
+O composto "beija-flor", formado por verbo e substantivo, tem como plural "beija-flores", visto que o elemento verbal não se flexiona.
 - Gabarito: CERTO
-- Comentário: Segundo a regra "quem varia, varia; quem não varia, não varia", o composto com classe invariável flexiona apenas a parte variável: beija-flores.
+- Comentário: Segundo a regra "quem varia, varia; quem não varia, não varia", o verbo fica fixo no composto e só a parte variável se flexiona: beija-flores.
 
 ## Q011 · médio · Substantivos compostos
 Em "guarda-chuva" apenas o segundo elemento vai ao plural, ao passo que em "guarda-florestal" ambos os elementos se flexionam, diferença que decorre de "guarda" ser verbo no primeiro caso e substantivo no segundo.
@@ -83,7 +83,7 @@ Quando o segundo substantivo do composto especifica o primeiro por relação de 
 - Comentário: Nesses casos ambos podem flexionar ou só o primeiro (licenças-maternidade/licenças-maternidades; banhos-maria/banhos-marias); a flexão de ambos não é obrigatória.
 
 ## Q015 · difícil · Substantivos compostos
-No composto "mal-estar", o segundo elemento conserva a natureza de verbo e, por ser classe invariável, permanece inalterado no plural.
+No composto "mal-estar", o segundo elemento conserva a natureza de verbo e, por isso, tal como ocorre com o verbo em "beija-flor", permanece inalterado no plural.
 - Gabarito: ERRADO
 - Comentário: "Estar" é aqui forma substantivada, por isso se flexiona: mal-estares.
 
@@ -101,3 +101,68 @@ Para o diminutivo plural de "paz", acrescenta-se o sufixo ao plural da primitiva
 Por ser nome de personagem bíblico, "Judas" é substantivo próprio em qualquer emprego, inclusive na oração "ele era um judas", em que a palavra conserva a classificação de designação de indivíduo específico.
 - Gabarito: ERRADO
 - Comentário: A classificação varia com o contexto: "Judas foi um apóstolo" (próprio); "ele era um judas" (comum).
+
+## Q019 · fácil · Substantivos simples
+Nos substantivos simples, o plural forma-se invariavelmente pelo acréscimo de "s" ao singular, como em "coisa/coisas" e "leão/leãos".
+- Gabarito: ERRADO
+- Comentário: O acréscimo de "s" é só a regra geral. Há plurais com outras terminações (leão/leões), nomes sem flexão, nomes usados só no plural e nomes com mais de um plural.
+
+## Q020 · fácil · Substantivos simples
+Em "O tórax do atleta foi examinado" e "Os tórax dos atletas foram examinados", o substantivo conserva a mesma forma, porque há nomes que não apresentam flexão de número, a exemplo também de "ônix".
+- Gabarito: CERTO
+- Comentário: "Tórax" e "ônix" não se flexionam no plural: a indicação de número fica a cargo do artigo e da concordância.
+
+## Q021 · médio · Substantivos simples
+Os substantivos "férias" e "fezes", assim como "tórax" e "ônix", não se flexionam em número, de modo que podem ser precedidos indiferentemente de artigo no singular ou no plural, como em "a férias" e "as férias".
+- Gabarito: ERRADO
+- Comentário: São situações diferentes: "tórax" e "ônix" têm a mesma forma nos dois números (o tórax/os tórax), ao passo que "férias" e "fezes" se empregam sempre no plural (as férias, e não "a férias").
+
+## Q022 · médio · Substantivos simples
+Ao revisar um ofício, um servidor trocou "os refrães do hino" por "os refrãos do hino", por entender que a primeira forma seria incorreta. A alteração era dispensável, pois o substantivo "refrão" admite as duas formas de plural.
+- Gabarito: CERTO
+- Comentário: Alguns substantivos têm mais de um plural: refrão/refrãos/refrães, vilão/vilões/vilães.
+
+## Q023 · médio · Substantivos compostos
+Embora o verbo integre as classes variáveis, ele permanece fixo quando compõe substantivos, comportando-se como as classes invariáveis, motivo pelo qual "quebra-cabeça" faz o plural "quebra-cabeças".
+- Gabarito: CERTO
+- Comentário: Na tabela dos compostos, os verbos vão ao lado das classes invariáveis: não variam no composto, e só o elemento variável se flexiona (beija-flores, guarda-chuvas).
+
+## Q024 · médio · Substantivos compostos
+Basta que um dos elementos do substantivo composto pertença a classe invariável para que o composto inteiro deixe de receber marca de plural.
+- Gabarito: ERRADO
+- Comentário: Pela regra "quem varia, varia; quem não varia, não varia", só a parte invariável fica fixa; a variável se flexiona, como em alto-falantes e ave-marias.
+
+## Q025 · médio · Substantivos compostos
+Em "quarta-feira", o primeiro elemento é numeral, que permanece invariável na formação do composto; por isso, a forma plural adequada é "quarta-feiras".
+- Gabarito: ERRADO
+- Comentário: O numeral é classe variável. No composto numeral + substantivo, ambos os elementos se flexionam: quartas-feiras.
+
+## Q026 · difícil · Substantivos compostos
+Apesar da semelhança estrutural entre "baixo-relevo" e "alto-falante", os plurais são, respectivamente, "baixos-relevos" e "alto-falantes", diferença explicada pelo fato de "baixo" ser adjetivo no primeiro composto e "alto" ser advérbio no segundo.
+- Gabarito: CERTO
+- Comentário: Adjetivo + substantivo reúne duas classes variáveis, e ambas se flexionam (baixos-relevos). Em advérbio + adjetivo, o advérbio fica fixo e só o adjetivo varia (alto-falantes).
+
+## Q027 · médio · Substantivos compostos
+No plural de "ave-maria", os dois elementos devem flexionar-se ("aves-marias"), uma vez que "ave", nome de animal, é substantivo e, como tal, varia.
+- Gabarito: ERRADO
+- Comentário: Em "ave-maria", "ave" é interjeição (saudação), classe invariável; só o substantivo varia: ave-marias.
+
+## Q028 · fácil · Substantivos compostos
+O substantivo "couve-flor", formado por dois substantivos, tem como plural "couves-flores".
+- Gabarito: CERTO
+- Comentário: Composto formado só por classes variáveis (substantivo + substantivo) flexiona ambos os elementos.
+
+## Q029 · difícil · Substantivos compostos
+Para "banho-maria", em que o segundo substantivo especifica o primeiro, admitem-se os plurais "banhos-maria" e "banhos-marias", mas não "banho-marias", já que, nesse tipo de composto, a flexão do primeiro elemento não se dispensa.
+- Gabarito: CERTO
+- Comentário: Quando o segundo substantivo especifica o primeiro por tipo, semelhança ou finalidade, ambos podem variar ou só o primeiro; a flexão apenas do segundo não está entre as opções.
+
+## Q030 · médio · Substantivos compostos
+Na frase "Vários louva-a-deus pousaram na janela", o composto está corretamente empregado sem marca de plural.
+- Gabarito: CERTO
+- Comentário: "Louva-a-deus" não varia: o número se percebe pelo determinante ("vários") e pela concordância verbal.
+
+## Q031 · difícil · Substantivos compostos
+O composto "arco-íris" mantém a mesma forma no plural ("os arco-íris"), à semelhança dos substantivos simples "tórax" e "ônix", que não apresentam flexão de número.
+- Gabarito: ERRADO
+- Comentário: O plural de "arco-íris" é "arcos-íris": o primeiro elemento se flexiona e "íris" permanece como está. Não há, portanto, invariabilidade do composto inteiro.

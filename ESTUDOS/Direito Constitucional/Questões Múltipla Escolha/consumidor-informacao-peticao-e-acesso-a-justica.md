@@ -3,7 +3,7 @@
 Inciso XXXII: defesa do consumidor = 399214c47f
 Inciso XXXIII: direito à informação dos órgãos públicos = febb939c79
 Inciso XXXIV: petição e certidões = de0606eb5c
-Inciso XXXV: inafastabilidade da jurisdição = 5c17491183
+Inciso XXXV: inafastabilidade da jurisdição = ef3cc31965
 Pegadinhas = 8a9586dc2a
 Base legal / referência = 2cfeafac19
 -->
@@ -84,3 +84,46 @@ Acerca do duplo grau de jurisdição, assinale a opção correta.
 - E) Decorre do art. 5º, XXXV, e sua supressão por lei é inconstitucional em qualquer hipótese.
 - Gabarito: B
 - Comentário: O duplo grau, previsto na Convenção Americana de Direitos Humanos (hierarquia supralegal), não é princípio absoluto nem garantia: há instância única, como o julgamento do Presidente da República pelo Senado no *impeachment* e o de políticos pelo STF nas infrações penais comuns. A), C) e E) o tratam como absoluto; D) erra a hierarquia do tratado.
+
+## M008 · médio · FGV · Inciso XXXV: inafastabilidade da jurisdição
+A Empresa Beta S.A. foi autuada pelo Estado Alfa e recorreu administrativamente. O órgão julgador de última instância administrativa manteve a autuação, e a decisão tornou-se definitiva nessa esfera. A empresa, então, ajuizou ação para anular o lançamento. Em contestação, o Estado alegou que a decisão administrativa definitiva teria formado coisa julgada material, o que impediria o reexame da controvérsia pelo Poder Judiciário.
+
+À luz do art. 5º, XXXV, da Constituição Federal, a alegação do Estado é
+
+- A) procedente, pois, esgotada a instância administrativa, a decisão definitiva nela proferida produz coisa julgada material, oponível ao próprio Judiciário.
+- B) procedente, pois a empresa, ao optar pela via administrativa, renunciou ao direito de submeter a mesma controvérsia ao Poder Judiciário.
+- C) parcialmente procedente, pois a decisão administrativa definitiva vincula o Judiciário quanto aos fatos apurados, embora não quanto à interpretação da lei.
+- D) improcedente, pois só as decisões do Judiciário fazem coisa julgada material, e qualquer litígio administrativo pode ser levado à apreciação judicial.
+- E) improcedente, pois a inafastabilidade da jurisdição assegura o acesso aos tribunais independentemente da observância das normas processuais.
+- Gabarito: D
+- Comentário: Pelo princípio da inafastabilidade (ou universalidade) da jurisdição, só as decisões do Judiciário fazem coisa julgada material, e qualquer litígio administrativo pode ser levado a ele (art. 5º, XXXV). A), B) e C) atribuem à decisão administrativa uma força vinculante, total ou parcial, que ela não tem perante o Judiciário. E) acerta o veredicto, mas com fundamento falso: o acesso ao Judiciário exige a observância das normas processuais.
+
+## M009 · fácil · CEBRASPE · Inciso XXXV: inafastabilidade da jurisdição
+A respeito do princípio da inafastabilidade da jurisdição, assinale a opção correta.
+
+- A) O princípio protege apenas a lesão já consumada a direito, cabendo à via administrativa a prevenção de ameaças.
+- B) A garantia assegura a todos a gratuidade no acesso aos tribunais, independentemente da condição econômica do litigante.
+- C) A lei pode excluir da apreciação do Judiciário as controvérsias exclusivamente patrimoniais, desde que preveja instância administrativa própria.
+- D) Por assegurar o acesso direto ao Judiciário, o princípio afasta a exigência de prazos e requisitos fixados pela legislação processual.
+- E) O direito de acesso ao Judiciário deve observar as normas processuais e não assegura gratuidade universal no acesso aos tribunais.
+- Gabarito: E
+- Comentário: O art. 5º, XXXV, é garantia de acesso ao Judiciário, mas seu exercício observa as normas processuais, e ele não assegura gratuidade universal no acesso aos tribunais. A) contraria o texto, que protege contra lesão ou ameaça a direito. B) cria uma gratuidade universal que a garantia não traz, e D) dispensa as normas processuais. C) contraria a vedação de que a lei exclua lesão ou ameaça a direito da apreciação judicial.
+
+## M010 · difícil · FGV · Jurisdição condicionada (instância administrativa de curso forçado)
+Em consultoria jurídica, foram analisadas três pretensões de acesso direto ao Poder Judiciário, sem prévia provocação de qualquer instância não jurisdicional:
+
+1ª. O Clube Alfa, punido pela justiça desportiva em primeira instância, pretende anular a punição em ação judicial ajuizada desde logo, sem recorrer às instâncias desportivas superiores reguladas em lei.
+
+2ª. Joana pretende impetrar *habeas data* para conhecer informações a seu respeito constantes de banco de dados de entidade governamental, sem antes tê-las requerido à entidade.
+
+3ª. A Empresa Gama pretende ajuizar ação para discutir a exigibilidade de crédito tributário, sem prévio processo administrativo e sem depositar o valor cobrado.
+
+Considerando a disciplina constitucional e a jurisprudência dos tribunais superiores, a pretensão de acesso direto ao Judiciário é viável
+
+- A) na 1ª situação, apenas.
+- B) na 2ª situação, apenas.
+- C) na 3ª situação, apenas.
+- D) na 1ª e na 3ª situações, apenas.
+- E) na 2ª e na 3ª situações, apenas.
+- Gabarito: C
+- Comentário: Na 3ª situação vale a regra de que não é necessário prévio processo administrativo para ingressar no Judiciário, e é inconstitucional exigir depósito prévio como requisito de admissibilidade da ação que discute a exigibilidade de crédito tributário (SV 28). Na 1ª, a CF, art. 217, § 1º, só admite a ação após esgotadas as instâncias da justiça desportiva, reguladas em lei. Na 2ª, o *habeas data* exige negativa ou omissão prévia (Súmula 2 do STJ).
