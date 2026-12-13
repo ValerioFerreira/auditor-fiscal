@@ -614,3 +614,48 @@ Sem alteração de conteúdo nos temas. Questões de múltipla escolha novas em 
 | IMPRECISA | "Fuzilado" como advérbio de modo | Anotado que o particípio concorda e costuma ser **predicativo** |
 | IMPRECISA | "Palavrões são interjeições por excelência" | São **usados** como interjeições |
 | INCOMPLETA | Plural dos adjetivos compostos | Acrescentadas as exceções surdos-mudos e azul-celeste |
+
+## v034 — 13/12/2026 (resumos do Escrever de 07 a 12/12/2026)
+
+### Direito Tributário
+
+| Classificação | Como estava no resumo | Como ficou na base |
+|---|---|---|
+| IMPRECISA | Obrigação: "relação jurídica entre dois indivíduos" | Entre duas **pessoas** (físicas ou jurídicas) |
+| IMPRECISA | Tetos de 75%, 100% e 150% "em casos de multas não isoladas desvinculadas de valor de crédito ou tributo (por exemplo uma multa de valor fixo)" | Os tetos valem para as multas calculadas sobre o tributo ou o crédito afetado; as **multas isoladas desvinculadas** (como a de valor fixo) **ficam fora** (art. 113-A) |
+| IMPRECISA | Fato gerador "deve ser sempre definido em lei ou MP (se impostos, LC para FG, BC e contribuintes)" | Reserva de lei (CTN, art. 97, III), com MP só fora das matérias de LC; nos impostos, a **LC de normas gerais** define FG, BC e contribuintes (CF, art. 146, III, "a") e cada ente institui por lei própria |
+| IMPRECISA | Perdimento: IPI, PIS e COFINS podem ser cobrados, "pois a ilicitude... não altera a incidência do FG, que é o fato de ser industrializado e o faturamento" | Mantida a conclusão do STJ (REsp 984.607), com o fundamento do acórdão (a pena de perdimento, em regra, não afeta o tributo devido sobre a operação importada) e a ressalva legal: o PIS/COFINS-Importação não incide sobre bens com perdimento (Lei 10.865/2004, art. 2º, III; REsp 1.485.609/SC) |
+| CONFIRMADA | Clonagem da linha não afeta o fato gerador do ICMS | STJ, REsp 1.189.924/MG |
+| INCOMPLETA | Presunção legal: saldo credor de caixa | Classificada como presunção **relativa** (DL 1.598/1977, art. 12, §2º) |
+| DIVERGÊNCIA | Ficção jurídica: fato gerador presumido (CF, art. 150, §7º) | Mantido, com a nota de que a CF o chama de "presumido" e parte da doutrina o trata como presunção |
+| IMPRECISA | Norma antielisão "busca a interpretação econômica do FG, a essência do negócio jurídico, não somente sua forma" | Busca a essência, não só a forma (substância sobre a forma nos atos dissimulados); a associação à interpretação econômica fica como leitura de parte da doutrina, limitada pela ADI 2446 (só fato gerador previsto em lei e ocorrido, sem analogia) |
+| DIVERGÊNCIA | Elusão: "simulação de negócio jurídico" | Mantido (definição de parte dos manuais), com a nota de que outros autores a descrevem como abuso de formas ou atos lícitos atípicos, reservando a simulação para a evasão |
+
+### Contabilidade Geral e Avançada
+
+| Classificação | Como estava no resumo | Como ficou na base |
+|---|---|---|
+| IMPRECISA | Construção de ativos próprios: "unindo os gastos com cada material envolvido em sua construção, bem como a depreciação dos itens no total" | Valor contábil integral como receita; materiais e serviços de terceiros em insumos; mão de obra própria, juros ativados e tributos na distribuição (CPC 09, itens 19 a 22) |
+| INCORRETA | Perda/recuperação de valores ativos "incluindo valores de ajustes por avaliação a valor de mercado de ativos" (regra do CPC 09 de 2008) | No **CPC 09 (R1)**, os ajustes a valor justo vão para **outras receitas**; aqui fica só o CPC 01 (a regra antiga foi anotada) |
+| IMPRECISA | Aluguéis "inclusive despesas com arrendamento operacional" | No R1, só os aluguéis **não reconhecidos como arrendamento** pelo CPC 06 (R2) |
+| IMPRECISA | JCP e dividendos "exceto os destinados a reserva de lucros" | Exceto os **JCP** transferidos para reserva de lucros |
+| INCOMPLETA | Outras receitas incluem valores fora da DRE (construção de ativos e juros incorporados) | Mantido, indicando a rubrica 1.3 e o tratamento dos juros capitalizados (item 22A) |
+| INCOMPLETA | "Riqueza gerada = Vendas − Insumos − Depreciação" | Identificada como valor adicionado **líquido produzido**; com o recebido em transferência, chega-se ao total a distribuir |
+| INCOMPLETA | Modelo nas imagens (CPC 09 de 2008) | Nota com os três nomes que mudaram no R1 (receita de contrato com cliente; perdas estimadas com CLD; outras transferências recebidas) |
+| INCOMPLETA | Substituição tributária: só as definições | Acrescentado o tratamento na DVA (CPC 09, itens 26 e 27) |
+| IMPRECISA | "A riqueza gerada deve ser detalhada, no mínimo, em: pessoal e encargos..." | O que se detalha no mínimo é a **distribuição** da riqueza (CPC 09, item 6) |
+| INCOMPLETA | Perda e recuperação de valores ativos: "somando, caso o valor líquido seja positivo" | Explicado: positivo quando as reversões superam as perdas, e aí soma ao valor adicionado |
+| INCOMPLETA | Substituição regressiva com crédito: impostos sobre as vendas "pelo valor total" | Acrescentado o motivo do CPC 09, item 27 (o tributo foi recolhido pelo próprio comerciante) |
+
+### Tecnologia da Informação
+
+| Classificação | Como estava no resumo | Como ficou na base |
+|---|---|---|
+| IMPRECISA | Papéis/roles: "conjunto de permissões e privilégios..., atribuindo papéis de gerenciamento dos dados..., entre eles DBA e AD" | Separados os dois sentidos: o **role** do SGBD (conjunto de privilégios) e as **funções** das pessoas (DBA, AD) |
+| IMPRECISA | AD: "nível conceitual e infraestrutura" | O AD atua no nível **conceitual** (estratégico e gerencial); a infraestrutura técnica é do DBA |
+| IMPRECISA | Modelo lógico "mostrando relacionamentos, atributos compostos, multivalorados e derivados, normalização" | Compostos, multivalorados e derivados são conceitos do modelo ER; o lógico trata o **mapeamento** deles (colunas simples, tabela própria, valor calculado), as chaves e a normalização |
+| DIVERGÊNCIA | Responsáveis do ACID (atomicidade: controle de transações; consistência: controle de integridade) | Mantido, com as atribuições de Elmasri e de Silberschatz |
+| INCOMPLETA | "Abordagem esparsa" | Anotado o nome usual: processamento tradicional de arquivos |
+| INCOMPLETA | Vantagem "redução de redundância" | Redundância **controlada**, não eliminada |
+| IMPRECISA | DBA: "garantir o ACID, tanto nos níveis físicos... quanto no lógico" | O DBA **zela** pelo ACID (configura e monitora isolamento, log, backup e recuperação); quem **garante** as propriedades são os subsistemas do SGBD |
+| INCOMPLETA | Atomicidade: "mantendo os dados precisos e em conformidade com as regras" | Mantido como efeito do "tudo ou nada", com a nota de que a obediência às regras de integridade é a consistência |

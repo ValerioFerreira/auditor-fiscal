@@ -47,6 +47,7 @@
 
 ## Relações com outros assuntos
 
+- Momento da ocorrência do fato gerador (art. 116) → `../07 - Obrigação Tributária/fato-gerador.md`
 - Irretroatividade (princípio constitucional) → `../04 - Limitações ao Poder de Tributar/irretroatividade-tributaria.md`
 - Anterioridade e noventena → `../04 - Limitações ao Poder de Tributar/anterioridade-e-noventena.md`
 - Vigência → `vigencia-da-legislacao-tributaria.md`

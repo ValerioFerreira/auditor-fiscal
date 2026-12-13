@@ -79,6 +79,7 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 
 ### 13 - Demonstração do Valor Adicionado (CPC 09).
 
+- Tema: `Contabilidade Geral e Avançada/06 - Demonstrações Contábeis/demonstracao-do-valor-adicionado.md`
 - Sintético: Contabilidade Geral e Avançada, parte 07
 
 ### 14 - Estoques. Tipos de inventários. Critérios e métodos de avaliação (PEPS, UEPS e custo médio). Avaliação de estoques.
@@ -343,6 +344,9 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 
 ### 05 - Obrigação Tributária.
 
+- Tema: `Direito Tributário/07 - Obrigação Tributária/obrigacao-tributaria.md`
+- Tema: `Direito Tributário/07 - Obrigação Tributária/fato-gerador.md`
+- Tema: `Direito Tributário/07 - Obrigação Tributária/elisao-evasao-e-elusao.md`
 - Sintético: Direito Tributário, parte 08
 - Sintético: Direito Tributário, parte 09
 - Sintético: Direito Tributário, parte 10
@@ -510,6 +514,12 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 
 ### 02 - Conceitos Básicos de Bancos de Dados.
 
+- Tema: `Tecnologia da Informação/01 - Conceitos Básicos de Bancos de Dados/conceitos-basicos-de-banco-de-dados.md`
+- Tema: `Tecnologia da Informação/01 - Conceitos Básicos de Bancos de Dados/transacoes-e-propriedades-acid.md`
+- Tema: `Tecnologia da Informação/01 - Conceitos Básicos de Bancos de Dados/papeis-e-usuarios-do-banco-de-dados.md`
+- Tema: `Tecnologia da Informação/01 - Conceitos Básicos de Bancos de Dados/arquitetura-ansi-sparc.md`
+- Tema: `Tecnologia da Informação/01 - Conceitos Básicos de Bancos de Dados/modelos-de-dados-e-projeto-de-banco-de-dados.md`
+- Tema: `Tecnologia da Informação/01 - Conceitos Básicos de Bancos de Dados/classificacao-dos-sgbd.md`
 - Sintético: Tecnologia da Informação, parte 01
 - Sintético: Tecnologia da Informação, parte 02
 

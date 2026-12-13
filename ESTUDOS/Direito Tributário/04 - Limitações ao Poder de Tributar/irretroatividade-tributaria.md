@@ -44,6 +44,7 @@
 - Anterioridade e noventena → `anterioridade-e-noventena.md`
 - Legalidade (reserva de lei) → `principio-da-legalidade-tributaria.md`
 - Segurança jurídica (certeza do direito) → `transparencia-seguranca-juridica-e-novos-principios.md`
+- Fato gerador: tipos, aspectos e momento da ocorrência → `../07 - Obrigação Tributária/fato-gerador.md`
 
 ## Mapa mental
 

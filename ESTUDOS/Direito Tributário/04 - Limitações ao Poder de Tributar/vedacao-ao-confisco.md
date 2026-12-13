@@ -44,6 +44,7 @@
 - Tributos vinculados: taxas → `../03 - Espécies Tributárias/taxas.md`; contribuição de melhoria → `../03 - Espécies Tributárias/contribuicao-de-melhoria.md`
 - Conceito de tributo (não é sanção de ato ilícito) → `../02 - Tributo/conceito-de-tributo.md`
 - Legalidade das penalidades → `principio-da-legalidade-tributaria.md`
+- Obrigação principal e acessória e o art. 113-A → `../07 - Obrigação Tributária/obrigacao-tributaria.md`
 - Razoabilidade e proporcionalidade → `../../Direito Administrativo/04 - Princípios da Administração Pública/principios-implicitos.md`
 
 ## Mapa mental

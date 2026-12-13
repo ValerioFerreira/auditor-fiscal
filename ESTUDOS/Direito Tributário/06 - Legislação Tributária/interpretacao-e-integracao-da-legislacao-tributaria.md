@@ -96,6 +96,7 @@ Evita ampliar as **exceções** às regras. Aplica-se à legislação que dispon
 - Aplicação no tempo (lei interpretativa) → `aplicacao-da-legislacao-tributaria.md`
 - Fontes e normas complementares → `fontes-da-legislacao-tributaria.md`
 - Legalidade (reserva de lei) → `../04 - Limitações ao Poder de Tributar/principio-da-legalidade-tributaria.md`
+- Elisão, evasão e norma geral antielisão → `../07 - Obrigação Tributária/elisao-evasao-e-elusao.md`
 
 ## Mapa mental
 

@@ -74,7 +74,9 @@
 
 - Espécies e natureza jurídica → `natureza-juridica-e-classificacao.md`
 - Medidas provisórias (processo legislativo) — Direito Constitucional (a estudar)
-- Princípio da legalidade tributária (Limitações ao poder de tributar) — a estudar
+- Princípio da legalidade tributária → `../04 - Limitações ao Poder de Tributar/principio-da-legalidade-tributaria.md`
+- Obrigação principal e acessória → `../07 - Obrigação Tributária/obrigacao-tributaria.md`
+- *Pecunia non olet* no fato gerador (jurisprudência) → `../07 - Obrigação Tributária/fato-gerador.md`
 
 ## Mapa mental
 

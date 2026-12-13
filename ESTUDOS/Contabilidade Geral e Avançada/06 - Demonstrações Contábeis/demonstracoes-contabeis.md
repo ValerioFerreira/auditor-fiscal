@@ -52,6 +52,8 @@
 - Demonstração do resultado do exercício → `demonstracao-do-resultado-do-exercicio.md`
 - DLPA → `demonstracao-dos-lucros-ou-prejuizos-acumulados.md`
 - DMPL → `demonstracao-das-mutacoes-do-patrimonio-liquido.md`
+- DFC → `demonstracao-dos-fluxos-de-caixa.md`
+- DVA → `demonstracao-do-valor-adicionado.md`
 - Reservas de lucros e dividendos → `../07 - Destinação do Resultado/reservas-de-lucros.md`; `../07 - Destinação do Resultado/dividendos.md`
 - Objetivos e usuários da Contabilidade → `../01 - Noções Introdutórias/nocoes-introdutorias.md`
 - Livros e escrituração (base das demonstrações) → `../05 - Escrituração/escrituracao-e-livros-contabeis.md`

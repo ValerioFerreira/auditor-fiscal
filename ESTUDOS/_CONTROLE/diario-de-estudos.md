@@ -1,6 +1,6 @@
 # Diário de Estudos
 
-> Versão atual da base: **v033** (12/12/2026)
+> Versão atual da base: **v034** (13/12/2026)
 
 ## 26/09/2026 — Carga inicial (v001)
 
@@ -409,3 +409,24 @@
 - **Sessão de sistema** (sem resumo próprio de estudo).
 - **Ortografia no Escrever:** como no Google Docs, a palavra com grafia errada ganha um sublinhado vermelho ondulado; com o cursor de volta nela abre o cartão de sugestões (Tab escolhe, Enter aplica, Esc fecha), com "Ignorar" e "Adicionar ao dicionário". Dicionário VERO do LibreOffice (`sistema/dicionario/`), mais os termos que aparecem nos temas da base e o dicionário pessoal.
 - **Edições feitas pelo site** depois da v032 (quatro temas de Constitucional e dois de Português) entraram no commit como estavam, com questões novas do texto alterado. Duas ficaram para você confirmar em `pendencias.md` (a linha do Tema 350, que parece inverter a regra, e a grafia "extender").
+
+## 13/12/2026 — Resumos do Escrever: Tributário, Contabilidade e TI (v034)
+
+- **Origem:** cinco resumos escritos na página Escrever (07, 09, 10 e 12/12/2026). O de Direito Administrativo de 12/12/2026 (terceiro setor) ficou em `ENTRADA/`, a seu pedido, por estar inacabado.
+
+### Direito Tributário (estudos de 07 e 09/12/2026)
+- Pasta nova `07 - Obrigação Tributária`, com três temas: obrigação tributária (conceito, elementos, principal e acessória, limites das penalidades do art. 113-A); fato gerador (hipótese de incidência, sinônimos, tipos, aspectos, arts. 114 a 118, *pecunia non olet*, presunções e ficções); elisão, evasão e elusão (norma geral antielisão e propósito negocial).
+- **Principais enriquecimentos:** STF, ADI 2446 (constitucionalidade do art. 116, parágrafo único, e seus limites); STJ, REsp 984.607 (perdimento afasta o II) e REsp 1.189.924 (ICMS na clonagem); Lei 10.865/2004, art. 2º, III; STF, Tema 1.124 (ITBI no registro) e Tema 201; Súmula 436 do STJ; sujeito passivo (arts. 121 e 122); simulação × dissimulação.
+
+### Contabilidade Geral e Avançada (estudo de 12/12/2026)
+- Tema novo: demonstração do valor adicionado, com as duas imagens do modelo.
+- **Principais enriquecimentos:** atualização pelo CPC 09 (R1), vigente desde 2024 (três nomes novos no modelo; ajustes a valor justo em outras receitas; aluguéis conforme o CPC 06 R2; remuneração de capitais próprios igual ao lucro líquido); quadro de cálculo do valor adicionado; tratamento na DVA da substituição tributária, da construção de ativos próprios e dos juros capitalizados.
+
+### Tecnologia da Informação (estudos de 07 e 10/12/2026)
+- Primeiros temas próprios da matéria, na pasta `01 - Conceitos Básicos de Bancos de Dados`: conceitos básicos; transações e ACID; papéis e usuários; arquitetura ANSI/SPARC; modelos de dados e projeto; classificação dos SGBD.
+- **Principais enriquecimentos:** grupos de comandos SQL; atores do ambiente de banco de dados; divergência entre autores sobre os responsáveis do ACID; níveis de isolamento; exemplos de independência lógica e física; submodelos NoSQL e BASE; OLTP × OLAP.
+- **Sistema:** pastas de questões, agentes e guias da banca (Certo ou Errado e múltipla escolha) para TI.
+
+### Questões
+- Certo ou Errado: 84 (Tributário), 71 (Contabilidade, DVA) e 106 (TI). Múltipla escolha: 48 (Tributário), 28 (Contabilidade) e 72 (TI).
+- Na revisão das questões, corrigidos nos temas: o detalhamento mínimo da DVA é o da **distribuição** da riqueza; o DBA **zela** pelo ACID (quem garante são os subsistemas do SGBD); o fundamento do REsp 984.607 e a ressalva do PIS/COFINS-Importação; a "interpretação econômica" no art. 116, parágrafo único, limitada pela ADI 2446; divergência sobre a elusão como simulação.

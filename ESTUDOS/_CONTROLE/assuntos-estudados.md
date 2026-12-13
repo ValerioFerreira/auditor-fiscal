@@ -1,6 +1,6 @@
 # Assuntos Estudados — Visão Geral
 
-> Versão da base: **v033** (12/12/2026) · ✅ consolidado · 🔶 consolidado com pendência (ver `pendencias.md`)
+> Versão da base: **v034** (13/12/2026) · ✅ consolidado · 🔶 consolidado com pendência (ver `pendencias.md`)
 
 ## Direito Tributário
 
@@ -31,6 +31,9 @@
 | 06 - Legislação Tributária | `vigencia-da-legislacao-tributaria.md` | Vigência temporal; LINDB; vigência x eficácia; ultratividade; arts. 103 e 104; vigência espacial | ✅ |
 | 06 - Legislação Tributária | `aplicacao-da-legislacao-tributaria.md` | Art. 105 (futuros e pendentes); art. 106 (lei interpretativa e lei mais benigna) | ✅ |
 | 06 - Legislação Tributária | `interpretacao-e-integracao-da-legislacao-tributaria.md` | Classificações; arts. 107 a 112; solução de consulta (LC 236/2026); integração (art. 108) | ✅ |
+| 07 - Obrigação Tributária | `obrigacao-tributaria.md` | Conceito; elementos; principal x acessória (art. 113); limites das penalidades (art. 113-A) | ✅ |
+| 07 - Obrigação Tributária | `fato-gerador.md` | Hipótese de incidência x fato gerador; tipos; aspectos; arts. 114 a 118; *pecunia non olet*; presunções e ficções | ✅ |
+| 07 - Obrigação Tributária | `elisao-evasao-e-elusao.md` | Elisão, evasão e elusão; norma geral antielisão (art. 116, parágrafo único; ADI 2446); propósito negocial | ✅ |
 
 ## Contabilidade Geral e Avançada
 
@@ -55,6 +58,7 @@
 | 06 - Demonstrações Contábeis | `demonstracao-dos-lucros-ou-prejuizos-acumulados.md` | Conceito; estrutura; ajustes de exercícios anteriores (política, estimativa, erro); reversões; dividendos | ✅ |
 | 06 - Demonstrações Contábeis | `demonstracao-das-mutacoes-do-patrimonio-liquido.md` | Conceito e exigibilidade; conteúdo; fatos que alteram o PL; estrutura do CPC 26 (com imagem) | ✅ |
 | 06 - Demonstrações Contábeis | `demonstracao-dos-fluxos-de-caixa.md` | Obrigatoriedade; caixa e equivalentes; três atividades; juros e dividendos; métodos direto e indireto (com imagens) | ✅ |
+| 06 - Demonstrações Contábeis | `demonstracao-do-valor-adicionado.md` | Obrigatoriedade; valor adicionado e PIB; modelo (com imagens); formação e distribuição da riqueza; casos especiais; CPC 09 (R1) | ✅ |
 | 07 - Destinação do Resultado | `reservas-de-lucros.md` | Rol; limite (art. 199); reserva legal; estatutária; contingências; incentivos fiscais; retenção; lucros a realizar; especial de dividendo; prêmio de debêntures | 🔶 |
 | 07 - Destinação do Resultado | `dividendos.md` | Dividendo obrigatório e LLA; intermediários; pagamento; dividendos propostos | ✅ |
 
@@ -126,3 +130,14 @@
 | 04 - Morfologia | `adverbios-e-palavras-denotativas.md` | Advérbio; pronome indefinido; circunstâncias; palavras denotativas | ✅ |
 | 04 - Morfologia | `artigo-numeral-e-interjeicao.md` | Artigo e efeitos de sentido; numeral; interjeição | ✅ |
 | 04 - Morfologia | `palavras-com-mais-de-uma-classificacao.md` | O/a, só, até, ainda, mesmo | ✅ |
+
+## Tecnologia da Informação
+
+| Pasta | Arquivo | Assunto | Status |
+|---|---|---|---|
+| 01 - Conceitos Básicos de Bancos de Dados | `conceitos-basicos-de-banco-de-dados.md` | BD, dados e informação; SGBD; SQL e CRUD; sistema de banco de dados; vantagens e características | ✅ |
+| 01 - Conceitos Básicos de Bancos de Dados | `transacoes-e-propriedades-acid.md` | Transação; COMMIT e ROLLBACK; atomicidade, consistência, isolamento e durabilidade | ✅ |
+| 01 - Conceitos Básicos de Bancos de Dados | `papeis-e-usuarios-do-banco-de-dados.md` | Papéis (roles); DBA x AD; usuários e demais atores | ✅ |
+| 01 - Conceitos Básicos de Bancos de Dados | `arquitetura-ansi-sparc.md` | Três esquemas; esquema x instância; níveis; mapeamento; independência lógica e física | ✅ |
+| 01 - Conceitos Básicos de Bancos de Dados | `modelos-de-dados-e-projeto-de-banco-de-dados.md` | Etapas do projeto; modelos conceitual, lógico e físico; DER | ✅ |
+| 01 - Conceitos Básicos de Bancos de Dados | `classificacao-dos-sgbd.md` | Por modelo de dados (relacional a NoSQL); por arquitetura; por propósito (OLAP, DW, temporais, espaciais) | ✅ |

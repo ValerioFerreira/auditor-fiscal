@@ -75,6 +75,7 @@
 
 - **Convenção Interamericana sobre a Proteção dos Direitos Humanos dos Idosos:** aguardava votação na Câmara (PDL 863/2017) em 08/12/2026. Se for aprovada pelo rito do art. 5º, §3º, atualizar `garantias-finais-e-paragrafos-do-artigo-5.md` e `hierarquia-das-normas.md`.
 - **LC 236/2026:** além do art. 107, §§1º a 3º (já no tema de interpretação), alterou outros pontos do CTN; conferir a cada tema novo de Tributário.
+- **Norma geral antielisão (CTN, art. 116, parágrafo único):** declarada constitucional na ADI 2446 (2022), mas a lei ordinária federal de procedimentos ainda não existia na última verificação (13/12/2026). Se for editada, atualizar `Direito Tributário/07 - Obrigação Tributária/elisao-evasao-e-elusao.md`.
 
 - **CPC 51 / IFRS 18 e a DFC (vigência em 01/01/2027, Resolução CVM 237):** nas entidades não financeiras, juros e dividendos pagos passam a financiamento e os recebidos a investimento, sem opção, e o método indireto parte do lucro operacional. Em 2027, revisar o jogo `classificacao-dfc` (hoje cobra o CPC 03 e avisa a mudança) e o tema de Demonstrações Contábeis.
 
@@ -119,7 +120,7 @@
 
 ## ⚪ Assuntos mencionados, mas ainda não consolidados (estudar)
 
-- **Tributário:** obrigação tributária (art. 113); impostos em espécie; transação tributária.
+- **Tributário:** sujeito passivo, solidariedade e domicílio tributário (já no resumo sintético); responsabilidade tributária; impostos em espécie; transação tributária.
 - **Constitucional:** processo legislativo (MP, LC, EC); controle de constitucionalidade (ADI, ADO); competências legislativas (art. 22); estado de defesa e de sítio; direitos sociais, nacionalidade e direitos políticos.
 - **Administrativo:** poderes administrativos (polícia, regulamentar, hierárquico); atos administrativos (anulação, revogação, convalidação); serviços públicos e concessões; agentes públicos (estabilidade, greve); improbidade; processo administrativo (Lei 9.784/99); bens públicos.
-- **Contabilidade:** DVA em detalhe (o conjunto, o balanço patrimonial, a DRE, a DLPA, a DMPL e a DFC já estão consolidados).
+- **Contabilidade:** substituição tributária e seus reflexos (citada na DVA).
