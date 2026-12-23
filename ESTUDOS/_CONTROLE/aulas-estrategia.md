@@ -72,6 +72,8 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 
 ### 11 - Apresentação das Demonstrações Contábeis (CPC 26). DRA. Notas explicativas.
 
+- Tema: `Contabilidade Geral e Avançada/06 - Demonstrações Contábeis/apresentacao-das-demonstracoes-contabeis.md`
+
 ### 12 - Demonstração dos Fluxos de Caixa (CPC 03).
 
 - Tema: `Contabilidade Geral e Avançada/06 - Demonstrações Contábeis/demonstracao-dos-fluxos-de-caixa.md`
@@ -193,6 +195,10 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 
 ### 05 - Direitos sociais.
 
+- Tema: `Direito Constitucional/03 - Direitos e Garantias Fundamentais/direitos-sociais.md`
+- Tema: `Direito Constitucional/03 - Direitos e Garantias Fundamentais/direitos-dos-trabalhadores.md`
+- Tema: `Direito Constitucional/03 - Direitos e Garantias Fundamentais/direitos-coletivos-dos-trabalhadores.md`
+
 ### 06 - Nacionalidade.
 
 ### 07 - Direitos políticos.
@@ -263,6 +269,9 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 
 ### 04 - Entidades paraestatais e terceiro setor.
 
+- Tema: `Direito Administrativo/05 - Terceiro Setor/entidades-paraestatais-e-servicos-sociais-autonomos.md`
+- Tema: `Direito Administrativo/05 - Terceiro Setor/os-e-oscip.md`
+- Tema: `Direito Administrativo/05 - Terceiro Setor/entidades-de-apoio-e-organizacoes-da-sociedade-civil.md`
 - Sintético: Direito Administrativo, parte 05
 
 ### 05 - Poderes e deveres do administrador público.
@@ -347,12 +356,17 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 - Tema: `Direito Tributário/07 - Obrigação Tributária/obrigacao-tributaria.md`
 - Tema: `Direito Tributário/07 - Obrigação Tributária/fato-gerador.md`
 - Tema: `Direito Tributário/07 - Obrigação Tributária/elisao-evasao-e-elusao.md`
+- Tema: `Direito Tributário/07 - Obrigação Tributária/sujeitos-da-obrigacao-tributaria.md`
+- Tema: `Direito Tributário/07 - Obrigação Tributária/solidariedade-tributaria.md` · de «Conceito» até «Responsabilidade de terceiros»
+- Tema: `Direito Tributário/07 - Obrigação Tributária/domicilio-tributario.md`
 - Sintético: Direito Tributário, parte 08
 - Sintético: Direito Tributário, parte 09
 - Sintético: Direito Tributário, parte 10
 - Sintético: Direito Tributário, parte 11
 
 ### 06 - Responsabilidade Tributária.
+
+- Tema: `Direito Tributário/07 - Obrigação Tributária/solidariedade-tributaria.md` · de «Responsabilidade de terceiros»
 
 ### 07 - Crédito Tributário: Constituição e Lançamento.
 
@@ -412,6 +426,9 @@ Lista oficial recebida em 24/11/2026 (arquivo "Matérias.txt"). Disciplinas aind
 - Sintético: Língua Portuguesa, parte 04
 
 ### 02 - Classes de palavras II: preposição e conjunção.
+
+- Tema: `Língua Portuguesa/04 - Morfologia/preposicoes.md`
+- Tema: `Língua Portuguesa/04 - Morfologia/conjuncoes.md`
 
 ### 03 - Classes de palavras III: pronomes. Colocação pronominal.
 

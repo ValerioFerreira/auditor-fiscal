@@ -1,7 +1,7 @@
 # Questões de múltipla escolha — Balanço Patrimonial
 <!-- cobertura
 Conceito e estrutura = c2e2dcfaeb
-Ativo = 779042cd9b
+Ativo = 975d4ff6ee
 Passivo = e64f5d2ba3
 Pegadinhas = 455f5151c8
 Base legal / referência = aaa48b83bc
@@ -212,3 +212,47 @@ Em 31/12/X1, uma companhia apresentava, entre outros, os seguintes itens: marcas
 - E) Imobilizado; investimentos; intangível.
 - Gabarito: A
 - Comentário: marcas e patentes são bens incorpóreos e vão ao intangível; os veículos adquiridos em operação que transfere à companhia o risco, o benefício e o controle são bens corpóreos e vão ao imobilizado; as ações de coligadas são participações em outras sociedades e vão a investimentos. As demais opções alternam esses subgrupos.
+
+## M019 · médio · CEBRASPE · Não circulante
+De acordo com o CPC 27, o ativo imobilizado é o item
+
+- A) tangível mantido para venda no curso normal dos negócios, que se espera realizar no exercício seguinte.
+- B) tangível ou incorpóreo mantido para uso na produção, qualquer que seja o tempo esperado de utilização.
+- C) tangível mantido exclusivamente para uso na produção de mercadorias, por mais de um período.
+- D) incorpóreo mantido para fins administrativos, que se espera utilizar por mais de um período.
+- E) tangível mantido para uso na produção ou no fornecimento de mercadorias ou serviços, para aluguel a outros ou para fins administrativos, por mais de um período.
+- Gabarito: E
+- Comentário: o CPC 27 reúne a tangibilidade, as finalidades de uso (produção ou fornecimento, aluguel a outros ou fins administrativos) e a utilização esperada por mais de um período. A descreve estoques; B e D admitem itens incorpóreos, próprios do intangível; C restringe as finalidades com "exclusivamente".
+
+## M020 · fácil · FGV · Não circulante
+Em 31/12/X1, uma sociedade empresária comercial analisava a classificação de alguns de seus bens. Assinale a opção que indica o bem que atende à definição de ativo imobilizado.
+
+- A) Mercadorias adquiridas para revenda no exercício seguinte.
+- B) Computadores usados pelo setor administrativo, com utilização esperada de cinco anos.
+- C) Marca registrada adquirida de terceiros, usada nas operações da entidade.
+- D) Terreno mantido para utilização futura, sem uso nas atividades atuais.
+- E) Material de limpeza a ser consumido nos dois meses seguintes.
+- Gabarito: B
+- Comentário: os computadores são itens tangíveis, mantidos para fins administrativos e utilizados por mais de um período (CPC 27). A é estoque; C é bem incorpóreo, do intangível; D classifica-se em investimentos; E será consumido em dois meses, sem utilização por mais de um período.
+
+## M021 · médio · CEBRASPE · Não circulante
+Segundo o CPC 04, ativo intangível é o ativo
+
+- A) monetário, identificável e sem substância física.
+- B) não monetário, não identificável e sem substância física.
+- C) não monetário, identificável e com substância física.
+- D) não monetário, identificável e sem substância física.
+- E) monetário, não identificável e com substância física.
+- Gabarito: D
+- Comentário: o CPC 04 define o intangível como ativo não monetário, identificável e sem substância física. A troca a natureza não monetária; B nega a identificabilidade, requisito do intangível; C descreve bem corpóreo; E inverte as três características.
+
+## M022 · médio · FGV · Não circulante
+Ao revisar o balanço patrimonial de uma sociedade empresária, um contador propôs classificar no intangível as duplicatas a receber de clientes, com o argumento de que esses direitos resultam de contratos e não têm substância física. De acordo com a definição do CPC 04, a proposta é
+
+- A) correta, pois todo direito contratual sem substância física constitui ativo intangível.
+- B) incorreta, pois as duplicatas são ativos monetários, e o intangível é ativo não monetário.
+- C) incorreta, pois as duplicatas têm substância física, por serem representadas por documentos.
+- D) correta, desde que as duplicatas vençam após o término do exercício seguinte.
+- E) incorreta, pois o ativo intangível não pode resultar de direitos contratuais.
+- Gabarito: B
+- Comentário: o intangível é ativo não monetário, identificável e sem substância física; as duplicatas são direitos a receber em dinheiro, portanto monetários, e ficam entre os créditos com terceiros. A ignora o requisito de não ser monetário; C dá justificativa falsa; D confunde com o realizável a longo prazo; E erra porque a origem em direitos contratuais é uma das formas de identificabilidade.

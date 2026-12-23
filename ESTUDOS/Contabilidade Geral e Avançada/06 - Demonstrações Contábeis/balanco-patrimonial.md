@@ -35,7 +35,7 @@
 - **Direitos realizáveis após o término do exercício seguinte** (normalmente, 12 meses): títulos a receber (pelo prazo de realização do direito).
 - **Direitos com pessoas ligadas, em negócio não usual** (se não for o negócio da empresa emprestar dinheiro, exemplo: bancos, **independentemente do prazo de vencimento**): empréstimos a **coligadas**, **diretores** ou **acionistas** (por força de lei).
   - **Coligadas**: a investidora tem **influência significativa**, **presumida** quando detém **20% ou mais do capital votante** (Lei 6.404/1976, art. 243, §§4º e 5º) ou capacidade de influir nas decisões patrimoniais (é subjetivo). **Controladas**: a companhia tem **preponderância nas deliberações** e poder de eleger a maioria dos administradores (de regra, mais de 50% do capital votante).
-- Para um direito ser classificado no ARLP **independentemente do prazo**, precisa, **cumulativamente**: (1) ser **decorrente de vendas** (ou adiantamentos ou empréstimos: Lei 6.404/1976, art. 179, II); (2) estar relacionado com **controladas, coligadas, diretores, acionistas ou participantes no lucro**; (3) **operação não usual**.
+- Para um direito ser classificado no ARLP **independentemente do prazo**, precisa, **cumulativamente**: (1) ser **decorrente de vendas** (ou adiantamentos ou empréstimos: Lei 6.404/1976, art. 179, II); (2) estar relacionado com **controladas, coligadas, diretores, acionistas ou participantes no lucro**; (3) **operação não usual**. É regra da **Lei**: pelos critérios do CPC 26, o mesmo crédito, se realizável em até 12 meses, seria circulante.
 - **Nota**: com exceção das **disponibilidades**, no ARLP podem figurar **todas as demais contas** representativas de aplicações de recursos em bens e direitos, **inclusive despesas pagas antecipadamente** do circulante, desde que tenham **prazo de realização superior a 12 meses ou ao ciclo operacional** (a parcela que for realizável somente após o final do exercício seguinte vai para o ARLP, ex.: **estoques de longo prazo**, **clientes de longo prazo**).
 
 **Investimentos**
@@ -45,14 +45,15 @@
 **Imobilizado**
 
 - **Bens corpóreos** destinados à **manutenção da companhia** ou exercidos com essa finalidade, inclusive os decorrentes de operações que **transfiram à companhia o risco, o benefício e o controle** (arrendamento): **veículos**, **móveis e utensílios**, **máquinas e motores**, **imóveis**, **veículos adquiridos por arrendamento**.
+- É o **item tangível** mantido para uso na **produção ou fornecimento** de mercadorias ou serviços, para **aluguel a outros** ou para **fins administrativos**, que se espera utilizar por **mais de um período** (CPC 27). O "aluguel a outros" refere-se sobretudo a bens **móveis**; o **imóvel** mantido para renda é **propriedade para investimento** (CPC 28).
 - **Arrendamento** (ex.: *leasing*) pode ser **financeiro** (riscos e benefícios ficam com o **arrendatário**) ou **operacional** (ficam com o **arrendador**). Nos **financeiros**: há **transferência da propriedade** ao final do contrato; o **valor residual** é **abaixo do justo**; o **período do arrendamento** é a **maior parte da vida útil** do ativo; os **valores pagos totalizam o valor justo** do ativo; **apenas o arrendatário** pode usá-lo sem grandes modificações, por ser de **alta especialização**.
   - ⚠️ Esse roteiro reflete o **CPC 06 (R1)**. Com o **CPC 06 (R2)** (IFRS 16), o arrendatário deixou de distinguir arrendamento financeiro de operacional e reconhece, em regra, um **ativo de direito de uso**.
 
 **Intangível**
 
-- **Bens incorpóreos** destinados à manutenção da companhia ou exercidos com essa finalidade, inclusive **fundo de comércio adquirido**: **direitos autorais**; **marcas e patentes**; **fundo de comércio (goodwill)**; **sistemas aplicativos (*softwares*)**.
+- **Bens incorpóreos** (ativo **não monetário, identificável e sem substância física**: CPC 04) destinados à manutenção da companhia ou exercidos com essa finalidade, inclusive **fundo de comércio adquirido**: **direitos autorais**; **marcas e patentes**; **fundo de comércio (goodwill)**; **sistemas aplicativos (*softwares*)**.
 - Para ser intangível, deve ser, **cumulativamente**: (1) **identificável** (separável da entidade, para venda ou transferência, ou resultante de direitos contratuais ou legais); (2) **controlável**; (3) **gerador de benefícios futuros**. **Se não puder ser classificado como intangível: despesa.**
-- **Goodwill interno** (reputação, clientela fiel, equipe experiente, capacidade de gerar lucros futuros…): **despesa**. **Goodwill adquirido** (diferença entre o valor pago na aquisição e o valor de mercado dos ativos líquidos): **intangível**.
+- **Goodwill interno** (reputação, clientela fiel, equipe experiente, capacidade de gerar lucros futuros…): **despesa**. **Goodwill adquirido** (diferença entre o valor pago na aquisição e o valor de mercado dos ativos líquidos): **intangível**. Ele **não é identificável separadamente**: é reconhecido na combinação de negócios (CPC 15) e fica nesse grupo por força da Lei 6.404/1976 (art. 179, VI).
 
 ## Passivo
 
@@ -82,6 +83,7 @@
 ## Relações com outros assuntos
 
 - Demonstrações contábeis → `demonstracoes-contabeis.md`
+- Critérios de circulante e não circulante e regras gerais do CPC 26 → `apresentacao-das-demonstracoes-contabeis.md`
 - Patrimônio líquido → `patrimonio-liquido.md`
 - Patrimônio, bens, direitos e obrigações → `../02 - Patrimônio/patrimonio.md`
 - Natureza das contas e redutoras → `../03 - Contas/classificacao-e-natureza-das-contas.md`

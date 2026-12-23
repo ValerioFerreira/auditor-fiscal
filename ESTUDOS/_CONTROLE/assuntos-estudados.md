@@ -1,6 +1,6 @@
 # Assuntos Estudados — Visão Geral
 
-> Versão da base: **v034** (13/12/2026) · ✅ consolidado · 🔶 consolidado com pendência (ver `pendencias.md`)
+> Versão da base: **v035** (23/12/2026) · ✅ consolidado · 🔶 consolidado com pendência (ver `pendencias.md`)
 
 ## Direito Tributário
 
@@ -34,6 +34,9 @@
 | 07 - Obrigação Tributária | `obrigacao-tributaria.md` | Conceito; elementos; principal x acessória (art. 113); limites das penalidades (art. 113-A) | ✅ |
 | 07 - Obrigação Tributária | `fato-gerador.md` | Hipótese de incidência x fato gerador; tipos; aspectos; arts. 114 a 118; *pecunia non olet*; presunções e ficções | ✅ |
 | 07 - Obrigação Tributária | `elisao-evasao-e-elusao.md` | Elisão, evasão e elusão; norma geral antielisão (art. 116, parágrafo único; ADI 2446); propósito negocial | ✅ |
+| 07 - Obrigação Tributária | `sujeitos-da-obrigacao-tributaria.md` | Sujeito ativo e sucessão; contribuinte e responsável; convenções particulares; capacidade passiva | ✅ |
+| 07 - Obrigação Tributária | `solidariedade-tributaria.md` | Hipóteses e efeitos (arts. 124 e 125); terceiros (art. 134) | ✅ |
+| 07 - Obrigação Tributária | `domicilio-tributario.md` | Eleição; regras supletivas; recusa; DTE (art. 127-A) | ✅ |
 
 ## Contabilidade Geral e Avançada
 
@@ -52,6 +55,7 @@
 | 05 - Escrituração | `exemplos-de-escrituracao.md` | Dezessete fatos com lançamento e classificação; momentos; desconto de duplicatas | ✅ |
 | 05 - Escrituração | `balancete-de-verificacao.md` | Conceito; elementos mínimos; 2, 4, 6 e 8 colunas; sintético x analítico; limites | ✅ |
 | 06 - Demonstrações Contábeis | `demonstracoes-contabeis.md` | Lei 6.404 (art. 176); NBC TG 26; disposições | ✅ |
+| 06 - Demonstrações Contábeis | `apresentacao-das-demonstracoes-contabeis.md` | CPC 26: objetivo, conjunto completo, considerações gerais; circulante x não circulante; ciclo operacional | 🔶 |
 | 06 - Demonstrações Contábeis | `balanco-patrimonial.md` | Estrutura; ativo (circulante, ARLP, investimentos, imobilizado, intangível); passivo | 🔶 |
 | 06 - Demonstrações Contábeis | `patrimonio-liquido.md` | Contas da Lei 6.404; reservas; ações em tesouraria; absorção de prejuízos; exemplo | ✅ |
 | 06 - Demonstrações Contábeis | `demonstracao-do-resultado-do-exercicio.md` | Composição; CMV; participações; estrutura do CPC 26; Lei x CPC; natureza x função; ARE | ✅ |
@@ -94,6 +98,9 @@
 | 03 - Direitos e Garantias Fundamentais | `habeas-data.md` | Art. 5º, LXXII: cabimento; requisitos; quadro dos remédios | ✅ |
 | 03 - Direitos e Garantias Fundamentais | `acao-popular-e-acao-civil-publica.md` | Art. 5º, LXXIII; ação civil pública (Lei 7.347) | 🔶 |
 | 03 - Direitos e Garantias Fundamentais | `garantias-finais-e-paragrafos-do-artigo-5.md` | Art. 5º, LXXIV a LXXIX e §§ 1º a 4º | 🔶 |
+| 03 - Direitos e Garantias Fundamentais | `direitos-sociais.md` | Art. 6º; reserva do possível; mínimo existencial; medicamentos; vedação ao retrocesso | ✅ |
+| 03 - Direitos e Garantias Fundamentais | `direitos-dos-trabalhadores.md` | Art. 7º inciso a inciso; EC 141/2026; domésticos | 🔶 |
+| 03 - Direitos e Garantias Fundamentais | `direitos-coletivos-dos-trabalhadores.md` | Arts. 8º a 11: sindicato, contribuições, greve, participação | ✅ |
 
 ## Direito Administrativo
 
@@ -114,6 +121,9 @@
 | 03 - Organização Administrativa | `agencias-reguladoras-e-executivas.md` | Origem; rol; características; dirigentes; avocação; agências executivas | ✅ |
 | 04 - Princípios da Administração Pública | `principios-expressos.md` | LIMPE; nepotismo | 🔶 |
 | 04 - Princípios da Administração Pública | `principios-implicitos.md` | Razoabilidade, autotutela, motivação, continuidade, segurança jurídica e demais | ✅ |
+| 05 - Terceiro Setor | `entidades-paraestatais-e-servicos-sociais-autonomos.md` | Três setores; publicização; paraestatais; Sistema S e novo modelo | ✅ |
+| 05 - Terceiro Setor | `os-e-oscip.md` | Lei 9.637 e Lei 9.790: qualificação, contrato de gestão, termo de parceria, fomento, controle, comparação (com imagem) | ✅ |
+| 05 - Terceiro Setor | `entidades-de-apoio-e-organizacoes-da-sociedade-civil.md` | Lei 8.958; Lei 13.019, arts. 1º a 8º: alcance, OSC, instrumentos, diretrizes | ✅ |
 
 ## Língua Portuguesa
 
@@ -130,6 +140,8 @@
 | 04 - Morfologia | `adverbios-e-palavras-denotativas.md` | Advérbio; pronome indefinido; circunstâncias; palavras denotativas | ✅ |
 | 04 - Morfologia | `artigo-numeral-e-interjeicao.md` | Artigo e efeitos de sentido; numeral; interjeição | ✅ |
 | 04 - Morfologia | `palavras-com-mais-de-uma-classificacao.md` | O/a, só, até, ainda, mesmo | ✅ |
+| 04 - Morfologia | `preposicoes.md` | Essenciais e acidentais; relacionais e nocionais; contração; valores semânticos; locuções | ✅ |
+| 04 - Morfologia | `conjuncoes.md` | Coordenativas; adversidade x concessão; integrantes; condicionais | 🔶 |
 
 ## Tecnologia da Informação
 

@@ -47,6 +47,7 @@
 
 ## Relações com outros assuntos
 
+- Regras gerais de apresentação (CPC 26) → `apresentacao-das-demonstracoes-contabeis.md`
 - Balanço patrimonial → `balanco-patrimonial.md`
 - Patrimônio líquido e destinação dos lucros → `patrimonio-liquido.md`
 - Demonstração do resultado do exercício → `demonstracao-do-resultado-do-exercicio.md`

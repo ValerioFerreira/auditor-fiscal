@@ -1,7 +1,7 @@
 # Questões de múltipla escolha — Escrituração Contábil e Livros
 <!-- cobertura
 Conceito = 99615be267
-Obrigatoriedade e dispensa = 9f11e1fc6c
+Obrigatoriedade e dispensa = fa730c12fb
 Livros contábeis = 6b9d1fce73
 Livros obrigatórios das sociedades anônimas (Lei 6.404/1976, art. 100) = a2a6da11dc
 Formalidades da escrituração (ITG 2000 (R1)) = b448fb4af0
@@ -216,3 +216,25 @@ A respeito do razonete, assinale a opção correta.
 - E) Registra os recebimentos e pagamentos em ordem cronológica, sendo exigido da pessoa jurídica tributada pelo lucro presumido.
 - Gabarito: A
 - Comentário: o razonete é a simplificação do Razão em forma de T, que auxilia a conferir o método das partidas dobradas, mas é limitado na detecção de erros, e não é livro obrigatório. B e D atribuem-lhe papel de livro obrigatório ou substituto; C nega a limitação; E descreve o Livro Caixa.
+
+## M018 · médio · FGV · Obrigatoriedade e dispensa
+O pequeno empresário dispensado do sistema de contabilidade do Código Civil é o microempreendedor individual (MEI), observado o teto de receita bruta anual. Considerando o teto de 2026 e as elevações promovidas pela LC 238/2026, assinale a opção que indica os tetos aplicáveis em 2026, em 2027 e em 2028, respectivamente.
+
+- A) R$ 81.000; R$ 81.000; R$ 110.000.
+- B) R$ 81.000; R$ 81.000; R$ 140.000.
+- C) R$ 81.000; R$ 110.000; R$ 110.000.
+- D) R$ 81.000; R$ 110.000; R$ 140.000.
+- E) R$ 110.000; R$ 140.000; R$ 140.000.
+- Gabarito: D
+- Comentário: o teto do MEI é de R$ 81.000 em 2026, e a LC 238/2026 o eleva para R$ 110.000 em 2027 e para R$ 140.000 a partir de 2028. A e B adiam a primeira elevação; C ignora a segunda; E antecipa em um ano as duas elevações.
+
+## M019 · difícil · CEBRASPE · Obrigatoriedade e dispensa
+Situação hipotética: um empresário individual aufere receita bruta de R$ 100.000 em 2026 e de igual valor em 2027, atendidos os demais requisitos para o enquadramento como microempreendedor individual (MEI). Considerando-se apenas o teto de receita bruta anual vigente em cada um desses anos, essa receita é
+
+- A) compatível com a dispensa do sistema de contabilidade do Código Civil em ambos os anos.
+- B) incompatível com essa dispensa em 2026, mas compatível com ela em 2027.
+- C) compatível com essa dispensa em 2026, mas incompatível com ela em 2027.
+- D) incompatível com essa dispensa em ambos os anos, pois o teto só será elevado em 2028.
+- E) irrelevante para essa dispensa, que alcança todo empresário individual.
+- Gabarito: B
+- Comentário: a dispensa do CC, art. 1.179, §2º, alcança o pequeno empresário (o MEI), com teto de R$ 81.000 em 2026 e de R$ 110.000 em 2027 (LC 238/2026). A receita de R$ 100.000 supera o primeiro e fica dentro do segundo. D ignora a elevação de 2027; A e C erram a comparação com o teto de 2026; E estende a dispensa a todo empresário individual.

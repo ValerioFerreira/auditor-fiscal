@@ -1,7 +1,7 @@
 # Questões turbo — Balanço Patrimonial
 <!-- cobertura
 Conceito e estrutura = c2e2dcfaeb
-Ativo = 779042cd9b
+Ativo = 975d4ff6ee
 Passivo = e64f5d2ba3
 Pegadinhas = 455f5151c8
 Base legal / referência = aaa48b83bc
@@ -256,3 +256,28 @@ Sob o CPC 06 (R2), o arrendatário continua a segregar os arrendamentos em finan
 Elemento incorpóreo somente atende ao requisito de identificação exigido do intangível quando for separável da entidade para venda ou transferência, de modo que direito meramente contratual ou legal não o satisfaz.
 - Gabarito: ERRADO
 - Comentário: A identificabilidade decorre da separabilidade ou de direitos contratuais ou legais; basta uma das duas situações.
+
+## Q051 · médio · Não circulante
+As máquinas que uma empresa mantém para alugar a terceiros, no exercício de sua atividade-fim, com expectativa de uso por vários períodos, enquadram-se no conceito de ativo imobilizado.
+- Gabarito: CERTO
+- Comentário: O imobilizado abrange o item tangível mantido para produção ou fornecimento, **aluguel a outros** ou fins administrativos, que se espera utilizar por mais de um período (CPC 27).
+
+## Q052 · médio · Não circulante
+Para que um bem seja reconhecido como imobilizado, basta que seja tangível e empregado na produção, sendo irrelevante a expectativa quanto à duração de seu uso.
+- Gabarito: ERRADO
+- Comentário: O CPC 27 também requer a expectativa de utilização por **mais de um período**.
+
+## Q053 · fácil · Não circulante
+Itens tangíveis utilizados somente para fins administrativos não integram o imobilizado, reservado aos bens empregados na produção ou no fornecimento de mercadorias e serviços.
+- Gabarito: ERRADO
+- Comentário: Os fins administrativos também caracterizam o imobilizado, ao lado da produção ou fornecimento e do aluguel a outros (CPC 27).
+
+## Q054 · fácil · Não circulante
+O CPC 04 define o ativo intangível como ativo não monetário, identificável e desprovido de substância física.
+- Gabarito: CERTO
+- Comentário: São as três notas da definição do CPC 04: não monetário, identificável e sem substância física.
+
+## Q055 · difícil · Não circulante
+Duplicata a receber em dinheiro, de valor determinado, por constituir direito contratual sem substância física, satisfaz a definição de ativo intangível.
+- Gabarito: ERRADO
+- Comentário: O intangível é ativo **não monetário** (CPC 04). O direito de receber quantia determinada em dinheiro é item monetário e figura entre os créditos.

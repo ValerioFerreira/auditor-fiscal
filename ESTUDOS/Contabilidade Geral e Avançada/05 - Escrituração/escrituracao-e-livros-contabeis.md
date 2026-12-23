@@ -10,7 +10,7 @@
 | Fonte | Regra |
 |---|---|
 | **CC, art. 1.179** | O empresário e a sociedade empresária devem seguir um **sistema de contabilidade** (mecanizado ou não), com escrituração uniforme dos livros, e levantar **anualmente** o balanço patrimonial e o de resultado econômico |
-| **CC, art. 1.179, §2º** (c/c art. 970) | É **dispensado o pequeno empresário**: o **MEI**, com receita bruta anual de até **R$ 81.000** (teto vigente, conferido em 04/10/2026; há projetos de lei complementar em tramitação para elevá-lo), inclusive o que atua no âmbito rural (LC 123/2006, arts. 18-A, §1º, e 68) |
+| **CC, art. 1.179, §2º** (c/c art. 970) | É **dispensado o pequeno empresário**: o **MEI**, com receita bruta anual de até **R$ 81.000** (teto de 2026; a **LC 238/2026** o eleva para **R$ 110.000 em 2027** e **R$ 140.000 a partir de 2028**; o MEI transportador autônomo de cargas tem limite próprio, maior: LC 123/2006, art. 18-F), inclusive o que atua no âmbito rural (LC 123/2006, arts. 18-A, §1º, e 68) |
 | **ITG 2000 (R1), item 2** | A norma deve ser adotada por **todas as entidades, independentemente da natureza e do porte**, observadas as exigências da legislação e de outras normas aplicáveis |
 
 > ⚠️ A dispensa vem da **lei** (Código Civil e LC 123/2006), e não da ITG 2000, que alcança todas as entidades, "observada a legislação".
@@ -98,7 +98,7 @@
   - Responsabilidade exclusiva do profissional da contabilidade habilitado
 - Obrigatoriedade
   - CC, art. 1.179: sistema de contabilidade e balanços anuais
-  - Dispensa do pequeno empresário (MEI, até R$ 81.000; projetos de LC em aberto para elevar o teto)
+  - Dispensa do pequeno empresário (MEI: R$ 81.000 em 2026; R$ 110.000 em 2027; R$ 140.000 desde 2028)
   - ITG 2000 (R1): todas as entidades, qualquer porte
 - Livros
   - Diário: cronológico, obrigatório

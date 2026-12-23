@@ -78,6 +78,9 @@
 ## Relações com outros assuntos
 
 - Fato gerador da obrigação principal e da acessória → `fato-gerador.md`
+- Sujeito ativo, contribuinte, responsável e capacidade passiva → `sujeitos-da-obrigacao-tributaria.md`
+- Solidariedade → `solidariedade-tributaria.md`
+- Domicílio tributário → `domicilio-tributario.md`
 - Elisão, evasão e elusão → `elisao-evasao-e-elusao.md`
 - Multa não é tributo; a obrigação principal abrange a penalidade → `../02 - Tributo/conceito-de-tributo.md`
 - Tetos das multas e vedação ao confisco → `../04 - Limitações ao Poder de Tributar/vedacao-ao-confisco.md`

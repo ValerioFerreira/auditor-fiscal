@@ -1,7 +1,7 @@
 # Questões turbo — Escrituração Contábil e Livros
 <!-- cobertura
 Conceito = 99615be267
-Obrigatoriedade e dispensa = 9f11e1fc6c
+Obrigatoriedade e dispensa = fa730c12fb
 Livros contábeis = 6b9d1fce73
 Livros obrigatórios das sociedades anônimas (Lei 6.404/1976, art. 100) = a2a6da11dc
 Formalidades da escrituração (ITG 2000 (R1)) = b448fb4af0
@@ -214,3 +214,23 @@ O razonete, instrumento de análise que simplifica o Razão em forma de "T", aux
 Por permitir conferir o método das partidas dobradas, o razonete assegura a detecção de todos os erros de escrituração, o que o torna instrumento suficiente de controle do Razão.
 - Gabarito: ERRADO
 - Comentário: O razonete auxilia a conferir as partidas dobradas, mas é limitado na detecção de erros. Conferir a igualdade entre débitos e créditos não revela todos os erros.
+
+## Q042 · médio · Obrigatoriedade e dispensa
+Em 2026, o microempreendedor individual que aufere receita bruta anual de R$ 100.000 ainda se enquadra no limite que caracteriza o pequeno empresário dispensado de escrituração.
+- Gabarito: ERRADO
+- Comentário: Em 2026, o teto é de **R$ 81.000**. O limite de R$ 110.000 vale só em 2027 (LC 238/2026).
+
+## Q043 · fácil · Obrigatoriedade e dispensa
+No ano de 2026, a receita bruta anual do microempreendedor individual, considerado pequeno empresário para fins de dispensa da escrituração, não pode ultrapassar R$ 81.000.
+- Gabarito: CERTO
+- Comentário: É o teto de 2026. A LC 238/2026 o eleva para R$ 110.000 em 2027 e para R$ 140.000 a partir de 2028.
+
+## Q044 · difícil · Obrigatoriedade e dispensa
+A LC 238/2026 elevou o teto de receita bruta anual do microempreendedor individual, em etapa única, para R$ 140.000 a partir de 2027.
+- Gabarito: ERRADO
+- Comentário: A elevação é escalonada: **R$ 110.000 em 2027** e **R$ 140.000 a partir de 2028**.
+
+## Q045 · difícil · Obrigatoriedade e dispensa
+Um microempreendedor individual prevê receita bruta de R$ 105.000 tanto em 2027 quanto em 2028. Considerado exclusivamente o teto de receita, ele se manterá, nos dois anos, no limite que caracteriza o pequeno empresário dispensado da escrituração.
+- Gabarito: CERTO
+- Comentário: Os tetos são de R$ 110.000 em 2027 e de R$ 140.000 a partir de 2028 (LC 238/2026); R$ 105.000 está dentro de ambos.

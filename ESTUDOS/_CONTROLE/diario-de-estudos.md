@@ -1,6 +1,6 @@
 # Diário de Estudos
 
-> Versão atual da base: **v034** (13/12/2026)
+> Versão atual da base: **v035** (23/12/2026)
 
 ## 26/09/2026 — Carga inicial (v001)
 
@@ -430,3 +430,32 @@
 ### Questões
 - Certo ou Errado: 84 (Tributário), 71 (Contabilidade, DVA) e 106 (TI). Múltipla escolha: 48 (Tributário), 28 (Contabilidade) e 72 (TI).
 - Na revisão das questões, corrigidos nos temas: o detalhamento mínimo da DVA é o da **distribuição** da riqueza; o DBA **zela** pelo ACID (quem garante são os subsistemas do SGBD); o fundamento do REsp 984.607 e a ressalva do PIS/COFINS-Importação; a "interpretação econômica" no art. 116, parágrafo único, limitada pela ADI 2446; divergência sobre a elusão como simulação.
+
+## 23/12/2026 — Resumos de cinco disciplinas (v035)
+
+- **Origem:** cinco resumos da página Escrever.
+
+### Direito Administrativo (estudo de 12/12/2026)
+- Entidades paraestatais e terceiro setor: três setores, publicização, serviços sociais autônomos, OS, OSCIP, entidades de apoio e parcerias com OSC (Lei 13.019/2014, até o art. 8º).
+- **Principais enriquecimentos:** quadro OS x OSCIP em texto; ADI 1.923; Tema 569 e Súmula 516 do STF; Sistema S tradicional x novo modelo.
+
+### Direito Tributário (estudo de 14/12/2026)
+- Sujeitos ativo e passivo, capacidade tributária passiva, solidariedade, responsabilidade de terceiros (art. 134) e domicílio tributário.
+- **Principais enriquecimentos:** DTE (art. 127-A); quadro das situações de domicílio; solidariedade x subsidiariedade no art. 134.
+
+### Língua Portuguesa (estudo de 15/12/2026)
+- Preposições e conjunções (coordenativas, integrantes e condicionais).
+- **Principais enriquecimentos:** combinação x contração; quadros de "pois" e "senão"; adversativa x concessiva; "se" integrante x condicional.
+
+### Direito Constitucional (estudo de 18/12/2026)
+- Direitos sociais (arts. 6º a 11): efetivação, direitos dos trabalhadores, domésticos, sindicato e greve.
+- **Principais enriquecimentos:** EC 141/2026 (transição, regime excepcional e julgamento do STF); Lei 15.371/2026; repercussão geral dos incisos do art. 7º.
+
+### Contabilidade Geral e Avançada (estudo de 22/12/2026)
+- CPC 26: objetivo, conjunto completo, considerações gerais, estrutura do balanço, circulante x não circulante e ciclo operacional.
+- **Principais enriquecimentos:** *covenants* e direito de diferir na data do balanço; passivos operacionais; número de balanços; novo teto do MEI (LC 238/2026) no tema de escrituração.
+
+### Questões
+- Certo ou Errado: 600 (152 de Administrativo, 81 de Tributário, 132 de Português, 164 de Constitucional e 71 de Contabilidade). Múltipla escolha: 261 (71, 46, 46, 62 e 36, na mesma ordem).
+- A revisão feita junto com as questões levou a ressalvas nos temas: goodwill, imóvel para renda e ARLP (Contabilidade); embargos do Tema 935 e Tema 1.234 (Constitucional); contrato de desempenho da Lei 13.934/2019 (Administrativo); Súmula 396 do STJ (Tributário).
+- **Atenção do sistema:** o gerador não lista como pendente a seção cujo título começa com "Relac" (para pular as referências cruzadas); evite títulos de conteúdo com esse começo.

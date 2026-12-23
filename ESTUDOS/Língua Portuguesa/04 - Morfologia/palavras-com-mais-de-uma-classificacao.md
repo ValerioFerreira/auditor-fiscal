@@ -65,7 +65,9 @@
 
 - Advérbios e palavras denotativas → `adverbios-e-palavras-denotativas.md`
 - Artigo → `artigo-numeral-e-interjeicao.md`
-- Pronomes e conjunções — a estudar
+- Preposições → `preposicoes.md`
+- Conjunções → `conjuncoes.md`
+- Pronomes — a estudar
 
 ## Mapa mental
 

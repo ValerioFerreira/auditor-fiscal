@@ -659,3 +659,60 @@ Sem alteração de conteúdo nos temas. Questões de múltipla escolha novas em 
 | INCOMPLETA | Vantagem "redução de redundância" | Redundância **controlada**, não eliminada |
 | IMPRECISA | DBA: "garantir o ACID, tanto nos níveis físicos... quanto no lógico" | O DBA **zela** pelo ACID (configura e monitora isolamento, log, backup e recuperação); quem **garante** as propriedades são os subsistemas do SGBD |
 | INCOMPLETA | Atomicidade: "mantendo os dados precisos e em conformidade com as regras" | Mantido como efeito do "tudo ou nada", com a nota de que a obediência às regras de integridade é a consistência |
+
+## v035 — 23/12/2026 (resumos do Escrever de 12 a 22/12/2026)
+
+### Direito Constitucional
+
+| Classificação | Como estava | Como ficou |
+|---|---|---|
+| INCORRETA | Medicamento experimental: exceção quando houver mora da Anvisa | O experimental nunca é obrigatório; a exceção da mora vale para o **sem registro** (Tema 500) |
+| INCORRETA | Weimar como "império" | Constituição de Weimar (Alemanha, 1919), república; acrescentada a mexicana de 1917 |
+| INCORRETA | Adicional de insalubridade no "CTN" | **CLT**, art. 192 (com a SV 4) |
+| INCORRETA | Prorrogação da licença à gestante atribuída à lei da paternidade | Lei **11.770/2008**; a Lei 13.257/2016 trouxe os 15 dias da paternidade |
+| INCORRETA | Regime excepcional da EC 141: exceção por "contrato" | Liberalidade do empregador ou **acordo ou convenção coletiva** (EC, art. 8º) |
+| IMPRECISA | Direitos sociais são cláusulas pétreas | Posição da **doutrina majoritária** |
+| IMPRECISA | CF prevê igualdade entre domésticos e demais | Equiparação **não total**: nove incisos não estendidos; prescrição prevista na LC 150/2015, art. 43 |
+| IMPRECISA | Quadro dos domésticos com 44 horas | 42 horas, chegando a 40 (EC 141/2026) |
+| IMPRECISA | Contribuições sindicais | Separadas: confederativa (só filiados, SV 40), sindical (autorização expressa) e assistencial (oposição, Tema 935) |
+| INCOMPLETA | Licença-paternidade de 5 dias | Escalonamento da Lei 15.371/2026 |
+
+### Direito Administrativo
+
+| Classificação | Como estava | Como ficou |
+|---|---|---|
+| INCORRETA | Contrato de gestão da OS segue o LIMPE | Lei 9.637, art. 7º: legalidade, impessoalidade, moralidade, publicidade e **economicidade** |
+| INCORRETA | Contrato de gestão do art. 37, §8º: exemplo de agências reguladoras | Agências **executivas** |
+| IMPRECISA | Seleção da OS: critério de desempate | Procedimento público, objetivo e impessoal (ADI 1.923) |
+| IMPRECISA | Aprovação pelo ministro da Economia | Mantido como no material, com a nota de que a pasta foi extinta em 2023 |
+| INCOMPLETA | Comparação entre OS e OSCIP só em imagem | Imagem mantida e quadro refeito em texto, com prazos dos regulamentos (90 x 30 dias) e desqualificação |
+| INCOMPLETA | Parcerias com OSC | Acrescentados o chamamento público e a comparação com a vedação da OSCIP (cooperativas e religiosas) |
+
+### Direito Tributário
+
+| Classificação | Como estava | Como ficou |
+|---|---|---|
+| INCORRETA | Domicílio eleito recusado: voltam as regras da tabela | Aplica-se **diretamente** o lugar dos bens ou dos fatos (art. 127, §2º) |
+| IMPRECISA | Art. 134 sem condicionantes | "Nos atos em que intervierem ou pelas omissões"; sociedade **de pessoas**; só multas moratórias; nota sobre a subsidiariedade |
+| IMPRECISA | "Órgãos" da administração indireta de direito privado | **Entidades** |
+| INCOMPLETA | Domicílio | Acrescentado o DTE (art. 127-A, LC 236/2026) |
+
+### Contabilidade Geral e Avançada
+
+| Classificação | Como estava | Como ficou |
+|---|---|---|
+| IMPRECISA | Passivo circulante: sem direito "incondicional" de diferir | Direito existente **na data do balanço** (Resolução CVM 191/2023); acrescentadas as regras de *covenants* |
+| IMPRECISA | Ordem de liquidez como regra do CPC 26 | A ordem vem da Lei 6.404; o CPC 26 não prescreve ordem nem formato |
+| INCOMPLETA | Ganhos e perdas em base líquida | Separados se materiais; mensuração líquida de perdas não é compensação |
+| INCOMPLETA | Teto do MEI de R$ 81.000 | LC 238/2026: R$ 110.000 em 2027 e R$ 140.000 a partir de 2028 |
+
+### Língua Portuguesa
+
+| Classificação | Como estava | Como ficou |
+|---|---|---|
+| INCORRETA | Locução adjetiva = preposição + adjetivo; adverbial = preposição + advérbio | Preposição + **substantivo**, em geral |
+| INCORRETA | "Caso" como conjunção concessiva | **Condicional** |
+| IMPRECISA | Preposição relacional introduz OD, OI e CN | OI e CN; no OD preposicionado, a preposição não é exigida pelo verbo |
+| IMPRECISA | "Aos" e "aonde" como contração | **Combinação** (sem perda de fonema) |
+| IMPRECISA | Não se usa "e nem" | Evita-se, salvo com valor enfático |
+| INCORRETA | "For atu, todos erraram" (digitação) | "Fora tu, todos erraram" |

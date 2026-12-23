@@ -82,7 +82,9 @@
 - **STF — ADIs 6.254 e outras (EC 103/2019):** maioria formada (jun/2024) pela inconstitucionalidade do art. 149, §§1º-A, 1º-B e 1º-C (contribuição de inativos acima do salário mínimo e contribuição extraordinária); julgamento suspenso por vista, sem conclusão na última verificação. Progressividade das alíquotas empatada. → atualizar `Direito Tributário/03 - Espécies Tributárias/contribuicoes-sociais-e-previdenciarias.md` quando concluído.
 - **STF — Tema 1.000 (RE 1.133.118): nepotismo em cargos de natureza política.** Em julgamento com repercussão geral, sem tese fixada (último andamento: 19/08/2026, devolução de vista; verificado em 30/09/2026). Hoje vale o entendimento das Turmas (em regra, SV 13 não se aplica, salvo fraude ou falta manifesta de qualificação). → atualizar `Direito Administrativo/04 - Princípios da Administração Pública/principios-expressos.md` (seção Moralidade → Nepotismo) e a Q021 de `Direito Administrativo/Questões Turbo/principios-expressos.md` quando concluído.
 - **Reforma Tributária:** alíquotas da CBS e do Imposto Seletivo para 2027 ainda dependiam de lei ordinária na última verificação.
-- **Teto do MEI (R$ 81.000):** valor vigente conferido em 04/10/2026 (gov.br); há projetos de lei complementar em tramitação para elevá-lo (ressalva já inserida no tema, entre parênteses). Afeta a dispensa de escrituração do pequeno empresário (`05 - Escrituração/escrituracao-e-livros-contabeis.md`).
+- **Teto do MEI (LC 238/2026, publicada em 21/10/2026):** R$ 81.000 em 2026, R$ 110.000 em 2027 e R$ 140.000 a partir de 2028 (texto lido em 23/12/2026; a ampliação está condicionada à previsão da renúncia nas leis orçamentárias de 2027 a 2029). Tema já atualizado (`05 - Escrituração/escrituracao-e-livros-contabeis.md`); em 2027, trocar o valor principal.
+- **EC 141/2026 (jornada e repouso) — STF, ADIs 8.041, 8.042, 8.051 e 8.052:** o resultado de dezembro de 2026 foi registrado a partir de notícias de escritórios de advocacia; o acórdão não havia sido publicado em 22/12/2026. Conferir a tese quando sair, e acompanhar a LC de transição para MEI, ME e EPP e as leis de regimes diferenciados (§3º). A partir de 16/12/2027, a jornada passa de 42 para 40 horas. → `Direito Constitucional/03 - Direitos e Garantias Fundamentais/direitos-dos-trabalhadores.md`.
+- **Licença-paternidade (Lei 15.371/2026):** 10 dias a partir de 1º/1/2027, 15 em 2028 e 20 em 2029 (condicionada à meta fiscal). Atualizar o tema a cada virada.
 
 - ⚠️ **CPC 51 (IFRS 18)** substitui o CPC 26 (R1) nos exercícios iniciados a partir de 1º/1/2027 (Resoluções CVM 237 e 238): a DRE passa a ter as categorias operacional, investimento e financiamento e novos subtotais. Acompanhar quando as bancas começarem a cobrar e atualizar Feature Fixação/dre/estrutura.md e bp/estrutura.md (no balanço, as regras de circulante e não circulante são mantidas).
 - ⚠️ **IBS e CBS na DRE:** a Orientação Técnica CFC nº 1/2026 (não vinculante) entende que não compõem a receita bruta. A prática ainda não é uniforme; acompanhar.
@@ -120,7 +122,10 @@
 
 ## ⚪ Assuntos mencionados, mas ainda não consolidados (estudar)
 
-- **Tributário:** sujeito passivo, solidariedade e domicílio tributário (já no resumo sintético); responsabilidade tributária; impostos em espécie; transação tributária.
-- **Constitucional:** processo legislativo (MP, LC, EC); controle de constitucionalidade (ADI, ADO); competências legislativas (art. 22); estado de defesa e de sítio; direitos sociais, nacionalidade e direitos políticos.
+- **Tributário:** responsabilidade tributária por sucessão e por infrações (a de terceiros do art. 134 já está em `solidariedade-tributaria.md`); impostos em espécie; transação tributária.
+- **Constitucional:** processo legislativo (MP, LC, EC); controle de constitucionalidade (ADI, ADO); competências legislativas (art. 22); estado de defesa e de sítio; nacionalidade e direitos políticos.
 - **Administrativo:** poderes administrativos (polícia, regulamentar, hierárquico); atos administrativos (anulação, revogação, convalidação); serviços públicos e concessões; agentes públicos (estabilidade, greve); improbidade; processo administrativo (Lei 9.784/99); bens públicos.
 - **Contabilidade:** substituição tributária e seus reflexos (citada na DVA).
+- **Língua Portuguesa:** demais conjunções adverbiais (o resumo de 15/12/2026 parou nas condicionais); pronomes; crase e regência.
+- **Administrativo (Lei 13.019/2014):** do art. 9º em diante (o resumo de 12/12/2026 parou no art. 8º).
+- **Contabilidade (CPC 26):** DRA e notas explicativas (o resumo de 22/12/2026 parou no balanço patrimonial).
